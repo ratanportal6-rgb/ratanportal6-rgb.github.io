@@ -109,10 +109,6 @@ footer{color:var(--muted);font-size:14px;padding:0 0 60px}
  .project .alt{display:block;margin:8px 0 0}
 }
 
-/* Drake parity: animated guide lines */
-.lines{position:fixed;inset:0;max-width:1560px;margin:auto;display:flex;justify-content:space-between;pointer-events:none;z-index:0;padding:0 20px}
-.lines i{display:block;width:1px;height:100%;background:rgba(255,255,255,.045);position:relative;overflow:hidden}
-.lines i:after{display:none}
 
 main,footer{position:relative;z-index:1}.profile{z-index:20}.sidenav{z-index:20}
 .sidenav a{position:relative}.sidenav a.active{color:var(--accent)}.sidenav a:after{content:attr(data-tip);position:absolute;right:58px;top:50%;transform:translate(8px,-50%);background:#111;color:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:12px;white-space:nowrap;opacity:0;pointer-events:none;transition:.25s}
@@ -131,7 +127,7 @@ main,footer{position:relative;z-index:1}.profile{z-index:20}.sidenav{z-index:20}
 .price .plan{text-transform:uppercase;font-size:13px;letter-spacing:.12em}.price h3{font-size:24px;font-weight:300;margin:18px 0 4px}.price .amount{font-size:42px;font-weight:300;color:var(--accent);margin:22px 0}.price ul{list-style:none;padding:0;margin:0 0 34px;color:var(--muted);display:grid;gap:12px}.price li:before{content:"✓";color:var(--accent);margin-right:12px}
 .price a{display:block;text-align:center;border:1px solid var(--line);border-radius:30px;padding:12px;text-decoration:none;text-transform:uppercase}.price.featured a{background:var(--accent);color:#000;border-color:var(--accent)}
 .custom-note{color:var(--muted);margin-top:28px}.custom-note a{color:var(--accent)}
-@media(max-width:640px){.carousel{padding:34px 26px}.slide blockquote{font-size:20px}.pricing{grid-template-columns:1fr}.lines{padding:0 8px}}
+@media(max-width:640px){.carousel{padding:34px 26px}.slide blockquote{font-size:20px}.pricing{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 
 /* Drake top controls + drawers */
@@ -226,9 +222,22 @@ body.drawer-open{overflow:hidden}
 .menu-btn:hover{transform:translateY(-8px)}
 .settings-btn svg{width:26px;height:26px}
 .menu-btn .icon{width:26px;height:26px}
-.lines i:after{display:none!important;animation:none!important}
 @media(max-width:1220px){.profile{padding:42px 34px 40px}.menu-btn{transform:none}.menu-btn:hover{transform:translateY(-2px)}}
 @media(max-width:640px){.profile{padding:36px 26px 34px}.photo{height:260px;margin:26px auto 24px}.icon-btn{top:16px}.settings-btn{left:16px}.menu-btn{right:16px}}
+
+/* Final Drake width / minimal skills refinement */
+main{width:min(900px,calc(100% - 650px));margin-left:500px}
+.skills{gap:10px}
+.skill .ring{padding:28px 8px 24px;border-radius:70px}
+.skill .ring:before{inset:10px;border-radius:62px}
+.skill .mark{width:48px;height:48px;background:transparent}
+.skill .mark .icon{width:25px;height:25px}
+.skill .pct{font-size:24px;margin-top:12px}
+.skill b{font-size:15px;margin-top:10px}
+.skill span{font-size:12px}
+@media(max-width:1500px){main{margin-left:470px;width:min(850px,calc(100% - 610px))}}
+@media(max-width:1220px){main{width:min(900px,calc(100% - 40px));margin:0 auto}}
+@media(max-width:640px){.skills{grid-template-columns:repeat(2,1fr);gap:8px}.skill .ring{padding:24px 6px 20px}}
 </style>
 </head>
 <body>
@@ -307,7 +316,6 @@ body.drawer-open{overflow:hidden}
     <a href="mailto:ratan.careerline@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a>
   </div>
 </aside>
-<div class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 <div class="layout">
   <aside class="profile">
     <div class="top"><div class="logo">Ratan<span>.</span></div><div class="role">Web Developer<br>&amp; Website Designer</div></div>
@@ -361,6 +369,7 @@ body.drawer-open{overflow:hidden}
         <div class="card"><span class="arr"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span><div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></div><h3>Business Websites</h3><p>Professional websites for salons, boutiques, studios, and local brands &mdash; services, prices, photos, and a brand presence customers trust.</p><div class="meta">Salons &middot; Boutiques &middot; Studios</div></div>
         <div class="card"><span class="arr"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span><div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-message"></use></svg></div><h3>Booking &amp; Contact</h3><p>Instagram DM, call, text, and message-based booking flows your customers can use in one tap, without third-party platform branding.</p><div class="meta">DM &middot; Call &middot; Text</div></div>
         <div class="card"><span class="arr"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span><div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></div><h3>Web Apps &amp; UI/UX</h3><p>Full-stack web apps with clean interfaces, plus logo and brand identity design to match.</p><div class="meta">React &middot; Firebase &middot; Capacitor</div></div>
+        <div class="card"><span class="arr"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span><div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-pen"></use></svg></div><h3>Graphic Design for Web</h3><p>Web-ready graphics, banners, social visuals, and brand assets designed to match your website.</p><div class="meta">Logo &middot; Banner &middot; Social Visuals</div></div>
       </div>
     </section>
 
@@ -406,8 +415,8 @@ body.drawer-open{overflow:hidden}
       <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-dollar"></use></svg>Pricing</span>
       <h2>My <span class="accent">Pricing</span></h2>
       <div class="pricing">
-        <article class="price"><div class="plan"><svg class="icon" aria-hidden="true"><use href="#i-layout"></use></svg>Basic</div><h3>Have a design ready to build?</h3><div class="amount">Custom quote <small>/ project</small></div><ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Your wireframe or reference</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Responsive website build</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Services, prices &amp; contact</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Mobile-first layout</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Launch-ready handover</span></li></ul><a href="#contact">Pick this package <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></article>
-        <article class="price featured"><div class="plan"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>Premium</div><h3>Need the design created too?</h3><div class="amount">Custom quote <small>/ project</small></div><ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Design from scratch</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Brand-matched UI/UX</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Booking &amp; message features</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Logo / identity direction</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Priority project support</span></li></ul><a href="#contact">Pick this package <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></article>
+        <article class="price"><div class="plan"><svg class="icon" aria-hidden="true"><use href="#i-layout"></use></svg>Basic</div><h3>Have a design ready to build?</h3><div class="amount">$49 <small>/ hour</small></div><ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Your wireframe or reference</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Responsive website build</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Services, prices &amp; contact</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Mobile-first layout</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Launch-ready handover</span></li></ul><a href="#contact">Pick this package <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></article>
+        <article class="price featured"><div class="plan"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>Premium</div><h3>Need the design created too?</h3><div class="amount">$99 <small>/ hour</small></div><ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Design from scratch</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Brand-matched UI/UX</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Booking &amp; message features</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Logo / identity direction</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Priority project support</span></li></ul><a href="#contact">Pick this package <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></article>
       </div>
       <p class="custom-note">Don&rsquo;t find any package match with your plan! <a href="#contact">Contact me</a> for a tailor-made quote.</p>
     </section>
