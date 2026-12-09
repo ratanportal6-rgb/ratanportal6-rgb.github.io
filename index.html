@@ -238,6 +238,12 @@ main{width:min(770px,calc(100% - 610px));margin-left:500px}
 @media(max-width:1500px){main{margin-left:470px;width:min(720px,calc(100% - 580px))}}
 @media(max-width:1220px){main{width:min(770px,calc(100% - 40px));margin:0 auto}}
 @media(max-width:640px){.skills{grid-template-columns:repeat(2,1fr);gap:8px}.skill .ring{padding:24px 6px 20px}}
+
+/* Wider marked profile-card container only; main content width unchanged */
+.profile{width:450px}
+@media(max-width:1500px){.profile{width:430px}}
+@media(max-width:1220px){.profile{width:min(620px,calc(100% - 32px));margin:16px auto 0}}
+@media(max-width:640px){.profile{width:calc(100% - 24px);max-width:none;margin:76px auto 0;padding:36px 22px 34px}.profile .photo{width:100%}.profile-body .hire{width:100%}}
 </style>
 </head>
 <body>
