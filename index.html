@@ -244,6 +244,46 @@ main{width:min(770px,calc(100% - 610px));margin-left:500px}
 @media(max-width:1500px){.profile{width:430px}}
 @media(max-width:1220px){.profile{width:min(620px,calc(100% - 32px));margin:16px auto 0}}
 @media(max-width:640px){.profile{width:calc(100% - 24px);max-width:none;margin:76px auto 0;padding:36px 22px 34px}.profile .photo{width:100%}.profile-body .hire{width:100%}}
+
+/* Orbit badge, photo framing, project UI shots, minimal advantages */
+.photo img{object-position:50% 0%}
+.round{width:175px;height:175px}
+.round .orbit{position:absolute;inset:0;width:175px;height:175px;animation:spin 16s linear infinite;transform-origin:50% 50%}
+.round .orbit text{fill:#999;font-size:12px;font-weight:400;letter-spacing:2.6px;text-transform:uppercase}
+.round .orbit-ring{fill:none;stroke:#3d3d3d;stroke-width:1}
+.round .arrow{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:44px;height:44px;border:1px solid #444;border-radius:50%;display:grid;place-items:center;background:#1f1f1f}
+.round .arrow .icon{width:20px;height:20px;position:static;animation:none}
+@media(max-width:640px){#introduce{padding-bottom:190px}.round{display:grid;right:18px;bottom:34px;width:138px;height:138px}.round .orbit{width:138px;height:138px}}
+/* Drake-like UI image inside each selected-work card */
+.shot{align-items:stretch;justify-items:stretch;padding:34px 34px 74px}
+.ui{width:100%;border:1px solid rgba(255,255,255,.16);border-radius:18px;background:#151515;overflow:hidden;box-shadow:0 24px 55px rgba(0,0,0,.35);text-align:left}
+.ui-bar{height:38px;display:flex;align-items:center;gap:7px;padding:0 14px;border-bottom:1px solid rgba(255,255,255,.1);background:#202020}
+.ui-bar i{width:9px;height:9px;border-radius:50%;background:#555}.ui-bar i:first-child{background:var(--accent)}
+.ui-bar span{margin-left:10px;height:18px;flex:1;border-radius:10px;background:#2b2b2b;color:#888;font-size:10px;line-height:18px;padding:0 12px;letter-spacing:.04em}
+.ui-body{padding:24px 26px}
+.ui-kicker{color:var(--accent);font-size:10px;letter-spacing:.18em;text-transform:uppercase}
+.ui-title{font-size:30px;line-height:1.15;font-weight:300;margin:8px 0 18px;color:#fff}
+.ui-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ui-tile{border:1px solid #333;border-radius:14px;padding:16px;min-height:96px;background:#1c1c1c}
+.ui-tile b{display:block;font-size:15px;font-weight:400;line-height:1.35;color:#eee}
+.ui-tile span{display:block;color:#888;font-size:12px;line-height:1.5;margin-top:6px}
+.ui-line{height:7px;border-radius:5px;background:#333;margin-top:12px}.ui-line.short{width:58%}.ui-line.accent{background:var(--accent);width:42%}
+.ui-cover{max-width:300px;margin:0 auto;background:#f4f1ea;color:#222;border-radius:6px;padding:28px 30px;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.ui-cover .crest{width:46px;height:46px;margin:0 auto 14px;border:2px solid #0b4635;border-radius:50%;display:grid;place-items:center;color:#0b4635;font-weight:700}
+.ui-cover b{font-size:20px;line-height:1.3;display:block}.ui-cover span{font-size:12px;color:#666;display:block;margin-top:8px}
+.ui-cover .rule{height:3px;background:#0b4635;margin:20px auto;width:64px}
+.ui-row{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid #2d2d2d;font-size:14px;color:#ddd}
+.ui-row span{color:#888}.ui-row strong{color:var(--accent);font-weight:500}
+@media(max-width:640px){.shot{height:320px;padding:22px 20px 70px}.ui-body{padding:18px}.ui-title{font-size:23px}.ui-grid{grid-template-columns:1fr 1fr}.ui-tile:last-child{display:none}.ui-cover{padding:20px}}
+/* My Advantages re-added minimal */
+.skills{grid-template-columns:repeat(3,1fr);gap:10px}
+.skill{border:1px solid #3a3a3a;border-radius:18px;padding:22px 18px;text-align:left;display:flex;align-items:center;gap:14px;transition:.25s}
+.skill:hover{border-color:var(--accent)}
+.skill .mark{width:38px;height:38px;margin:0;border-radius:50%;background:transparent;color:var(--accent);flex:0 0 auto}
+.skill .mark .icon{width:22px;height:22px}
+.skill .skill-text{min-width:0}.skill b{font-size:15px;font-weight:400;margin:0;line-height:1.35}
+.skill .pct{font-size:14px;color:var(--muted);margin:2px 0 0}.skill .pct small{font-size:12px;color:var(--accent)}
+@media(max-width:640px){.skills{grid-template-columns:1fr 1fr;gap:8px}.skill{padding:16px 14px;gap:10px}.skill b{font-size:14px}}
 </style>
 </head>
 <body>
@@ -349,7 +389,7 @@ main{width:min(770px,calc(100% - 610px));margin-left:500px}
         <div class="stat"><b>2</b><span>live products built<br>Skillora &amp; CoverCraft</span></div>
         <div class="stat"><b>3</b><span>selected projects<br>shown below</span></div>
       </div>
-    <a class="round" href="#about" aria-label="Scroll to about"><svg viewBox="0 0 175 175"><defs><path id="circ" d="M87.5,87.5 m-68,0 a68,68 0 1,1 136,0 a68,68 0 1,1 -136,0"/></defs><text><textPath href="#circ">Open to work • Web Developer • </textPath></text></svg><span class="arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></span></a>
+    <a class="round" href="#about" aria-label="Open to work — scroll to about"><svg class="orbit" viewBox="0 0 175 175" aria-hidden="true"><defs><path id="orbitPath" d="M87.5,87.5 m-68,0 a68,68 0 1,1 136,0 a68,68 0 1,1 -136,0"/></defs><circle class="orbit-ring" cx="87.5" cy="87.5" r="52"/><text><textPath href="#orbitPath" startOffset="0" textLength="427" lengthAdjust="spacingAndGlyphs">Open to work • Web Developer • </textPath></text></svg><span class="arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></span></a>
     </section>
 
     <section id="about">
@@ -383,12 +423,12 @@ main{width:min(770px,calc(100% - 610px));margin-left:500px}
       <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>My Skills</span>
       <h2>My <span class="accent">Advantages</span></h2><p class="lead" style="margin-bottom:34px">Self-assessed working proficiency across the tools I use to design, build, and ship.</p>
       <div class="skills">
-        <div class="skill"><div class="ring" style="--p:90"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></div><div class="pct">90<small>%</small></div><b>JavaScript</b></div><span>Web apps &amp; UI</span></div>
-        <div class="skill"><div class="ring" style="--p:85"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-braces"></use></svg></div><div class="pct">85<small>%</small></div><b>TypeScript</b></div><span>Typed front-ends</span></div>
-        <div class="skill"><div class="ring" style="--p:88"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-atom"></use></svg></div><div class="pct">88<small>%</small></div><b>React</b></div><span>Interfaces</span></div>
-        <div class="skill"><div class="ring" style="--p:86"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-database"></use></svg></div><div class="pct">86<small>%</small></div><b>Firebase</b></div><span>Hosting &amp; data</span></div>
-        <div class="skill"><div class="ring" style="--p:80"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></div><div class="pct">80<small>%</small></div><b>Capacitor</b></div><span>Android from web</span></div>
-        <div class="skill"><div class="ring" style="--p:84"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-pen"></use></svg></div><div class="pct">84<small>%</small></div><b>UI/UX Design</b></div><span>Mobile-first</span></div>
+        <div class="skill"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></div><div class="skill-text"><b>JavaScript</b><div class="pct">90<small>%</small></div></div></div>
+        <div class="skill"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-braces"></use></svg></div><div class="skill-text"><b>TypeScript</b><div class="pct">85<small>%</small></div></div></div>
+        <div class="skill"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-atom"></use></svg></div><div class="skill-text"><b>React</b><div class="pct">88<small>%</small></div></div></div>
+        <div class="skill"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-database"></use></svg></div><div class="skill-text"><b>Firebase</b><div class="pct">86<small>%</small></div></div></div>
+        <div class="skill"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></div><div class="skill-text"><b>Capacitor</b><div class="pct">80<small>%</small></div></div></div>
+        <div class="skill"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-pen"></use></svg></div><div class="skill-text"><b>UI/UX Design</b><div class="pct">84<small>%</small></div></div></div>
       </div>
     </section>
 
@@ -396,9 +436,9 @@ main{width:min(770px,calc(100% - 610px));margin-left:500px}
       <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-layout"></use></svg>Projects</span>
       <h2>Selected <span class="accent">work</span></h2>
       <div class="cards">
-        <a class="card project" href="https://myskillora.web.app" target="_blank" rel="noopener"><div class="shot s1"><div class="mock">Skillora<i>Learning Platform</i></div><div class="tags"><span class="tag">Live Product</span><span class="tag">Web App</span></div></div><h3>Skillora</h3><p>A mobile-first learning platform built around the idea that everyone can learn and anyone can become a creator.</p><span class="go">Visit Skillora <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span></a>
-        <a class="card project" href="https://covercraft.web.app" target="_blank" rel="noopener"><div class="shot s2"><div class="mock">CoverCraft<i>Cover Page Generator</i></div><div class="tags"><span class="tag">Live Product</span><span class="tag">Web App</span></div></div><h3>CoverCraft</h3><p>An academic cover-page generator for assignments, lab reports, research papers, projects, and theses.</p><span class="go">Visit CoverCraft <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span></a>
-        <div class="card project"><div class="shot s3"><div class="mock">Nails Lashes Studio<i>Chicago Beauty Studio</i></div><div class="tags"><span class="tag">Client Demo</span><span class="tag">Business Website</span></div></div><h3>Nails Lashes Studio</h3><p>A tailored demo website for a Chicago beauty studio with services, prices, a visit estimator, service finder, and book-by-message contact.</p><a class="go" href="./nails-lashes-studio/">View Live Demo <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a><a class="alt" href="./nails-lashes-studio-minimal/">Second design</a></div>
+        <a class="card project" href="https://myskillora.web.app" target="_blank" rel="noopener"><div class="shot s1"><div class="ui" aria-hidden="true"><div class="ui-bar"><i></i><i></i><i></i><span>myskillora.web.app</span></div><div class="ui-body"><div class="ui-kicker">Learn · Create · Grow</div><div class="ui-title">Everyone can learn.<br>Anyone can create.</div><div class="ui-grid"><div class="ui-tile"><b>Courses</b><span>Structured lessons</span><div class="ui-line accent"></div></div><div class="ui-tile"><b>Creators</b><span>Teach your skill</span><div class="ui-line"></div></div><div class="ui-tile"><b>Progress</b><span>Mastery &amp; review</span><div class="ui-line short"></div></div></div></div></div><div class="tags"><span class="tag">Live Product</span><span class="tag">Web App</span></div></div><h3>Skillora</h3><p>A mobile-first learning platform built around the idea that everyone can learn and anyone can become a creator.</p><span class="go">Visit Skillora <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span></a>
+        <a class="card project" href="https://covercraft.web.app" target="_blank" rel="noopener"><div class="shot s2"><div class="ui" aria-hidden="true"><div class="ui-bar"><i></i><i></i><i></i><span>covercraft.web.app</span></div><div class="ui-body"><div class="ui-cover"><div class="crest">C</div><b>Assignment</b><span>Course · Student · University</span><div class="rule"></div><span>Cover page ready in minutes</span></div></div></div><div class="tags"><span class="tag">Live Product</span><span class="tag">Web App</span></div></div><h3>CoverCraft</h3><p>An academic cover-page generator for assignments, lab reports, research papers, projects, and theses.</p><span class="go">Visit CoverCraft <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span></a>
+        <div class="card project"><div class="shot s3"><div class="ui" aria-hidden="true"><div class="ui-bar"><i></i><i></i><i></i><span>nails-lashes-studio</span></div><div class="ui-body"><div class="ui-kicker">Chicago · Open every day</div><div class="ui-title">Nails, lashes &amp; brows</div><div class="ui-row"><span>Russian Gel Manicure</span><strong>$70</strong></div><div class="ui-row"><span>Classic Lash Full Set</span><strong>$90</strong></div><div class="ui-row"><span>Brow Lamination</span><strong>$90</strong></div></div></div><div class="tags"><span class="tag">Client Demo</span><span class="tag">Business Website</span></div></div><h3>Nails Lashes Studio</h3><p>A tailored demo website for a Chicago beauty studio with services, prices, a visit estimator, service finder, and book-by-message contact.</p><a class="go" href="./nails-lashes-studio/">View Live Demo <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a><a class="alt" href="./nails-lashes-studio-minimal/">Second design</a></div>
       </div>
     </section>
 
