@@ -167,19 +167,87 @@ main,footer{position:relative;z-index:1}.profile{z-index:20}.sidenav{z-index:20}
 .drawer-socials a:hover{border-color:var(--accent);color:var(--accent)}
 body.drawer-open{overflow:hidden}
 @media(max-width:640px){.icon-btn{top:16px;width:48px;height:48px}.settings-btn{left:16px}.menu-btn{right:16px}.drawer{padding:28px 28px}.photo{height:260px}}
+
+/* Drake icon + introduce/package parity pass */
+.svg-sprite{position:absolute;width:0;height:0;overflow:hidden}
+.icon{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.pill::before{display:none}.pill .icon{width:15px;height:15px;color:var(--accent)}
+.settings-btn svg{width:27px;height:27px;animation:settingsWheel 7s linear infinite;transform-origin:center}
+.settings-btn:hover svg{animation-duration:1.6s}
+@keyframes settingsWheel{to{transform:rotate(360deg)}}
+.menu-btn .icon{width:27px;height:27px}
+.drawer-close{display:grid;place-items:center}.drawer-close .icon{width:20px;height:20px}
+.swatches{grid-template-columns:repeat(4,52px);justify-content:start;gap:16px}
+.swatch{width:52px;height:52px;aspect-ratio:1;border-radius:50%;position:relative;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14)}
+.swatch.active{border-color:#fff;box-shadow:0 0 0 4px #191919,0 0 0 6px currentColor}
+.swatch.active:after{content:"";position:absolute;inset:19px;border-radius:50%;background:#191919;box-shadow:inset 0 0 0 2px rgba(255,255,255,.75)}
+.drawer-nav a{gap:14px}.drawer-nav .nav-label{display:flex;align-items:center;gap:14px}.drawer-nav .icon{width:20px;height:20px;color:var(--muted)}.drawer-nav a:hover .icon,.drawer-nav a.active .icon{color:var(--accent)}
+.socials a .icon,.drawer-socials a .icon{width:20px;height:20px}
+.hire{display:flex;align-items:center;justify-content:center;gap:10px}.hire .icon{width:19px;height:19px}
+#introduce{padding-top:104px}
+#introduce h2{max-width:760px}
+#introduce .lead{font-size:17px}
+.round .arrow{display:grid;place-items:center}.round .arrow .icon{width:34px;height:34px;stroke-width:1.4}
+.card .service-icon{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--accent);margin-bottom:26px;transition:.3s}
+.card:hover .service-icon{border-color:var(--accent);transform:rotate(-8deg)}
+.card .service-icon .icon{width:22px;height:22px}
+.card .arr{display:grid;place-items:center}.card .arr .icon{width:24px;height:24px}
+.skill .mark .icon{width:30px;height:30px;stroke-width:1.5}
+.project .go{display:inline-flex;align-items:center;gap:8px}.project .go .icon{width:17px;height:17px}
+.slide{position:relative}.slide:before{content:"";display:none}.slide .quote-icon{color:var(--accent);margin-bottom:22px}.slide .quote-icon .icon{width:34px;height:34px}
+.pricing{gap:14px}.price{padding:46px 40px 40px;background:rgba(255,255,255,.012)}
+.price .plan{display:flex;align-items:center;gap:10px;color:var(--muted)}
+.price .plan .icon{width:18px;height:18px;color:var(--accent)}
+.price .amount{display:flex;align-items:baseline;gap:8px}.price .amount small{font-size:15px;color:var(--muted);letter-spacing:.04em}
+.price li{display:flex;align-items:flex-start;gap:12px}.price li:before{display:none}.price li .icon{width:17px;height:17px;color:var(--accent);margin-top:4px}
+.price a{display:flex;align-items:center;justify-content:center;gap:10px}.price a .icon{width:17px;height:17px}
+.sidenav a .icon{width:20px;height:20px}
+.send{display:inline-flex;align-items:center;gap:10px}.send .icon{width:18px;height:18px}
+@media(max-width:640px){.swatches{grid-template-columns:repeat(4,48px);gap:12px}.swatch{width:48px;height:48px}.swatch.active:after{inset:17px}.price{padding:38px 30px}}
 </style>
 </head>
 <body>
+<svg class="svg-sprite" aria-hidden="true" focusable="false">
+<defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M9.5 20v-6h5v6"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c1.2-4 4-6 7.5-6s6.3 2 7.5 6"/></symbol>
+<symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18M10 13v2h4v-2"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></symbol>
+<symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24"><path d="M5 17c-1.5-1.2-2-3-2-5 0-3.6 2.3-6.4 6-7l.7 1.8C7.5 7.5 6.4 8.8 6.2 10H10v7H5zm11 0c-1.5-1.2-2-3-2-5 0-3.6 2.3-6.4 6-7l.7 1.8c-2.2.7-3.3 2-3.5 3.2H21v7h-5z"/></symbol>
+<symbol id="i-dollar" viewBox="0 0 24 24"><path d="M12 2v20M16.5 6.5c-.8-1.2-2.4-2-4.5-2-2.8 0-4.7 1.5-4.7 3.7 0 5 9.7 2.7 9.7 7.4 0 2.4-2.1 3.9-5 3.9-2.3 0-4.1-1-5-2.6"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+<symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M9 6h9v9"/></symbol>
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+<symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16M6 14l6 6 6-6"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m4.5 12.5 5 5 10-11"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></symbol>
+<symbol id="i-braces" viewBox="0 0 24 24"><path d="M9 4c-2.5 0-3 1.7-3 4v2c0 1.2-.7 2-2 2 1.3 0 2 .8 2 2v2c0 2.3.5 4 3 4M15 4c2.5 0 3 1.7 3 4v2c0 1.2.7 2 2 2-1.3 0-2 .8-2 2v2c0 2.3-.5 4-3 4"/></symbol>
+<symbol id="i-atom" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="10" ry="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"/></symbol>
+<symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M10.5 5h3M11 18.5h2"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19z"/><path d="m14.5 6.5 3 3"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></symbol>
+<symbol id="i-message" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12.5h5"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+<symbol id="i-github" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 20c.2-1.7.1-2.8-.3-3.6M15.5 20c-.2-1.7-.1-2.8.3-3.6M7.2 8.2 6 5.8l3 .8M16.8 8.2 18 5.8l-3 .8M7.5 13.5c1.4 1 2.8 1.5 4.5 1.5s3.1-.5 4.5-1.5"/></symbol>
+<symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V17M8 7.2v.1M11.5 17v-3.4c0-1.5 1-2.6 2.5-2.6s2.5 1.1 2.5 2.6V17"/></symbol>
+<symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.4"/><path d="M12 2.5v3.2M12 18.3v3.2M2.5 12h3.2M18.3 12h3.2M5.3 5.3l2.3 2.3M16.4 16.4l2.3 2.3M18.7 5.3l-2.3 2.3M7.6 16.4l-2.3 2.3"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16"/></symbol>
+</defs>
+</svg>
 
 <div class="top-controls">
-  <button class="icon-btn settings-btn" id="settingsBtn" type="button" aria-label="Open settings" aria-controls="settingsDrawer" aria-expanded="false">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></svg>
+  <button class="icon-btn settings-btn" id="settingsBtn" type="button" aria-label="Open settings" aria-controls="settingsDrawer" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-settings"></use></svg>
   </button>
-  <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="menuDrawer" aria-expanded="false"><span aria-hidden="true"></span></button>
+  <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="menuDrawer" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg></button>
 </div>
 <div class="drawer-overlay" id="drawerOverlay"></div>
 <aside class="drawer settings-drawer" id="settingsDrawer" aria-hidden="true" aria-label="Settings">
-  <div class="drawer-head"><span class="drawer-title">Settings</span><button class="drawer-close" type="button" data-close aria-label="Close settings">&times;</button></div>
+  <div class="drawer-head"><span class="drawer-title">Settings</span><button class="drawer-close" type="button" data-close aria-label="Close settings"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div>
   <h3>Color Settings</h3>
   <p>Choose an accent color for the portfolio.</p>
   <div class="swatches" id="swatches">
@@ -195,23 +263,23 @@ body.drawer-open{overflow:hidden}
   <p>Default Drake mint is selected first.</p>
 </aside>
 <aside class="drawer menu-drawer" id="menuDrawer" aria-hidden="true" aria-label="Menu">
-  <div class="drawer-head"><span class="drawer-title">Menu</span><button class="drawer-close" type="button" data-close aria-label="Close menu">&times;</button></div>
+  <div class="drawer-head"><span class="drawer-title">Menu</span><button class="drawer-close" type="button" data-close aria-label="Close menu"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button></div>
   <nav class="drawer-nav">
-    <a href="#introduce">Introduce <small>01</small></a>
-    <a href="#about">About <small>02</small></a>
-    <a href="#resume">Resume <small>03</small></a>
-    <a href="#services">Services <small>04</small></a>
-    <a href="#skills">Skills <small>05</small></a>
-    <a href="#projects">Portfolio <small>06</small></a>
-    <a href="#highlights">Highlights <small>07</small></a>
-    <a href="#pricing">Pricing <small>08</small></a>
-    <a href="#contact">Contact <small>09</small></a>
+    <a href="#introduce"><span class="nav-label"><svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg>Introduce</span><small>01</small></a>
+    <a href="#about"><span class="nav-label"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg>About</span><small>02</small></a>
+    <a href="#resume"><span class="nav-label"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"></use></svg>Resume</span><small>03</small></a>
+    <a href="#services"><span class="nav-label"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg>Services</span><small>04</small></a>
+    <a href="#skills"><span class="nav-label"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>Skills</span><small>05</small></a>
+    <a href="#projects"><span class="nav-label"><svg class="icon" aria-hidden="true"><use href="#i-layout"></use></svg>Portfolio</span><small>06</small></a>
+    <a href="#highlights"><span class="nav-label"><svg class="icon" aria-hidden="true"><use href="#i-quote"></use></svg>Highlights</span><small>07</small></a>
+    <a href="#pricing"><span class="nav-label"><svg class="icon" aria-hidden="true"><use href="#i-dollar"></use></svg>Pricing</span><small>08</small></a>
+    <a href="#contact"><span class="nav-label"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>Contact</span><small>09</small></a>
   </nav>
   <div class="drawer-socials">
-    <a href="https://github.com/ratanportal6-rgb" target="_blank" rel="noopener">GH</a>
-    <a href="https://www.instagram.com/ratanchandra621/" target="_blank" rel="noopener">IG</a>
-    <a href="https://www.linkedin.com/in/ratan-barmon-4aa846367/" target="_blank" rel="noopener">in</a>
-    <a href="mailto:ratan.careerline@gmail.com">@</a>
+    <a href="https://github.com/ratanportal6-rgb" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+    <a href="https://www.instagram.com/ratanchandra621/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+    <a href="https://www.linkedin.com/in/ratan-barmon-4aa846367/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
+    <a href="mailto:ratan.careerline@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a>
   </div>
 </aside>
 <div class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
@@ -223,34 +291,34 @@ body.drawer-open{overflow:hidden}
     <p class="based">Based in Bangladesh</p>
     <a class="mail" href="mailto:ratan.careerline@gmail.com">ratan.careerline@gmail.com</a>
     <div class="socials">
-      <a href="https://github.com/ratanportal6-rgb" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
-      <a href="https://www.instagram.com/ratanchandra621/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
-      <a href="https://www.linkedin.com/in/ratan-barmon-4aa846367/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-      <a href="mailto:ratan.careerline@gmail.com" aria-label="Email">@</a>
+      <a href="https://github.com/ratanportal6-rgb" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg></a>
+      <a href="https://www.instagram.com/ratanchandra621/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+      <a href="https://www.linkedin.com/in/ratan-barmon-4aa846367/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"></use></svg></a>
+      <a href="mailto:ratan.careerline@gmail.com" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a>
     </div>
-    <a class="hire" href="#contact">Let&rsquo;s Work Together</a>
+    <a class="hire" href="#contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>Let&rsquo;s Work Together</a>
   </aside>
 
   <main>
     <section id="introduce">
-      <span class="pill">Introduce</span>
-      <h2>I build mobile-first websites that help businesses <span class="accent">get customers</span>.</h2>
-      <p class="lead">I design and develop fast, responsive websites and web apps with clear services, prices, and booking or contact features &mdash; so visitors can act in one tap.</p>
+      <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg>Introduce</span>
+      <h2>Say Hi from <span class="accent">Ratan</span>, Web Developer and Designer</h2>
+      <p class="lead">I design and build clean, mobile-first websites and web apps &mdash; and I love what I do. Just simple like that!</p>
       <div class="stats">
         <div class="stat"><b>2</b><span>live products built<br>Skillora &amp; CoverCraft</span></div>
         <div class="stat"><b>3</b><span>selected projects<br>shown below</span></div>
       </div>
-    <a class="round" href="#about" aria-label="Scroll to about"><svg viewBox="0 0 175 175"><defs><path id="circ" d="M87.5,87.5 m-68,0 a68,68 0 1,1 136,0 a68,68 0 1,1 -136,0"/></defs><text><textPath href="#circ">Open to work • Web Developer • </textPath></text></svg><span class="arrow">&darr;</span></a>
+    <a class="round" href="#about" aria-label="Scroll to about"><svg viewBox="0 0 175 175"><defs><path id="circ" d="M87.5,87.5 m-68,0 a68,68 0 1,1 136,0 a68,68 0 1,1 -136,0"/></defs><text><textPath href="#circ">Open to work • Web Developer • </textPath></text></svg><span class="arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></span></a>
     </section>
 
     <section id="about">
-      <span class="pill">About</span>
+      <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg>About</span>
       <h2>Every good website starts with a <span class="accent">clear story</span></h2>
       <p class="lead">I&rsquo;m Ratan Barmon, a History student at Gopalganj Science and Technology University and the founder of Skillora and CoverCraft. I build practical digital products and business websites focused on clarity, speed, and customer action &mdash; from a salon&rsquo;s book-by-message page to a full learning platform.</p>
     </section>
 
     <section id="resume">
-      <span class="pill">Resume</span>
+      <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"></use></svg>Resume</span>
       <h2>Education &amp; <span class="accent">Experience</span></h2>
       <div class="timeline">
         <div class="job"><div class="when">2026 &mdash; Present</div><h3>Founder, CoverCraft</h3><p>Academic cover-page generator for assignments, lab reports, research papers, projects, and theses.</p></div>
@@ -260,47 +328,47 @@ body.drawer-open{overflow:hidden}
     </section>
 
     <section id="services">
-      <span class="pill">Services</span>
+      <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg>Services</span>
       <h2>What I <span class="accent">do</span></h2>
       <div class="cards">
-        <div class="card"><span class="arr">&#8599;</span><h3>Business Websites</h3><p>Professional websites for salons, boutiques, studios, and local brands &mdash; services, prices, photos, and a brand presence customers trust.</p><div class="meta">Salons &middot; Boutiques &middot; Studios</div></div>
-        <div class="card"><span class="arr">&#8599;</span><h3>Booking &amp; Contact</h3><p>Instagram DM, call, text, and message-based booking flows your customers can use in one tap, without third-party platform branding.</p><div class="meta">DM &middot; Call &middot; Text</div></div>
-        <div class="card"><span class="arr">&#8599;</span><h3>Web Apps &amp; UI/UX</h3><p>Full-stack web apps with clean interfaces, plus logo and brand identity design to match.</p><div class="meta">React &middot; Firebase &middot; Capacitor</div></div>
+        <div class="card"><span class="arr"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span><div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"></use></svg></div><h3>Business Websites</h3><p>Professional websites for salons, boutiques, studios, and local brands &mdash; services, prices, photos, and a brand presence customers trust.</p><div class="meta">Salons &middot; Boutiques &middot; Studios</div></div>
+        <div class="card"><span class="arr"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span><div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-message"></use></svg></div><h3>Booking &amp; Contact</h3><p>Instagram DM, call, text, and message-based booking flows your customers can use in one tap, without third-party platform branding.</p><div class="meta">DM &middot; Call &middot; Text</div></div>
+        <div class="card"><span class="arr"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span><div class="service-icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"></use></svg></div><h3>Web Apps &amp; UI/UX</h3><p>Full-stack web apps with clean interfaces, plus logo and brand identity design to match.</p><div class="meta">React &middot; Firebase &middot; Capacitor</div></div>
       </div>
     </section>
 
     <section id="skills">
-      <span class="pill">My Skills</span>
+      <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>My Skills</span>
       <h2>My <span class="accent">Advantages</span></h2><p class="lead" style="margin-bottom:34px">Self-assessed working proficiency across the tools I use to design, build, and ship.</p>
       <div class="skills">
-        <div class="skill"><div class="ring" style="--p:90"><div class="mark">JS</div><div class="pct">90<small>%</small></div><b>JavaScript</b></div><span>Web apps &amp; UI</span></div>
-        <div class="skill"><div class="ring" style="--p:85"><div class="mark">TS</div><div class="pct">85<small>%</small></div><b>TypeScript</b></div><span>Typed front-ends</span></div>
-        <div class="skill"><div class="ring" style="--p:88"><div class="mark">Re</div><div class="pct">88<small>%</small></div><b>React</b></div><span>Interfaces</span></div>
-        <div class="skill"><div class="ring" style="--p:86"><div class="mark">Fb</div><div class="pct">86<small>%</small></div><b>Firebase</b></div><span>Hosting &amp; data</span></div>
-        <div class="skill"><div class="ring" style="--p:80"><div class="mark">Ca</div><div class="pct">80<small>%</small></div><b>Capacitor</b></div><span>Android from web</span></div>
-        <div class="skill"><div class="ring" style="--p:84"><div class="mark">UI</div><div class="pct">84<small>%</small></div><b>UI/UX Design</b></div><span>Mobile-first</span></div>
+        <div class="skill"><div class="ring" style="--p:90"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg></div><div class="pct">90<small>%</small></div><b>JavaScript</b></div><span>Web apps &amp; UI</span></div>
+        <div class="skill"><div class="ring" style="--p:85"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-braces"></use></svg></div><div class="pct">85<small>%</small></div><b>TypeScript</b></div><span>Typed front-ends</span></div>
+        <div class="skill"><div class="ring" style="--p:88"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-atom"></use></svg></div><div class="pct">88<small>%</small></div><b>React</b></div><span>Interfaces</span></div>
+        <div class="skill"><div class="ring" style="--p:86"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-database"></use></svg></div><div class="pct">86<small>%</small></div><b>Firebase</b></div><span>Hosting &amp; data</span></div>
+        <div class="skill"><div class="ring" style="--p:80"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></div><div class="pct">80<small>%</small></div><b>Capacitor</b></div><span>Android from web</span></div>
+        <div class="skill"><div class="ring" style="--p:84"><div class="mark"><svg class="icon" aria-hidden="true"><use href="#i-pen"></use></svg></div><div class="pct">84<small>%</small></div><b>UI/UX Design</b></div><span>Mobile-first</span></div>
       </div>
     </section>
 
     <section id="projects">
-      <span class="pill">Projects</span>
+      <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-layout"></use></svg>Projects</span>
       <h2>Selected <span class="accent">work</span></h2>
       <div class="cards">
-        <a class="card project" href="https://myskillora.web.app" target="_blank" rel="noopener"><div class="shot s1"><div class="mock">Skillora<i>Learning Platform</i></div><div class="tags"><span class="tag">Live Product</span><span class="tag">Web App</span></div></div><h3>Skillora</h3><p>A mobile-first learning platform built around the idea that everyone can learn and anyone can become a creator.</p><span class="go">Visit Skillora &rarr;</span></a>
-        <a class="card project" href="https://covercraft.web.app" target="_blank" rel="noopener"><div class="shot s2"><div class="mock">CoverCraft<i>Cover Page Generator</i></div><div class="tags"><span class="tag">Live Product</span><span class="tag">Web App</span></div></div><h3>CoverCraft</h3><p>An academic cover-page generator for assignments, lab reports, research papers, projects, and theses.</p><span class="go">Visit CoverCraft &rarr;</span></a>
-        <div class="card project"><div class="shot s3"><div class="mock">Nails Lashes Studio<i>Chicago Beauty Studio</i></div><div class="tags"><span class="tag">Client Demo</span><span class="tag">Business Website</span></div></div><h3>Nails Lashes Studio</h3><p>A tailored demo website for a Chicago beauty studio with services, prices, a visit estimator, service finder, and book-by-message contact.</p><a class="go" href="./nails-lashes-studio/">View Live Demo &rarr;</a><a class="alt" href="./nails-lashes-studio-minimal/">Second design</a></div>
+        <a class="card project" href="https://myskillora.web.app" target="_blank" rel="noopener"><div class="shot s1"><div class="mock">Skillora<i>Learning Platform</i></div><div class="tags"><span class="tag">Live Product</span><span class="tag">Web App</span></div></div><h3>Skillora</h3><p>A mobile-first learning platform built around the idea that everyone can learn and anyone can become a creator.</p><span class="go">Visit Skillora <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span></a>
+        <a class="card project" href="https://covercraft.web.app" target="_blank" rel="noopener"><div class="shot s2"><div class="mock">CoverCraft<i>Cover Page Generator</i></div><div class="tags"><span class="tag">Live Product</span><span class="tag">Web App</span></div></div><h3>CoverCraft</h3><p>An academic cover-page generator for assignments, lab reports, research papers, projects, and theses.</p><span class="go">Visit CoverCraft <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></span></a>
+        <div class="card project"><div class="shot s3"><div class="mock">Nails Lashes Studio<i>Chicago Beauty Studio</i></div><div class="tags"><span class="tag">Client Demo</span><span class="tag">Business Website</span></div></div><h3>Nails Lashes Studio</h3><p>A tailored demo website for a Chicago beauty studio with services, prices, a visit estimator, service finder, and book-by-message contact.</p><a class="go" href="./nails-lashes-studio/">View Live Demo <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a><a class="alt" href="./nails-lashes-studio-minimal/">Second design</a></div>
       </div>
     </section>
 
 
     <section id="highlights">
-      <span class="pill">Highlights</span>
+      <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-quote"></use></svg>Highlights</span>
       <h2>Project <span class="accent">highlights</span></h2>
       <div class="carousel" aria-roledescription="carousel" aria-label="Project highlights">
         <div class="track" id="highlightTrack">
-          <article class="slide"><blockquote>Skillora is live as a mobile-first learning platform built around a simple idea: everyone can learn, and anyone can become a creator.</blockquote><div class="who"><div class="avatar">S</div><div><b>Skillora</b><span>Live product · Learning platform</span></div></div></article>
-          <article class="slide"><blockquote>CoverCraft turns assignment, lab report, research paper, project, and thesis details into polished academic cover pages.</blockquote><div class="who"><div class="avatar">C</div><div><b>CoverCraft</b><span>Live product · Academic tool</span></div></div></article>
-          <article class="slide"><blockquote>A tailored beauty-studio demo brings services, real prices, a visit estimator, service finder, and book-by-message contact into one mobile-first page.</blockquote><div class="who"><div class="avatar">N</div><div><b>Nails Lashes Studio</b><span>Client demo · Chicago</span></div></div></article>
+          <article class="slide"><div class="quote-icon"><svg class="icon" aria-hidden="true"><use href="#i-quote"></use></svg></div><blockquote>Skillora is live as a mobile-first learning platform built around a simple idea: everyone can learn, and anyone can become a creator.</blockquote><div class="who"><div class="avatar">S</div><div><b>Skillora</b><span>Live product · Learning platform</span></div></div></article>
+          <article class="slide"><div class="quote-icon"><svg class="icon" aria-hidden="true"><use href="#i-quote"></use></svg></div><blockquote>CoverCraft turns assignment, lab report, research paper, project, and thesis details into polished academic cover pages.</blockquote><div class="who"><div class="avatar">C</div><div><b>CoverCraft</b><span>Live product · Academic tool</span></div></div></article>
+          <article class="slide"><div class="quote-icon"><svg class="icon" aria-hidden="true"><use href="#i-quote"></use></svg></div><blockquote>A tailored beauty-studio demo brings services, real prices, a visit estimator, service finder, and book-by-message contact into one mobile-first page.</blockquote><div class="who"><div class="avatar">N</div><div><b>Nails Lashes Studio</b><span>Client demo · Chicago</span></div></div></article>
         </div>
         <div class="dots" id="highlightDots" aria-label="Choose highlight"></div>
       </div>
@@ -308,17 +376,17 @@ body.drawer-open{overflow:hidden}
     </section>
 
     <section id="pricing">
-      <span class="pill">Pricing</span>
-      <h2>Choose a <span class="accent">package</span></h2>
+      <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-dollar"></use></svg>Pricing</span>
+      <h2>My <span class="accent">Pricing</span></h2>
       <div class="pricing">
-        <article class="price"><div class="plan">Basic</div><h3>Have a design ready to build?</h3><div class="amount">Custom quote</div><ul><li>Your wireframe or reference</li><li>Responsive website build</li><li>Services, prices &amp; contact</li><li>Mobile-first layout</li><li>Launch-ready handover</li></ul><a href="#contact">Pick this package</a></article>
-        <article class="price featured"><div class="plan">Premium</div><h3>Need the design created too?</h3><div class="amount">Custom quote</div><ul><li>Design from scratch</li><li>Brand-matched UI/UX</li><li>Booking &amp; message features</li><li>Logo / identity direction</li><li>Priority project support</li></ul><a href="#contact">Pick this package</a></article>
+        <article class="price"><div class="plan"><svg class="icon" aria-hidden="true"><use href="#i-layout"></use></svg>Basic</div><h3>Have a design ready to build?</h3><div class="amount">Custom quote <small>/ project</small></div><ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Your wireframe or reference</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Responsive website build</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Services, prices &amp; contact</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Mobile-first layout</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Launch-ready handover</span></li></ul><a href="#contact">Pick this package <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></article>
+        <article class="price featured"><div class="plan"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg>Premium</div><h3>Need the design created too?</h3><div class="amount">Custom quote <small>/ project</small></div><ul><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Design from scratch</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Brand-matched UI/UX</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Booking &amp; message features</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Logo / identity direction</span></li><li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg><span>Priority project support</span></li></ul><a href="#contact">Pick this package <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg></a></article>
       </div>
-      <p class="custom-note">Don&rsquo;t see a package that matches your plan? <a href="#contact">Contact me</a> for a tailor-made quote.</p>
+      <p class="custom-note">Don&rsquo;t find any package match with your plan! <a href="#contact">Contact me</a> for a tailor-made quote.</p>
     </section>
 
     <section id="contact">
-      <span class="pill">Contact</span>
+      <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>Contact</span>
       <h2>Let&rsquo;s work <span class="accent">together</span></h2>
       <p><a class="bigmail" href="mailto:ratan.careerline@gmail.com">ratan.careerline@gmail.com</a></p>
       <form id="contactForm">
@@ -328,22 +396,22 @@ body.drawer-open{overflow:hidden}
         <div class="field"><label for="phone">Phone (optional)</label><input id="phone" type="tel" autocomplete="tel"></div>
         <div class="field"><label for="budget">Budget range</label><select id="budget"><option>Not sure yet</option><option>Small business site</option><option>Custom website</option><option>Web app</option></select></div>
         <div class="field full"><label for="message">Message <i>*</i></label><textarea id="message" rows="4" required placeholder="Tell me about your project"></textarea></div>
-        <button class="send" type="submit">Send Message</button>
+        <button class="send" type="submit"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>Send Message</button>
       </form>
     </section>
     <footer>&copy; Ratan Barmon &middot; Web Developer &amp; Website Designer</footer>
   </main>
 
   <nav class="sidenav" aria-label="Sections">
-    <a href="#introduce" data-tip="Introduce" aria-label="Introduce">&#8962;</a>
-    <a href="#about" data-tip="About" aria-label="About">&#9786;</a>
-    <a href="#resume" data-tip="Resume" aria-label="Resume">&#9776;</a>
-    <a href="#services" data-tip="Services" aria-label="Services">&#9638;</a>
-    <a href="#skills" data-tip="Skills" aria-label="Skills">&#9733;</a>
-    <a href="#projects" data-tip="Portfolio" aria-label="Portfolio">&#9635;</a>
-    <a href="#highlights" data-tip="Highlights" aria-label="Highlights">&#10077;</a>
-    <a href="#pricing" data-tip="Pricing" aria-label="Pricing">&#36;</a>
-    <a href="#contact" data-tip="Contact" aria-label="Contact">&#9993;</a>
+    <a href="#introduce" data-tip="Introduce" aria-label="Introduce"><svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg></a>
+    <a href="#about" data-tip="About" aria-label="About"><svg class="icon" aria-hidden="true"><use href="#i-user"></use></svg></a>
+    <a href="#resume" data-tip="Resume" aria-label="Resume"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"></use></svg></a>
+    <a href="#services" data-tip="Services" aria-label="Services"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg></a>
+    <a href="#skills" data-tip="Skills" aria-label="Skills"><svg class="icon" aria-hidden="true"><use href="#i-star"></use></svg></a>
+    <a href="#projects" data-tip="Portfolio" aria-label="Portfolio"><svg class="icon" aria-hidden="true"><use href="#i-layout"></use></svg></a>
+    <a href="#highlights" data-tip="Highlights" aria-label="Highlights"><svg class="icon" aria-hidden="true"><use href="#i-quote"></use></svg></a>
+    <a href="#pricing" data-tip="Pricing" aria-label="Pricing"><svg class="icon" aria-hidden="true"><use href="#i-dollar"></use></svg></a>
+    <a href="#contact" data-tip="Contact" aria-label="Contact"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg></a>
   </nav>
 </div>
 <script>
