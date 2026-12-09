@@ -15,8 +15,8 @@ a{color:inherit}.layout{display:block}
 .profile .top{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left}
 .logo{font-size:32px;font-weight:700;letter-spacing:-.03em;line-height:1}.logo span{color:var(--accent)}
 .role{color:var(--text);font-size:14px;text-align:right;line-height:1.45}
-.photo{margin:30px auto 28px;width:100%;aspect-ratio:1/1.18;border-radius:30px;overflow:hidden;background:#2b2b2b}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block}
+.photo{margin:26px auto 24px;width:100%;height:300px;border-radius:30px;overflow:hidden;background:#2b2b2b}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block;filter:grayscale(100%) contrast(1.05)}
 .profile h1{font-size:24px;font-weight:400;margin:0;line-height:1.35}
 .profile .based{color:var(--muted);margin:6px 0 2px;font-size:15px}
 .profile .mail{display:block;color:var(--text);font-size:17px;text-decoration:none;word-break:break-all}
@@ -134,9 +134,86 @@ main,footer{position:relative;z-index:1}.profile{z-index:20}.sidenav{z-index:20}
 .custom-note{color:var(--muted);margin-top:28px}.custom-note a{color:var(--accent)}
 @media(max-width:640px){.carousel{padding:34px 26px}.slide blockquote{font-size:20px}.pricing{grid-template-columns:1fr}.lines{padding:0 8px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Drake top controls + drawers */
+.top-controls{position:fixed;inset:0 0 auto 0;z-index:60;pointer-events:none}
+.icon-btn{pointer-events:auto;position:absolute;top:28px;width:54px;height:54px;border-radius:50%;border:1px solid var(--line);background:rgba(31,31,31,.88);color:#fff;display:grid;place-items:center;cursor:pointer;transition:.25s;backdrop-filter:blur(8px)}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.settings-btn{left:28px}.menu-btn{right:28px}
+.settings-btn svg{width:24px;height:24px;transition:transform .5s}.settings-btn:hover svg{transform:rotate(70deg)}
+.menu-btn span{display:block;width:24px;height:2px;background:currentColor;position:relative}
+.menu-btn span:before{content:"";position:absolute;left:0;top:-8px;width:24px;height:2px;background:currentColor}
+.drawer-overlay{position:fixed;inset:0;background:rgba(0,0,0,.62);opacity:0;pointer-events:none;transition:opacity .35s;z-index:70}
+.drawer-overlay.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;height:100dvh;width:min(420px,92vw);background:#191919;color:#fff;z-index:80;transition:transform .45s cubic-bezier(.22,1,.36,1);padding:34px 42px;overflow-y:auto;box-shadow:0 0 60px rgba(0,0,0,.45)}
+.settings-drawer{left:0;transform:translateX(-105%);border-right:1px solid #333}
+.menu-drawer{right:0;transform:translateX(105%);border-left:1px solid #333}
+.drawer.open{transform:translateX(0)}
+.drawer-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:42px}
+.drawer-title{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.drawer-close{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:transparent;color:#fff;font-size:24px;cursor:pointer;line-height:1}
+.drawer-close:hover{border-color:var(--accent);color:var(--accent)}
+.drawer h3{font-size:30px;font-weight:300;line-height:1.3;margin:0 0 14px}
+.drawer p{color:var(--muted)}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:30px 0}
+.swatch{height:52px;border-radius:50%;border:2px solid transparent;cursor:pointer;padding:0}
+.swatch.active{border-color:#fff;box-shadow:0 0 0 3px #191919,0 0 0 5px currentColor}
+.drawer-nav{display:grid}
+.drawer-nav a{display:flex;justify-content:space-between;align-items:center;padding:17px 0;border-bottom:1px solid #333;text-decoration:none;font-size:22px;font-weight:300;transition:.25s}
+.drawer-nav a:hover,.drawer-nav a.active{color:var(--accent);padding-left:8px}
+.drawer-nav small{font-size:12px;color:var(--muted)}
+.drawer-socials{display:flex;gap:10px;margin-top:36px}
+.drawer-socials a{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;text-decoration:none;color:var(--muted);font-size:12px;font-weight:600}
+.drawer-socials a:hover{border-color:var(--accent);color:var(--accent)}
+body.drawer-open{overflow:hidden}
+@media(max-width:640px){.icon-btn{top:16px;width:48px;height:48px}.settings-btn{left:16px}.menu-btn{right:16px}.drawer{padding:28px 28px}.photo{height:260px}}
 </style>
 </head>
 <body>
+
+<div class="top-controls">
+  <button class="icon-btn settings-btn" id="settingsBtn" type="button" aria-label="Open settings" aria-controls="settingsDrawer" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v3M12 18.2v3M2.8 12h3M18.2 12h3M5.5 5.5l2.1 2.1M16.4 16.4l2.1 2.1M18.5 5.5l-2.1 2.1M7.6 16.4l-2.1 2.1"/></svg>
+  </button>
+  <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-controls="menuDrawer" aria-expanded="false"><span aria-hidden="true"></span></button>
+</div>
+<div class="drawer-overlay" id="drawerOverlay"></div>
+<aside class="drawer settings-drawer" id="settingsDrawer" aria-hidden="true" aria-label="Settings">
+  <div class="drawer-head"><span class="drawer-title">Settings</span><button class="drawer-close" type="button" data-close aria-label="Close settings">&times;</button></div>
+  <h3>Color Settings</h3>
+  <p>Choose an accent color for the portfolio.</p>
+  <div class="swatches" id="swatches">
+    <button class="swatch active" type="button" data-color="#28e98c" style="background:#28e98c;color:#28e98c" aria-label="Mint"></button>
+    <button class="swatch" type="button" data-color="#e4b95b" style="background:#e4b95b;color:#e4b95b" aria-label="Gold"></button>
+    <button class="swatch" type="button" data-color="#ff6b6b" style="background:#ff6b6b;color:#ff6b6b" aria-label="Coral"></button>
+    <button class="swatch" type="button" data-color="#7c8cff" style="background:#7c8cff;color:#7c8cff" aria-label="Blue"></button>
+    <button class="swatch" type="button" data-color="#c792ea" style="background:#c792ea;color:#c792ea" aria-label="Purple"></button>
+    <button class="swatch" type="button" data-color="#ff9f43" style="background:#ff9f43;color:#ff9f43" aria-label="Orange"></button>
+    <button class="swatch" type="button" data-color="#4dd0e1" style="background:#4dd0e1;color:#4dd0e1" aria-label="Cyan"></button>
+    <button class="swatch" type="button" data-color="#f5f5f5" style="background:#f5f5f5;color:#f5f5f5" aria-label="White"></button>
+  </div>
+  <p>Default Drake mint is selected first.</p>
+</aside>
+<aside class="drawer menu-drawer" id="menuDrawer" aria-hidden="true" aria-label="Menu">
+  <div class="drawer-head"><span class="drawer-title">Menu</span><button class="drawer-close" type="button" data-close aria-label="Close menu">&times;</button></div>
+  <nav class="drawer-nav">
+    <a href="#introduce">Introduce <small>01</small></a>
+    <a href="#about">About <small>02</small></a>
+    <a href="#resume">Resume <small>03</small></a>
+    <a href="#services">Services <small>04</small></a>
+    <a href="#skills">Skills <small>05</small></a>
+    <a href="#projects">Portfolio <small>06</small></a>
+    <a href="#highlights">Highlights <small>07</small></a>
+    <a href="#pricing">Pricing <small>08</small></a>
+    <a href="#contact">Contact <small>09</small></a>
+  </nav>
+  <div class="drawer-socials">
+    <a href="https://github.com/ratanportal6-rgb" target="_blank" rel="noopener">GH</a>
+    <a href="https://www.instagram.com/ratanchandra621/" target="_blank" rel="noopener">IG</a>
+    <a href="https://www.linkedin.com/in/ratan-barmon-4aa846367/" target="_blank" rel="noopener">in</a>
+    <a href="mailto:ratan.careerline@gmail.com">@</a>
+  </div>
+</aside>
 <div class="lines" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 <div class="layout">
   <aside class="profile">
@@ -299,6 +376,33 @@ if(track&&dots){const slides=track.children.length;let cur=0,timer;
  let startX=null;track.addEventListener('touchstart',e=>startX=e.touches[0].clientX,{passive:true});
  track.addEventListener('touchend',e=>{if(startX===null)return;const dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>45)go(cur+(dx<0?1:-1),true);startX=null},{passive:true});
 }
+
+// Drake-style settings + menu drawers
+const overlay=document.getElementById('drawerOverlay');
+const drawers={settings:document.getElementById('settingsDrawer'),menu:document.getElementById('menuDrawer')};
+const drawerBtns={settings:document.getElementById('settingsBtn'),menu:document.getElementById('menuBtn')};
+let openDrawer=null;
+function setDrawer(name){
+  openDrawer=name;
+  Object.entries(drawers).forEach(([key,el])=>{
+    const isOpen=key===name;
+    el.classList.toggle('open',isOpen);
+    el.setAttribute('aria-hidden',String(!isOpen));
+    drawerBtns[key].setAttribute('aria-expanded',String(isOpen));
+  });
+  overlay.classList.toggle('open',!!name);
+  document.body.classList.toggle('drawer-open',!!name);
+}
+drawerBtns.settings.addEventListener('click',()=>setDrawer(openDrawer==='settings'?null:'settings'));
+drawerBtns.menu.addEventListener('click',()=>setDrawer(openDrawer==='menu'?null:'menu'));
+overlay.addEventListener('click',()=>setDrawer(null));
+document.querySelectorAll('[data-close]').forEach(btn=>btn.addEventListener('click',()=>setDrawer(null)));
+document.querySelectorAll('.drawer-nav a').forEach(a=>a.addEventListener('click',()=>setDrawer(null)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setDrawer(null)});
+document.querySelectorAll('#swatches .swatch').forEach(btn=>btn.addEventListener('click',()=>{
+  document.documentElement.style.setProperty('--accent',btn.dataset.color);
+  document.querySelectorAll('#swatches .swatch').forEach(b=>b.classList.toggle('active',b===btn));
+}));
 </script>
 </body>
 </html>
