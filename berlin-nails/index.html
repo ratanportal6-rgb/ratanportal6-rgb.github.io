@@ -51,7 +51,39 @@ img{max-width:100%}
 @media(max-width:900px){html{font-size:16.5px}.wrap,.container,.inner{width:calc(100% - 40px)!important}section{padding-top:60px!important;padding-bottom:60px!important}.card,.tile,.why-card,.owner-card,.panel{padding:24px!important}}
 @media(max-width:560px){html{font-size:16px}body{line-height:1.6}.wrap,.container,.inner{width:calc(100% - 32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}h1{font-size:clamp(2.35rem,11vw,3rem)!important}h2{font-size:clamp(1.8rem,8vw,2.25rem)!important}.grid,.grid3,.gallery{gap:16px!important}.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:20px!important;border-radius:16px!important}.btn,.btn-primary,.btn-outline,.pill-btn{padding:13px 20px!important}}
 </style>
-</head>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#fff6e8;--bt-ink:#241a10;--bt-accent:#d9481c;--bt-soft:#ffe0b8;--bt-card:#fffdf8;--bg:#fff6e8;--ink:#241a10;--accent:#d9481c;--soft:#ffe0b8;--card:#fffdf8;--line:transparent}
+html,body{background:#fff6e8!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Work Sans',system-ui,sans-serif!important;color:#241a10!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Archivo',serif!important;color:#241a10!important}
+header,.site-header,.topbar{background:#fff6e8f2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#241a10!important}
+.hero,.x-hero{color:#241a10!important}.hero p,.x-hero p,section p{color:#241a10!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#241a10!important}
+.kicker{color:#d9481c!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#d9481c!important;color:#fff!important;border:0!important;border-radius:8px!important}
+.chip,.x-chip,.filter,.badge{background:#ffe0b8!important;color:#241a10!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#d9481c!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#fffdf8!important;color:#241a10!important;border:0!important;border-top:8px solid #d9481c!important;border-radius:8px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#fffdf8!important;color:#241a10!important;border:1px solid #ffe0b8!important}
+td{border-bottom:1px solid #ffe0b8!important}
+a{color:#d9481c}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#241a10!important;color:#fff6e8!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#d9481c!important;color:#fff!important}
+.sticky{background:#241a10!important}.sticky a{background:#d9481c!important;color:#fff!important;border:0!important}
+.hero h1,.x-hero h1{letter-spacing:-.03em;text-transform:uppercase}
+html.x-dark body{background:#211407!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#211407f2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#33200f!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
+</style></head>
 <body class="v-berlin-nails">
 <nav><div class="wrap"><div class="logo">Berlin Nails</div><div class="links"><a href="#services">Leistungen</a><a href="#finder">Finde deine passende Leistung</a><a href="#gallery">Stil-Inspiration</a><a href="#faq">Fragen</a><a href="#book">Per Nachricht buchen</a></div></div></nav>
 <section class="hero"><div class="wrap grid"><div><p><span class="badge">Kreuzberg · Nagelstudio</span></p><h1>Nägel, die zu Berlin passen.</h1><p>Shellac Maniküre & Pediküre, Massage und Pflege in der Reichenberger Straße 176 — nahe U Kottbusser Tor.</p><p><span class="badge">★ 4,5 · 338 Bewertungen (öffentlich gelistete Bewertung)</span></p>

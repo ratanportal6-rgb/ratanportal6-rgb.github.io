@@ -47,6 +47,38 @@ html.x-dark input,html.x-dark select,html.x-dark textarea{background:#2e2430;col
 .x-est label{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.08)}
 .x-est input{width:auto}
 @media(max-width:640px){.x-wrap{width:calc(100% - 32px)}.x-hero{padding-top:36px}}
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#fff0f6;--bt-ink:#361527;--bt-accent:#c2255c;--bt-soft:#ffd6e7;--bt-card:#ffffff;--bg:#fff0f6;--ink:#361527;--accent:#c2255c;--soft:#ffd6e7;--card:#ffffff;--line:transparent}
+html,body{background:#fff0f6!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Nunito',system-ui,sans-serif!important;color:#361527!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Quicksand',serif!important;color:#361527!important}
+header,.site-header,.topbar{background:#fff0f6f2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#361527!important}
+.hero,.x-hero{color:#361527!important}.hero p,.x-hero p,section p{color:#361527!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#361527!important}
+.kicker{color:#c2255c!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#c2255c!important;color:#fff!important;border:0!important;border-radius:36px!important}
+.chip,.x-chip,.filter,.badge{background:#ffd6e7!important;color:#361527!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#c2255c!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#ffffff!important;color:#361527!important;border:0!important;border-top:0 solid #c2255c!important;border-radius:36px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#ffffff!important;color:#361527!important;border:1px solid #ffd6e7!important}
+td{border-bottom:1px solid #ffd6e7!important}
+a{color:#c2255c}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#361527!important;color:#fff0f6!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#c2255c!important;color:#fff!important}
+.sticky{background:#361527!important}.sticky a{background:#c2255c!important;color:#fff!important;border:0!important}
+.hero img,.x-hero img{border-radius:220px 220px 24px 24px!important}
+html.x-dark body{background:#2a0f1e!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#2a0f1ef2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#3d1830!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
 </style></head>
 <body><header><b><a href="index.html" style="color:inherit;text-decoration:none">DollStation</a></b><nav class="x-nav"><a class="" href="index.html">Home</a><a class="" href="services.html">Services</a><a class="on" href="gallery.html">Gallery</a><a class="" href="about.html">About</a><a class="" href="contact.html">Contact</a><button type="button" onclick="xTheme()" aria-label="Switch theme">◐</button></nav></header><main class="x-wrap"><div class="x-hero"><div class="kicker">DollStation</div><h1>Gallery</h1><p>Inspiration images (illustrative) — send a reference photo with your message if you have a look in mind.</p></div>
 <div class="x-tools"><button class="chip x-chip on" data-cat="all">All</button><button class="chip x-chip" data-cat="Nails">Nails</button></div><section style="padding-top:8px"><div class="x-gal"><figure class="x-fig" data-cat="Nails" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Gel-X Design"><figcaption>Gel-X Design</figcaption></figure></div></section>

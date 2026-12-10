@@ -19,7 +19,39 @@ img{max-width:100%}
 @media(max-width:900px){html{font-size:16.5px}.wrap,.container,.inner{width:calc(100% - 40px)!important}section{padding-top:60px!important;padding-bottom:60px!important}.card,.tile,.why-card,.owner-card,.panel{padding:24px!important}}
 @media(max-width:560px){html{font-size:16px}body{line-height:1.6}.wrap,.container,.inner{width:calc(100% - 32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}h1{font-size:clamp(2.35rem,11vw,3rem)!important}h2{font-size:clamp(1.8rem,8vw,2.25rem)!important}.grid,.grid3,.gallery{gap:16px!important}.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:20px!important;border-radius:16px!important}.btn,.btn-primary,.btn-outline,.pill-btn{padding:13px 20px!important}}
 </style>
-</head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#fff0f6;--bt-ink:#361527;--bt-accent:#c2255c;--bt-soft:#ffd6e7;--bt-card:#ffffff;--bg:#fff0f6;--ink:#361527;--accent:#c2255c;--soft:#ffd6e7;--card:#ffffff;--line:transparent}
+html,body{background:#fff0f6!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Nunito',system-ui,sans-serif!important;color:#361527!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Quicksand',serif!important;color:#361527!important}
+header,.site-header,.topbar{background:#fff0f6f2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#361527!important}
+.hero,.x-hero{color:#361527!important}.hero p,.x-hero p,section p{color:#361527!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#361527!important}
+.kicker{color:#c2255c!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#c2255c!important;color:#fff!important;border:0!important;border-radius:36px!important}
+.chip,.x-chip,.filter,.badge{background:#ffd6e7!important;color:#361527!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#c2255c!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#ffffff!important;color:#361527!important;border:0!important;border-top:0 solid #c2255c!important;border-radius:36px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#ffffff!important;color:#361527!important;border:1px solid #ffd6e7!important}
+td{border-bottom:1px solid #ffd6e7!important}
+a{color:#c2255c}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#361527!important;color:#fff0f6!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#c2255c!important;color:#fff!important}
+.sticky{background:#361527!important}.sticky a{background:#c2255c!important;color:#fff!important;border:0!important}
+.hero img,.x-hero img{border-radius:220px 220px 24px 24px!important}
+html.x-dark body{background:#2a0f1e!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#2a0f1ef2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#3d1830!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
+</style></head><body>
 <header><b>DollStation</b><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#finder">Finder</a><a href="#faq">FAQ</a><a href="#book">Book</a></nav><a class="btn" href="#book">Book now</a></header>
 <div class="hero"><div><div class="kicker">Stuttgart</div><h1>Gel-X design nails in Stuttgart.</h1><div class="badge">★ 5.0 · 1 review</div><p>Thu–Fri 9:30 AM–4:30 PM · Sat 9:30 AM–5 PM</p><p><a class="btn" href="#book">Book by message</a> <a class="btn" href="mailto:doll.station@web.de">Email us</a></p></div><img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=1000&q=80" alt="Beauty studio"></div>
 <section id="services"><h2>Services</h2><div class="grid"><article class="card"><h3>Gel-X Design</h3><p>Gel-X nails with design, from €70.</p><strong>from €70</strong><button onclick="pick('Gel-X Design')">Book this</button></article></div></section>
