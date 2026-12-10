@@ -19,7 +19,39 @@ img{max-width:100%}
 @media(max-width:900px){html{font-size:16.5px}.wrap,.container,.inner{width:calc(100% - 40px)!important}section{padding-top:60px!important;padding-bottom:60px!important}.card,.tile,.why-card,.owner-card,.panel{padding:24px!important}}
 @media(max-width:560px){html{font-size:16px}body{line-height:1.6}.wrap,.container,.inner{width:calc(100% - 32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}h1{font-size:clamp(2.35rem,11vw,3rem)!important}h2{font-size:clamp(1.8rem,8vw,2.25rem)!important}.grid,.grid3,.gallery{gap:16px!important}.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:20px!important;border-radius:16px!important}.btn,.btn-primary,.btn-outline,.pill-btn{padding:13px 20px!important}}
 </style>
-</head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#f6f0ff;--bt-ink:#33204f;--bt-accent:#8a4fff;--bt-soft:#e6dbff;--bt-card:#ffffff;--bg:#f6f0ff;--ink:#33204f;--accent:#8a4fff;--soft:#e6dbff;--card:#ffffff;--line:transparent}
+html,body{background:#f6f0ff!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Nunito',system-ui,sans-serif!important;color:#33204f!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Quicksand',serif!important;color:#33204f!important}
+header,.site-header,.topbar{background:#f6f0fff2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#33204f!important}
+.hero,.x-hero{color:#33204f!important}.hero p,.x-hero p,section p{color:#33204f!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#33204f!important}
+.kicker{color:#8a4fff!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#8a4fff!important;color:#fff!important;border:0!important;border-radius:34px!important}
+.chip,.x-chip,.filter,.badge{background:#e6dbff!important;color:#33204f!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#8a4fff!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#ffffff!important;color:#33204f!important;border:0!important;border-top:0 solid #8a4fff!important;border-radius:34px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#ffffff!important;color:#33204f!important;border:1px solid #e6dbff!important}
+td{border-bottom:1px solid #e6dbff!important}
+a{color:#8a4fff}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#33204f!important;color:#f6f0ff!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#8a4fff!important;color:#fff!important}
+.sticky{background:#33204f!important}.sticky a{background:#8a4fff!important;color:#fff!important;border:0!important}
+.hero h1,.x-hero h1{letter-spacing:-.03em;text-transform:uppercase}
+html.x-dark body{background:#1d1233!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#1d1233f2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#33204f!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
+</style></head><body>
 <header><b>Nail Fairy Shop</b><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#finder">Finder</a><a href="#faq">FAQ</a><a href="#book">Book</a></nav><a class="btn" href="#book">Book now</a></header>
 <div class="hero"><div><div class="kicker">Ridgewood, New York</div><h1>Freestyle nail art with a fairy touch.</h1><div class="badge">★ 4.9 · 87 reviews</div><p>Hours — message to confirm</p><p><a class="btn" href="#book">Book by message</a> <a class="btn" href="mailto:xwandasmonails@gmail.com">Email us</a></p></div><img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=1000&q=80" alt="Beauty studio"></div>
 <section id="services"><h2>Services</h2><div class="grid"><article class="card"><h3>Russian Manicure</h3><p>Russian manicure, priced by design.</p><strong>$75–165+</strong><button onclick="pick('Russian Manicure')">Book this</button></article><article class="card"><h3>Acrylic / Freestyle</h3><p>Acrylic and freestyle art sets.</p><strong>$75–165+</strong><button onclick="pick('Acrylic / Freestyle')">Book this</button></article><article class="card"><h3>Press-On Nails</h3><p>Custom press-on sets — message for details.</p><strong>Ask for price</strong><button onclick="pick('Press-On Nails')">Book this</button></article><article class="card"><h3>Nail Classes</h3><p>Training classes — message for dates.</p><strong>$300+</strong><button onclick="pick('Nail Classes')">Book this</button></article></div></section>

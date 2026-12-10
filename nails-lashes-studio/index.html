@@ -447,7 +447,39 @@ img{max-width:100%}
 @media(max-width:900px){html{font-size:16.5px}.wrap,.container,.inner{width:calc(100% - 40px)!important}section{padding-top:60px!important;padding-bottom:60px!important}.card,.tile,.why-card,.owner-card,.panel{padding:24px!important}}
 @media(max-width:560px){html{font-size:16px}body{line-height:1.6}.wrap,.container,.inner{width:calc(100% - 32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}h1{font-size:clamp(2.35rem,11vw,3rem)!important}h2{font-size:clamp(1.8rem,8vw,2.25rem)!important}.grid,.grid3,.gallery{gap:16px!important}.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:20px!important;border-radius:16px!important}.btn,.btn-primary,.btn-outline,.pill-btn{padding:13px 20px!important}}
 </style>
-</head>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Jost:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#faf3f1;--bt-ink:#24161c;--bt-accent:#a63d5c;--bt-soft:#f6e3e0;--bt-card:#ffffff;--bg:#faf3f1;--ink:#24161c;--accent:#a63d5c;--soft:#f6e3e0;--card:#ffffff;--line:transparent}
+html,body{background:#faf3f1!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Jost',system-ui,sans-serif!important;color:#24161c!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Cormorant Garamond',serif!important;color:#24161c!important}
+header,.site-header,.topbar{background:#faf3f1f2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#24161c!important}
+.hero,.x-hero{color:#24161c!important}.hero p,.x-hero p,section p{color:#24161c!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#24161c!important}
+.kicker{color:#a63d5c!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#a63d5c!important;color:#fff!important;border:0!important;border-radius:24px!important}
+.chip,.x-chip,.filter,.badge{background:#f6e3e0!important;color:#24161c!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#a63d5c!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#ffffff!important;color:#24161c!important;border:0!important;border-top:4px solid #a63d5c!important;border-radius:24px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#ffffff!important;color:#24161c!important;border:1px solid #f6e3e0!important}
+td{border-bottom:1px solid #f6e3e0!important}
+a{color:#a63d5c}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#24161c!important;color:#faf3f1!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#a63d5c!important;color:#fff!important}
+.sticky{background:#24161c!important}.sticky a{background:#a63d5c!important;color:#fff!important;border:0!important}
+.hero,.x-hero{background:radial-gradient(circle at 88% 12%,var(--bt-soft) 0 34%,transparent 35%)!important}
+html.x-dark body{background:#1c0f14!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#1c0f14f2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#2e1a22!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
+</style></head>
 <body>
 
 <div class="demo-bar"><strong>Demo</strong> — Not the official website <span>· A concept preview made for Nails Lashes Studio</span></div>

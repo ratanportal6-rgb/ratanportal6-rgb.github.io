@@ -19,7 +19,39 @@ img{max-width:100%}
 @media(max-width:900px){html{font-size:16.5px}.wrap,.container,.inner{width:calc(100% - 40px)!important}section{padding-top:60px!important;padding-bottom:60px!important}.card,.tile,.why-card,.owner-card,.panel{padding:24px!important}}
 @media(max-width:560px){html{font-size:16px}body{line-height:1.6}.wrap,.container,.inner{width:calc(100% - 32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}h1{font-size:clamp(2.35rem,11vw,3rem)!important}h2{font-size:clamp(1.8rem,8vw,2.25rem)!important}.grid,.grid3,.gallery{gap:16px!important}.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:20px!important;border-radius:16px!important}.btn,.btn-primary,.btn-outline,.pill-btn{padding:13px 20px!important}}
 </style>
-</head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#f2f4fa;--bt-ink:#1e2a4a;--bt-accent:#3556a8;--bt-soft:#d8e0f4;--bt-card:#ffffff;--bg:#f2f4fa;--ink:#1e2a4a;--accent:#3556a8;--soft:#d8e0f4;--card:#ffffff;--line:transparent}
+html,body{background:#f2f4fa!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Manrope',system-ui,sans-serif!important;color:#1e2a4a!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Libre Baskerville',serif!important;color:#1e2a4a!important}
+header,.site-header,.topbar{background:#f2f4faf2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#1e2a4a!important}
+.hero,.x-hero{color:#1e2a4a!important}.hero p,.x-hero p,section p{color:#1e2a4a!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#1e2a4a!important}
+.kicker{color:#3556a8!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#3556a8!important;color:#fff!important;border:0!important;border-radius:16px!important}
+.chip,.x-chip,.filter,.badge{background:#d8e0f4!important;color:#1e2a4a!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#3556a8!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#ffffff!important;color:#1e2a4a!important;border:0!important;border-top:6px solid #3556a8!important;border-radius:16px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#ffffff!important;color:#1e2a4a!important;border:1px solid #d8e0f4!important}
+td{border-bottom:1px solid #d8e0f4!important}
+a{color:#3556a8}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#1e2a4a!important;color:#f2f4fa!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#3556a8!important;color:#fff!important}
+.sticky{background:#1e2a4a!important}.sticky a{background:#3556a8!important;color:#fff!important;border:0!important}
+.hero,.x-hero{background:var(--bt-soft)!important;border-radius:0 0 36px 36px}
+html.x-dark body{background:#10182e!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#10182ef2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#1e2a4a!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
+</style></head><body>
 <header><b>Lashes by Mel</b><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#finder">Finder</a><a href="#faq">FAQ</a><a href="#book">Book</a></nav><a class="btn" href="#book">Book now</a></header>
 <div class="hero"><div><div class="kicker">Ottawa (Barrhaven)</div><h1>Classic to mega volume, from a cosy home studio.</h1><div class="badge">★ 5.0 · 7 reviews</div><p>Mon–Thu 9 AM–9 PM · Fri 9 AM–8 PM · Weekends closed</p><p><a class="btn" href="#book">Book by message</a> <a class="btn" href="mailto:nilanmelanie@gmail.com">Email us</a></p></div><img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=1000&q=80" alt="Beauty studio"></div>
 <section id="services"><h2>Services</h2><div class="grid"><article class="card"><h3>Classic Lashes</h3><p>Classic full set.</p><strong>$100</strong><button onclick="pick('Classic Lashes')">Book this</button></article><article class="card"><h3>Mega Volume</h3><p>Mega volume full set.</p><strong>$140</strong><button onclick="pick('Mega Volume')">Book this</button></article><article class="card"><h3>Fills</h3><p>Lash fills.</p><strong>$65–75</strong><button onclick="pick('Fills')">Book this</button></article><article class="card"><h3>Tooth Gems</h3><p>Tooth gem appointment.</p><strong>$60</strong><button onclick="pick('Tooth Gems')">Book this</button></article></div></section>

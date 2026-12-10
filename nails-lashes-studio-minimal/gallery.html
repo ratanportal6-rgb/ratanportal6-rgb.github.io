@@ -68,6 +68,38 @@ html.x-dark input,html.x-dark select,html.x-dark textarea{background:#2e2430;col
 .x-est label{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.08)}
 .x-est input{width:auto}
 @media(max-width:640px){.x-wrap{width:calc(100% - 32px)}.x-hero{padding-top:36px}}
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#fff9f4;--bt-ink:#2b211f;--bt-accent:#c96f7b;--bt-soft:#f7e3e1;--bt-card:#ffffff;--bg:#fff9f4;--ink:#2b211f;--accent:#c96f7b;--soft:#f7e3e1;--card:#ffffff;--line:transparent}
+html,body{background:#fff9f4!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Inter',system-ui,sans-serif!important;color:#2b211f!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Fraunces',serif!important;color:#2b211f!important}
+header,.site-header,.topbar{background:#fff9f4f2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#2b211f!important}
+.hero,.x-hero{color:#2b211f!important}.hero p,.x-hero p,section p{color:#2b211f!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#2b211f!important}
+.kicker{color:#c96f7b!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#c96f7b!important;color:#fff!important;border:0!important;border-radius:28px!important}
+.chip,.x-chip,.filter,.badge{background:#f7e3e1!important;color:#2b211f!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#c96f7b!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#ffffff!important;color:#2b211f!important;border:0!important;border-top:0 solid #c96f7b!important;border-radius:28px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#ffffff!important;color:#2b211f!important;border:1px solid #f7e3e1!important}
+td{border-bottom:1px solid #f7e3e1!important}
+a{color:#c96f7b}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#2b211f!important;color:#fff9f4!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#c96f7b!important;color:#fff!important}
+.sticky{background:#2b211f!important}.sticky a{background:#c96f7b!important;color:#fff!important;border:0!important}
+.hero img,.x-hero img{border-radius:220px 220px 24px 24px!important}
+html.x-dark body{background:#241816!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#241816f2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#352422!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
 </style></head>
 <body><header><b><a href="index.html" style="color:inherit;text-decoration:none">Nails Lashes Studio</a></b><nav class="x-nav"><a class="" href="index.html">Home</a><a class="" href="services.html">Services</a><a class="on" href="gallery.html">Gallery</a><a class="" href="about.html">About</a><a class="" href="contact.html">Contact</a><button type="button" onclick="xTheme()" aria-label="Switch theme">◐</button></nav></header><main class="x-wrap"><div class="x-hero"><div class="kicker">Nails Lashes Studio</div><h1>Gallery</h1><p>Inspiration images (illustrative) — send a reference photo with your message if you have a look in mind.</p></div>
 <div class="x-tools"><button class="chip x-chip on" data-cat="all">All</button><button class="chip x-chip" data-cat="Brows">Brows</button><button class="chip x-chip" data-cat="Lashes">Lashes</button><button class="chip x-chip" data-cat="Nails">Nails</button></div><section style="padding-top:8px"><div class="x-gal"><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Classic Full Set"><figcaption>Classic Full Set</figcaption></figure><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Hybrid Full Set"><figcaption>Hybrid Full Set</figcaption></figure><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Volume Full Set"><figcaption>Volume Full Set</figcaption></figure><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Mega Volume"><figcaption>Mega Volume</figcaption></figure><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Lash Refills"><figcaption>Lash Refills</figcaption></figure><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Eyelash Lift + Tint"><figcaption>Eyelash Lift + Tint</figcaption></figure><figure class="x-fig" data-cat="Brows" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Eyebrow Wax &amp; Shape"><figcaption>Eyebrow Wax &amp; Shape</figcaption></figure><figure class="x-fig" data-cat="Brows" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Eyebrow Wax + Tint"><figcaption>Eyebrow Wax + Tint</figcaption></figure></div></section>

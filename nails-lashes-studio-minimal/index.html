@@ -51,7 +51,39 @@ img{max-width:100%}
 @media(max-width:900px){html{font-size:16.5px}.wrap,.container,.inner{width:calc(100% - 40px)!important}section{padding-top:60px!important;padding-bottom:60px!important}.card,.tile,.why-card,.owner-card,.panel{padding:24px!important}}
 @media(max-width:560px){html{font-size:16px}body{line-height:1.6}.wrap,.container,.inner{width:calc(100% - 32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}h1{font-size:clamp(2.35rem,11vw,3rem)!important}h2{font-size:clamp(1.8rem,8vw,2.25rem)!important}.grid,.grid3,.gallery{gap:16px!important}.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:20px!important;border-radius:16px!important}.btn,.btn-primary,.btn-outline,.pill-btn{padding:13px 20px!important}}
 </style>
-</head>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#fff9f4;--bt-ink:#2b211f;--bt-accent:#c96f7b;--bt-soft:#f7e3e1;--bt-card:#ffffff;--bg:#fff9f4;--ink:#2b211f;--accent:#c96f7b;--soft:#f7e3e1;--card:#ffffff;--line:transparent}
+html,body{background:#fff9f4!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Inter',system-ui,sans-serif!important;color:#2b211f!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Fraunces',serif!important;color:#2b211f!important}
+header,.site-header,.topbar{background:#fff9f4f2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#2b211f!important}
+.hero,.x-hero{color:#2b211f!important}.hero p,.x-hero p,section p{color:#2b211f!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#2b211f!important}
+.kicker{color:#c96f7b!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#c96f7b!important;color:#fff!important;border:0!important;border-radius:28px!important}
+.chip,.x-chip,.filter,.badge{background:#f7e3e1!important;color:#2b211f!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#c96f7b!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#ffffff!important;color:#2b211f!important;border:0!important;border-top:0 solid #c96f7b!important;border-radius:28px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#ffffff!important;color:#2b211f!important;border:1px solid #f7e3e1!important}
+td{border-bottom:1px solid #f7e3e1!important}
+a{color:#c96f7b}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#2b211f!important;color:#fff9f4!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#c96f7b!important;color:#fff!important}
+.sticky{background:#2b211f!important}.sticky a{background:#c96f7b!important;color:#fff!important;border:0!important}
+.hero img,.x-hero img{border-radius:220px 220px 24px 24px!important}
+html.x-dark body{background:#241816!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#241816f2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#352422!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
+</style></head>
 <body>
 <div class="topbar"><div class="wrap"><span>643 W Grand Ave, Chicago · Open every day 9 AM–9 PM</span><span><a href="tel:+13127649271">(312) 764-9271</a> · <a href="https://www.instagram.com/nails_lashes_studio_chicago" target="_blank" rel="noopener">Instagram</a></span></div></div>
 <header><div class="wrap"><nav><div class="logo">Nails <span>Lashes</span> Studio</div><div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#prices">Prices</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a></div><a class="btn" href="#book">Book Now</a></nav></div></header>

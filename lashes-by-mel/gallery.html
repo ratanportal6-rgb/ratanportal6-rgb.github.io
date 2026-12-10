@@ -47,6 +47,38 @@ html.x-dark input,html.x-dark select,html.x-dark textarea{background:#2e2430;col
 .x-est label{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.08)}
 .x-est input{width:auto}
 @media(max-width:640px){.x-wrap{width:calc(100% - 32px)}.x-hero{padding-top:36px}}
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#f2f4fa;--bt-ink:#1e2a4a;--bt-accent:#3556a8;--bt-soft:#d8e0f4;--bt-card:#ffffff;--bg:#f2f4fa;--ink:#1e2a4a;--accent:#3556a8;--soft:#d8e0f4;--card:#ffffff;--line:transparent}
+html,body{background:#f2f4fa!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Manrope',system-ui,sans-serif!important;color:#1e2a4a!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Libre Baskerville',serif!important;color:#1e2a4a!important}
+header,.site-header,.topbar{background:#f2f4faf2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#1e2a4a!important}
+.hero,.x-hero{color:#1e2a4a!important}.hero p,.x-hero p,section p{color:#1e2a4a!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#1e2a4a!important}
+.kicker{color:#3556a8!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#3556a8!important;color:#fff!important;border:0!important;border-radius:16px!important}
+.chip,.x-chip,.filter,.badge{background:#d8e0f4!important;color:#1e2a4a!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#3556a8!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#ffffff!important;color:#1e2a4a!important;border:0!important;border-top:6px solid #3556a8!important;border-radius:16px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#ffffff!important;color:#1e2a4a!important;border:1px solid #d8e0f4!important}
+td{border-bottom:1px solid #d8e0f4!important}
+a{color:#3556a8}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#1e2a4a!important;color:#f2f4fa!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#3556a8!important;color:#fff!important}
+.sticky{background:#1e2a4a!important}.sticky a{background:#3556a8!important;color:#fff!important;border:0!important}
+.hero,.x-hero{background:var(--bt-soft)!important;border-radius:0 0 36px 36px}
+html.x-dark body{background:#10182e!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#10182ef2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#1e2a4a!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
 </style></head>
 <body><header><b><a href="index.html" style="color:inherit;text-decoration:none">Lashes by Mel</a></b><nav class="x-nav"><a class="" href="index.html">Home</a><a class="" href="services.html">Services</a><a class="on" href="gallery.html">Gallery</a><a class="" href="about.html">About</a><a class="" href="contact.html">Contact</a><button type="button" onclick="xTheme()" aria-label="Switch theme">◐</button></nav></header><main class="x-wrap"><div class="x-hero"><div class="kicker">Lashes by Mel</div><h1>Gallery</h1><p>Inspiration images (illustrative) — send a reference photo with your message if you have a look in mind.</p></div>
 <div class="x-tools"><button class="chip x-chip on" data-cat="all">All</button><button class="chip x-chip" data-cat="Lashes">Lashes</button><button class="chip x-chip" data-cat="Products &amp; More">Products &amp; More</button></div><section style="padding-top:8px"><div class="x-gal"><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Classic Lashes"><figcaption>Classic Lashes</figcaption></figure><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Mega Volume"><figcaption>Mega Volume</figcaption></figure><figure class="x-fig" data-cat="Products &amp; More" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Fills"><figcaption>Fills</figcaption></figure><figure class="x-fig" data-cat="Products &amp; More" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Tooth Gems"><figcaption>Tooth Gems</figcaption></figure></div></section>
