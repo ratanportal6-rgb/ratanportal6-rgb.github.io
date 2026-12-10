@@ -91,4 +91,14 @@ function calc(){var mn=0,mx=0;document.querySelectorAll('.estitem:checked').forE
 var el=document.getElementById('estTotal');if(el)el.textContent=(mn===mx?mn+' €':mn+'–'+mx+' €');}
 function setLang(l){document.querySelectorAll('.t').forEach(function(e){e.textContent=e.dataset[l];});document.documentElement.lang=l;}
 upd();
-</script></body></html>
+</script><!--x-expand--><style id="x-expand-css">
+.x-pagenav{position:fixed;left:14px;bottom:76px;z-index:60;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100vw - 28px)}
+.x-pagenav a{background:rgba(20,16,20,.88);color:#fff;padding:9px 14px;border-radius:999px;text-decoration:none;font-size:.92rem}
+.x-themebtn{position:fixed;right:14px;top:76px;z-index:60;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,16,20,.88);color:#fff;cursor:pointer;font-size:1.1rem;padding:0!important}
+html.x-dark body{background:#161216!important;color:#f6eef3!important}
+html.x-dark .card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile{background:#241c24!important;color:#f6eef3!important}
+html.x-dark header{background:rgba(22,18,22,.94)!important;color:#f6eef3!important}
+html.x-dark header a{color:#f6eef3!important}
+</style><nav class="x-pagenav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<button class="x-themebtn" onclick="document.documentElement.classList.toggle('x-dark');try{localStorage.setItem('theme-lashes-by-eriko',document.documentElement.classList.contains('x-dark')?'dark':'light')}catch(e){}" aria-label="Switch theme">◐</button>
+<script>try{if(localStorage.getItem('theme-lashes-by-eriko')==='dark')document.documentElement.classList.add('x-dark')}catch(e){}</script></body></html>
