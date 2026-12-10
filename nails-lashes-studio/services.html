@@ -1,0 +1,561 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Services — Nails Lashes Studio</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Jost:wght@300;400;500;600&amp;display=swap"><style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#faf3f1;
+    --bg-rose:#f6e3e0;
+    --ink:#24161c;
+    --ink-soft:#5d4a52;
+    --muted:#857078;
+    --line:#ecdeda;
+    --accent:#9a4356;
+    --accent-dark:#7c3143;
+    --accent-soft:#fbeef0;
+    --gold:#b08d5f;
+    --dark:#1e1218;
+    --dark-2:#2a1a22;
+    --dark-text:#f7ecec;
+    --dark-muted:#cbb4ba;
+    --card:#ffffff;
+    --shadow:0 18px 40px rgba(60,25,35,.10);
+    --radius:20px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#171016;
+      --bg-soft:#1f161d;
+      --bg-rose:#2a1c24;
+      --ink:#f6eaec;
+      --ink-soft:#d8c2c8;
+      --muted:#a68f97;
+      --line:#3a2831;
+      --accent:#e08a9c;
+      --accent-dark:#efaebc;
+      --accent-soft:#2e1e27;
+      --card:#20161d;
+      --shadow:0 18px 40px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Jost",system-ui,-apple-system,Segoe UI,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.6;
+    font-weight:300;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3,.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  @media(max-width:560px){.wrap{width:calc(100% - 32px)}}
+
+  /* Demo banner */
+  .demo-bar{
+    background:var(--dark);color:#ffe9ec;text-align:center;
+    font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;
+    padding:10px 16px;
+  }
+  .demo-bar strong{color:#fff;font-weight:600}
+  .demo-bar span{opacity:.85;text-transform:none;letter-spacing:.02em}
+  @media(max-width:560px){.demo-bar{font-size:.72rem;letter-spacing:.1em;padding:9px 12px;line-height:1.55}}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:40;
+    background:color-mix(in srgb, var(--bg) 92%, transparent);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand{text-decoration:none;line-height:1}
+  .brand .b1{font-family:"Cormorant Garamond",serif;font-size:1.65rem;font-weight:700;letter-spacing:.01em;display:block}
+  .brand .b2{font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:var(--accent);font-weight:500;display:block;margin-top:3px}
+  nav.main{display:flex;gap:28px;align-items:center}
+  nav.main a{text-decoration:none;font-size:.92rem;font-weight:400;letter-spacing:.04em;color:var(--ink-soft)}
+  nav.main a:hover{color:var(--accent)}
+  nav.main a.btn-primary{color:#fff;white-space:nowrap}
+  @media(prefers-color-scheme:dark){nav.main a.btn-primary{color:#1e1218}}
+  @media(max-width:560px){
+    .brand .b1{font-size:1.28rem}
+    .brand .b2{font-size:.55rem;letter-spacing:.3em}
+    header .btn{min-height:42px;padding:8px 14px;font-size:.85rem}
+    .header-in{gap:10px}
+  }
+  @media(max-width:400px){
+    .brand .b1{font-size:1.12rem}
+    .brand .b2{font-size:.5rem;letter-spacing:.22em}
+    .demo-bar{font-size:.68rem;letter-spacing:.08em}
+    section{padding:48px 0}
+    .hero-card{padding:12px 14px}
+  }
+  @media(max-width:760px){
+    .header-in{flex-wrap:wrap;gap:10px 16px}
+    nav.main{flex:1 1 100%;justify-content:flex-start;flex-wrap:wrap;gap:6px 14px;border-top:1px solid var(--line);padding-top:10px}
+    nav.main a{font-size:.9rem;padding:6px 2px}
+    nav.main a.btn-primary{min-height:42px;padding:8px 16px;font-size:.88rem;margin-left:auto}
+  }
+  @media(max-width:420px){nav.main{gap:4px 10px}nav.main a{font-size:.84rem}nav.main a.btn-primary{margin-left:0}}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    min-height:48px;padding:12px 22px;border-radius:999px;
+    text-decoration:none;font-weight:500;font-size:.95rem;letter-spacing:.03em;
+    border:1px solid transparent;cursor:pointer;transition:.2s;text-align:center;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:var(--accent-dark)}
+  @media(prefers-color-scheme:dark){.btn-primary{color:#1e1218}}
+  .btn-outline{border-color:var(--line);color:var(--ink);background:transparent}
+  .btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+  .btn-light{background:#fff;color:#24161c}
+  .btn-ghostlight{border-color:rgba(255,255,255,.35);color:#fff;background:transparent}
+  header .btn{min-height:44px;padding:9px 18px;font-size:.9rem}
+
+  /* Hero */
+  .hero{overflow:hidden;background:var(--bg-soft)}
+  .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:0;align-items:stretch}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+  .hero-copy{padding:64px 48px 64px 0;display:flex;flex-direction:column;justify-content:center}
+  @media(max-width:860px){.hero-copy{padding:40px 0 36px}}
+  .hero-copy .loc{
+    display:inline-flex;align-items:center;gap:8px;align-self:flex-start;
+    font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;color:var(--accent);
+    border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;margin-bottom:22px;
+  }
+  .hero-copy h1{font-size:clamp(2.5rem,6.2vw,4.9rem);letter-spacing:-.01em}
+  .hero-copy h1 em{font-style:italic;color:var(--accent)}
+  .hero-copy p.lede{font-size:1.13rem;color:var(--ink-soft);max-width:34em;margin:20px 0 0}
+  .rating-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:22px;font-size:.95rem;color:var(--ink-soft)}
+  .stars{color:var(--gold);letter-spacing:2px;font-size:1.05rem;line-height:1}
+  .stars .dim{opacity:.35}
+  .rating-row strong{color:var(--ink);font-weight:600}
+  .open-pill{display:inline-flex;align-items:center;gap:7px;font-weight:500;color:var(--ink)}
+  .dot{width:9px;height:9px;border-radius:50%;background:#3d9e63;box-shadow:0 0 0 4px rgba(61,158,99,.18)}
+  .dot.closed{background:#c2543a;box-shadow:0 0 0 4px rgba(194,84,58,.16)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .hero-cta .btn{flex:0 1 auto}
+  @media(max-width:480px){.hero-cta .btn{flex:1 1 100%}}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:28px;padding-top:22px;border-top:1px solid var(--line);font-size:.93rem;color:var(--ink-soft)}
+  .hero-meta b{color:var(--ink);font-weight:500}
+  .hero-media{position:relative;min-height:420px}
+  @media(max-width:860px){.hero-media{min-height:340px;order:-1;margin:0 -20px}.hero-media img{object-position:66% 26%}}
+  @media(max-width:560px){.hero-media{margin:0 -16px}}
+  .hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+  .hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg-soft) 0%,transparent 22%)}
+  @media(max-width:860px){.hero-media::after{background:linear-gradient(0deg,var(--bg-soft) 0%,transparent 26%)}}
+  .hero-card{
+    position:absolute;z-index:2;left:22px;bottom:22px;background:var(--card);border:1px solid var(--line);
+    border-radius:16px;box-shadow:var(--shadow);padding:14px 18px;max-width:290px;
+  }
+  @media(max-width:860px){.hero-card{left:16px;right:16px;bottom:16px;max-width:none}}
+  .hero-card .hc-t{font-family:"Cormorant Garamond",serif;font-size:1.25rem;font-weight:700;line-height:1.1}
+  .hero-card p{margin:4px 0 0;font-size:.88rem;color:var(--ink-soft)}
+
+  /* Marquee */
+  .strip{background:var(--dark);color:var(--dark-text);overflow:hidden;padding:14px 0}
+  .strip-in{display:flex;gap:0;white-space:nowrap;width:max-content;animation:scroll 30s linear infinite}
+  .strip span{font-family:"Cormorant Garamond",serif;font-size:1.2rem;font-style:italic;padding:0 18px}
+  .strip i{color:var(--gold);font-style:normal}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+  @media(prefers-reduced-motion:reduce){.strip-in{animation:none}}
+
+  section{padding:76px 0}
+  @media(max-width:640px){section{padding:54px 0}}
+  section[id]{scroll-margin-top:96px}
+  @media(max-width:760px){section[id]{scroll-margin-top:158px}}
+  .sec-head{max-width:640px;margin-bottom:36px}
+  .sec-head.center{margin-inline:auto;text-align:center}
+  .sec-head h2{font-size:clamp(2rem,4.4vw,3rem)}
+  .sec-head h2 em{font-style:italic;color:var(--accent)}
+  .sec-head p{color:var(--ink-soft);margin:12px 0 0;font-size:1.05rem}
+  .kicker{font-size:.78rem;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);font-weight:600;margin:0 0 12px}
+
+  /* Services */
+  .tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+  .tab{
+    min-height:48px;padding:11px 22px;border-radius:999px;border:1px solid var(--line);
+    background:var(--card);color:var(--ink-soft);font:inherit;font-weight:500;font-size:.98rem;cursor:pointer;
+  }
+  .tab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  @media(prefers-color-scheme:dark){.tab[aria-selected="true"]{background:var(--accent);color:#1e1218;border-color:var(--accent)}}
+  @media(max-width:560px){
+    .tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .tab{width:100%;padding:11px 8px;font-size:.95rem}
+  }
+  .panel{display:none}
+  .panel.active{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:start;animation:fade .35s ease}
+  @media(max-width:820px){.panel.active{grid-template-columns:1fr}}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  @media(prefers-reduced-motion:reduce){.panel.active{animation:none}}
+  .panel figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .panel figure img{width:100%;height:100%;min-height:300px;object-fit:cover;aspect-ratio:4/3.4}
+  .panel figcaption{font-size:.85rem;color:var(--muted);padding:10px 2px 0}
+  .price-list{list-style:none;margin:0;padding:0}
+  .price-list li{
+    display:flex;align-items:baseline;gap:12px;padding:15px 2px;border-bottom:1px dashed var(--line);
+  }
+  .price-list li:first-child{padding-top:2px}
+  .price-list .name{font-weight:400;font-size:1.06rem}
+  .price-list .note{display:block;font-size:.88rem;color:var(--muted);font-weight:300}
+  .price-list .dots{flex:1;min-width:18px;border-bottom:1px dotted var(--line);transform:translateY(-4px)}
+  @media(max-width:560px){
+    .price-list li{gap:9px}
+    .price-list .name{font-size:1rem}
+    .price-list .price{font-size:1.22rem}
+  }
+  .price-list .price{font-family:"Cormorant Garamond",serif;font-size:1.35rem;font-weight:700;color:var(--accent);white-space:nowrap}
+  .panel .book-row{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .panel .book-row small{color:var(--muted)}
+  .range-box{
+    background:var(--accent-soft);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:6px;
+  }
+  .range-box .big{font-family:"Cormorant Garamond",serif;font-size:2rem;font-weight:700;color:var(--accent);line-height:1}
+  .range-box p{margin:8px 0 0;color:var(--ink-soft);font-size:.98rem}
+
+  /* Why */
+  .why{background:var(--bg-soft)}
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  @media(max-width:960px){.why-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.why-grid{grid-template-columns:1fr}}
+  .why-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+  .why-card .ic{
+    width:48px;height:48px;border-radius:14px;background:var(--accent-soft);color:var(--accent);
+    display:grid;place-items:center;margin-bottom:16px;
+  }
+  .why-card h3{font-size:1.45rem;margin-bottom:8px}
+  .why-card p{margin:0;color:var(--ink-soft);font-size:.97rem}
+  .why-card .stat{font-family:"Cormorant Garamond",serif;font-size:2.4rem;font-weight:700;color:var(--accent);line-height:1}
+
+  /* Gallery */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media(max-width:820px){.gallery{grid-template-columns:repeat(2,1fr)}}
+  .gallery figure{margin:0;border-radius:16px;overflow:hidden;position:relative}
+  .gallery img{width:100%;height:100%;aspect-ratio:1/1.15;object-fit:cover}
+  .gallery figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;color:#fff;font-size:.9rem;font-weight:500;letter-spacing:.04em;
+    background:linear-gradient(transparent,rgba(20,8,13,.72));
+  }
+
+  /* Visit */
+  .visit{background:var(--dark);color:var(--dark-text)}
+  .visit h2{color:#fff}
+  .visit .kicker{color:#e8a3b2}
+  .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+  @media(max-width:820px){.visit-grid{grid-template-columns:1fr}}
+  .visit p,.visit li{color:var(--dark-muted)}
+  .visit a{color:#fff}
+  .visit a.btn-light{color:#24161c}
+  .info-list{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:18px}
+  .info-list li{display:flex;gap:14px;align-items:flex-start}
+  .info-list .ic{flex:0 0 42px;width:42px;height:42px;border-radius:12px;background:var(--dark-2);display:grid;place-items:center;color:#e8a3b2}
+  .info-list b{display:block;color:#fff;font-weight:500;font-size:1rem}
+  .info-list span{font-size:.97rem}
+  .hours{width:100%;border-collapse:collapse;margin-top:6px}
+  .hours td{padding:11px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:1rem}
+  .hours td:last-child{text-align:right;color:#fff;font-weight:400;white-space:nowrap}
+  .hours tr.today td{color:#fff}
+  .hours tr.today td:first-child{font-weight:500}
+  .today-badge{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;background:var(--accent);color:#fff;border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:2px}
+  .visit .btn{margin-top:24px;margin-right:10px}
+  @media(max-width:560px){
+    .visit .btn{display:flex;width:100%;margin:12px 0 0}
+    .visit a.btn:first-of-type{margin-top:24px}
+    .cta .row .btn{flex:1 1 100%}
+  }
+
+  /* CTA */
+  .cta{text-align:center}
+  .cta h2{font-size:clamp(2.2rem,5vw,3.4rem)}
+  .cta h2 em{font-style:italic;color:var(--accent)}
+  .cta p{color:var(--ink-soft);max-width:36em;margin:14px auto 0}
+  .cta .row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:28px}
+
+  footer{border-top:1px solid var(--line);padding:36px 0 110px;background:var(--bg-soft)}
+  @media(min-width:761px){footer{padding-bottom:36px}}
+  .foot-grid{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:flex-start}
+  footer p{color:var(--muted);font-size:.9rem;max-width:52em;margin:10px 0 0}
+  footer .demo-note{
+    border:1px dashed var(--accent);color:var(--ink-soft);border-radius:14px;padding:14px 18px;font-size:.92rem;max-width:640px;background:var(--card);
+  }
+  footer .demo-note strong{color:var(--accent)}
+
+  /* Reviews strip */
+  .reviews-strip{background:var(--bg-rose);border-block:1px solid var(--line);padding:28px 0}
+  .reviews-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px}
+  .reviews-main{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .reviews-score{font-family:"Cormorant Garamond",serif;font-size:3.4rem;font-weight:700;line-height:1;color:var(--accent)}
+  .reviews-meta b{display:block;font-size:1.05rem;font-weight:600}
+  .reviews-meta span{color:var(--ink-soft);font-size:.95rem}
+  .reviews-badges{display:flex;flex-wrap:wrap;gap:10px}
+  .r-badge{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:.9rem;font-weight:500}
+  .r-badge b{color:var(--accent)}
+
+  /* Estimator + Finder shared */
+  .tool-card{background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);overflow:hidden}
+  .estimator{background:var(--bg-soft)}
+  .est-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:0}
+  @media(max-width:860px){.est-grid{grid-template-columns:1fr}}
+  .est-left{padding:28px}
+  @media(max-width:560px){.est-left{padding:20px 16px}}
+  .est-group{margin-bottom:22px}
+  .est-group:last-child{margin-bottom:0}
+  .est-group h3{font-size:1.35rem;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+  .est-group h3 span{font-family:"Jost",sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;background:var(--accent-soft);color:var(--accent);border:1px solid var(--line);padding:4px 9px;border-radius:999px;font-weight:600}
+  .est-options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media(max-width:560px){.est-options{grid-template-columns:1fr}}
+  .est-option{display:flex;gap:12px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:13px 14px;cursor:pointer;background:var(--bg);transition:.15s}
+  .est-option:hover{border-color:var(--accent)}
+  .est-option:has(input:checked){border-color:var(--accent);background:var(--accent-soft);box-shadow:0 0 0 1px var(--accent) inset}
+  .est-option input{width:20px;height:20px;margin-top:2px;accent-color:var(--accent);flex:none;cursor:pointer}
+  .est-option .eo-name{font-weight:500;font-size:.98rem;line-height:1.3;display:block}
+  .est-option .eo-meta{font-size:.86rem;color:var(--muted);display:block;margin-top:2px}
+  .est-option .eo-price{margin-left:auto;font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.2rem;color:var(--accent);white-space:nowrap}
+  .est-summary{background:var(--dark);color:var(--dark-text);padding:28px;display:flex;flex-direction:column}
+  @media(max-width:560px){.est-summary{padding:22px 18px}}
+  .est-summary h3{color:#fff;font-size:1.7rem}
+  .est-summary p{color:var(--dark-muted);font-size:.95rem}
+  .est-total{margin:18px 0;padding:18px 0;border-block:1px solid rgba(255,255,255,.14)}
+  .est-total .label{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:#e8a3b2;font-weight:600}
+  .est-total .amount{font-family:"Cormorant Garamond",serif;font-size:2.9rem;font-weight:700;color:#fff;line-height:1;margin-top:6px}
+  .est-total .time{margin-top:8px;font-size:1rem;color:#fff}
+  .est-total .time b{font-weight:600}
+  .est-selected{font-size:.92rem;color:var(--dark-muted);min-height:44px}
+  .est-selected:empty::before{content:"No services selected yet — tick any service on the left to build your visit."}
+  .est-actions{display:grid;gap:10px;margin-top:auto;padding-top:20px}
+  .est-actions .btn{width:100%}
+  .btn-white{background:#fff;color:#24161c}
+  .btn-darkline{border-color:rgba(255,255,255,.35);color:#fff;background:transparent}
+
+  /* Finder quiz */
+  .finder-wrap{max-width:860px;margin-inline:auto}
+  .quiz{padding:28px}
+  @media(max-width:560px){.quiz{padding:20px 16px}}
+  .quiz-step{margin-bottom:24px}
+  .quiz-step:last-of-type{margin-bottom:18px}
+  .quiz-step legend,.quiz-step .q-label{font-weight:600;font-size:1rem;margin-bottom:10px;display:block}
+  .quiz-step .q-label small{font-weight:400;color:var(--muted)}
+  .pill-row{display:flex;flex-wrap:wrap;gap:9px}
+  .pill-btn{flex:1 1 auto;min-height:48px;padding:11px 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font:inherit;font-weight:500;cursor:pointer;color:var(--ink-soft)}
+  .pill-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  @media(prefers-color-scheme:dark){.pill-btn[aria-pressed="true"]{background:var(--accent);color:#1e1218;border-color:var(--accent)}}
+  @media(max-width:560px){.pill-row{display:grid;grid-template-columns:1fr 1fr}.pill-btn{width:100%}.pill-row.cols3{grid-template-columns:1fr}}
+  .quiz-result{margin-top:20px;border:1px dashed var(--accent);background:var(--accent-soft);border-radius:18px;padding:20px;display:none}
+  .quiz-result.show{display:block}
+  .quiz-result .qr-kicker{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  .quiz-result h3{font-size:1.8rem;margin-top:6px}
+  .quiz-result p{color:var(--ink-soft);margin:8px 0 0}
+  .quiz-result .qr-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
+  .quiz-result .qr-price{font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-weight:700;color:var(--accent)}
+
+  /* First visit */
+  .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:820px){.steps-grid{grid-template-columns:1fr}}
+  .step-card{border:1px solid var(--line);border-radius:20px;padding:26px 24px;background:var(--card);position:relative}
+  .step-num{font-family:"Cormorant Garamond",serif;font-size:3rem;font-weight:700;color:var(--bg-rose);line-height:1;-webkit-text-stroke:1px var(--accent);color:transparent}
+  @media(prefers-color-scheme:dark){.step-num{color:var(--accent);-webkit-text-stroke:0}}
+  .step-card h3{font-size:1.5rem;margin:12px 0 8px}
+  .step-card p{margin:0;color:var(--ink-soft);font-size:.97rem}
+  .step-card a{color:var(--accent);font-weight:500}
+
+  /* FAQ */
+  .faq{background:var(--bg-soft)}
+  .faq-list{max-width:820px;margin-inline:auto;display:grid;gap:12px}
+  .faq-item{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .faq-item summary{list-style:none;cursor:pointer;padding:18px 20px;font-weight:500;font-size:1.02rem;display:flex;justify-content:space-between;gap:16px;align-items:center}
+  .faq-item summary::-webkit-details-marker{display:none}
+  .faq-item summary::after{content:"+";font-family:"Cormorant Garamond",serif;font-size:1.6rem;color:var(--accent);line-height:1;flex:none}
+  .faq-item[open ] summary::after{content:"−"}
+  .faq-item .faq-body{padding:0 20px 18px;color:var(--ink-soft);font-size:.98rem}
+  .faq-item .faq-body p{margin:0}
+  .faq-item .faq-body a{color:var(--accent);font-weight:500}
+
+  /* Chat / book by message */
+  .contact-card{display:grid;grid-template-columns:1.08fr .92fr}
+  @media(max-width:860px){.contact-card{grid-template-columns:1fr}}
+  .contact-form{padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-content:start}
+  @media(max-width:560px){.contact-form{padding:20px 16px;grid-template-columns:1fr}}
+  .cf-field label{display:block;font-weight:600;font-size:.95rem;margin-bottom:7px}
+  .cf-field label small{font-weight:400;color:var(--muted)}
+  .cf-field select,.cf-field input,.cf-field textarea{
+    width:100%;font:inherit;font-weight:400;color:var(--ink);background:var(--bg);
+    border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;
+  }
+  .cf-field textarea{resize:vertical}
+  .cf-field select:focus,.cf-field input:focus,.cf-field textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .cf-wide{grid-column:1/-1}
+  .cf-preview-wrap{padding:28px;background:var(--accent-soft);border-left:1px solid var(--line);display:flex;flex-direction:column}
+  @media(max-width:860px){.cf-preview-wrap{border-left:none;border-top:1px solid var(--line)}}
+  @media(max-width:560px){.cf-preview-wrap{padding:20px 16px}}
+  .cf-preview-label{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:700}
+  .cf-preview{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0 0;font-size:1rem;color:var(--ink);min-height:92px}
+  .cf-actions{display:grid;gap:10px;margin-top:16px}
+  .cf-actions .btn{width:100%}
+  .cf-note{font-size:.88rem;color:var(--ink-soft);margin:14px 0 0}
+  .cf-quick{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .cf-quick span{font-weight:600;font-size:.95rem;margin-right:2px}
+  .cf-quick .btn{min-height:44px;padding:9px 16px;font-size:.9rem}
+
+  /* For the studio — owner benefits */
+  .owner-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:960px){.owner-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.owner-grid{grid-template-columns:1fr}}
+  .owner-card a{color:var(--accent);font-weight:500;text-decoration:none}
+  .owner-card a:hover{text-decoration:underline}
+
+  /* Mobile sticky bar */
+  .mobile-bar{
+    display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;
+    background:color-mix(in srgb, var(--bg) 94%, transparent);backdrop-filter:blur(12px);
+    border-top:1px solid var(--line);padding:10px 14px calc(10px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    gap:10px;
+  }
+  @media(max-width:760px){.mobile-bar{display:flex}}
+  .mobile-bar .btn{flex:1;min-height:50px}
+  svg.icn{width:22px;height:22px;flex:none}
+</style><style>
+/* Larger, spacious, visually compact layout */
+html{font-size:17.5px;scroll-behavior:smooth}
+body{font-size:1rem;line-height:1.65}
+.wrap,.container,.inner{width:min(1240px,calc(100% - 48px))!important;max-width:1240px!important;margin-left:auto!important;margin-right:auto!important}
+section{padding-top:clamp(56px,7vw,88px)!important;padding-bottom:clamp(56px,7vw,88px)!important}
+h1{font-size:clamp(2.7rem,5.2vw,4.6rem)!important;line-height:1.05!important;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,3.6vw,3rem)!important;line-height:1.12!important}
+h3{font-size:clamp(1.15rem,1.6vw,1.35rem)!important;line-height:1.25!important}
+p,li{line-height:1.65}
+.lead,.sub{font-size:1.12rem!important}
+.grid,.grid3,.gallery{gap:24px!important}
+.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:28px!important;border-radius:20px!important}
+.btn,.btn-primary,.btn-outline,.pill-btn,button{padding:14px 24px!important;font-size:1rem!important;border-radius:999px}
+input,select,textarea{font-size:1rem!important;padding:14px 16px!important;border-radius:14px!important}
+img{max-width:100%}
+@media(max-width:900px){html{font-size:16.5px}.wrap,.container,.inner{width:calc(100% - 40px)!important}section{padding-top:60px!important;padding-bottom:60px!important}.card,.tile,.why-card,.owner-card,.panel{padding:24px!important}}
+@media(max-width:560px){html{font-size:16px}body{line-height:1.6}.wrap,.container,.inner{width:calc(100% - 32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}h1{font-size:clamp(2.35rem,11vw,3rem)!important}h2{font-size:clamp(1.8rem,8vw,2.25rem)!important}.grid,.grid3,.gallery{gap:16px!important}.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:20px!important;border-radius:16px!important}.btn,.btn-primary,.btn-outline,.pill-btn{padding:13px 20px!important}}
+</style><style>
+.x-wrap{width:min(1240px,calc(100% - 48px));margin:auto}
+.x-hero{padding:64px 0 28px}.x-hero h1{font-size:clamp(2.4rem,5vw,4rem);line-height:1.05;margin:.2em 0}
+.x-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.x-card{background:rgba(255,255,255,.75);border:1px solid rgba(0,0,0,.08);border-radius:20px;padding:28px;position:relative}
+.x-card h3{margin-top:0}.x-price{font-weight:800;font-size:1.25rem}
+.x-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:20px 0}
+.x-tools input[type=search]{flex:1;min-width:220px;padding:14px 16px;border-radius:999px;border:1px solid rgba(0,0,0,.15);font:inherit}
+.x-chip{cursor:pointer}.x-chip.on{outline:3px solid currentColor;outline-offset:2px}
+.x-fav{position:absolute;top:14px;right:14px;background:transparent;border:0;font-size:1.4rem;cursor:pointer;padding:6px!important}
+.x-fav.on{color:#d81b60}
+.x-gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.x-gal figure{margin:0;border-radius:20px;overflow:hidden;position:relative;cursor:pointer;min-height:220px;background:linear-gradient(135deg,rgba(0,0,0,.25),rgba(0,0,0,.05))}
+.x-gal img{width:100%;height:260px;object-fit:cover;display:block}
+.x-gal figcaption{position:absolute;left:14px;bottom:12px;background:rgba(0,0,0,.55);color:#fff;padding:6px 12px;border-radius:999px;font-size:.9rem}
+.x-tile{display:flex;align-items:center;justify-content:center;text-align:center;padding:28px;font-size:1.4rem;font-weight:700;min-height:260px}
+#x-light{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:99}
+#x-light img{max-width:92vw;max-height:88vh;border-radius:16px}
+.x-nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.x-nav a{margin:0!important;padding:8px 14px;border-radius:999px}
+.x-nav a.on{background:rgba(0,0,0,.08);font-weight:800}
+html.x-dark body{background:#161216!important;color:#f6eef3!important}
+html.x-dark .x-card,html.x-dark .card,html.x-dark details,html.x-dark form,html.x-dark table{background:#241c24!important;color:#f6eef3!important;border-color:rgba(255,255,255,.14)!important}
+html.x-dark header{background:rgba(22,18,22,.94)!important;color:#f6eef3!important}
+html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark input,html.x-dark select,html.x-dark textarea{background:#2e2430;color:#fff;border-color:rgba(255,255,255,.25)}
+.x-est label{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.08)}
+.x-est input{width:auto}
+@media(max-width:640px){.x-wrap{width:calc(100% - 32px)}.x-hero{padding-top:36px}}
+</style></head>
+<body><header><b><a href="index.html" style="color:inherit;text-decoration:none">Nails Lashes Studio</a></b><nav class="x-nav"><a class="" href="index.html">Home</a><a class="on" href="services.html">Services</a><a class="" href="gallery.html">Gallery</a><a class="" href="about.html">About</a><a class="" href="contact.html">Contact</a><button type="button" onclick="xTheme()" aria-label="Switch theme">◐</button></nav></header><main class="x-wrap"><div class="x-hero"><div class="kicker">Nails Lashes Studio</div><h1>Services</h1>
+<p><span class="badge">★ 4.7 from 112+ reviews Open today · 9 AM – 9</span></p></div>
+<div class="x-tools"><input type="search" id="x-q" placeholder="Search services…" aria-label="Search services…"><button class="chip x-chip on" data-cat="all">All</button><button class="chip x-chip" data-cat="Brows">Brows</button><button class="chip x-chip" data-cat="Lashes">Lashes</button><button class="chip x-chip" data-cat="Nails">Nails</button><button class="chip x-chip" data-cat="Products &amp; More">Products &amp; More</button></div>
+<section style="padding-top:8px"><div class="x-grid" id="x-list"><article class="x-card x-svc" data-cat="Products &amp; More" data-text="not sure yet  products &amp; more">
+<button class="x-fav" data-name="Not sure yet" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Products &amp; More</div><h3>Not sure yet</h3>
+<p class="x-price">I have a question</p><a class="btn" href="contact.html?service=Not sure yet">Book this</a></article><article class="x-card x-svc" data-cat="Lashes" data-text="classic full set  lashes">
+<button class="x-fav" data-name="Classic Full Set" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Lashes</div><h3>Classic Full Set</h3>
+<p class="x-price">$90</p><a class="btn" href="contact.html?service=Classic Full Set">Book this</a></article><article class="x-card x-svc" data-cat="Lashes" data-text="hybrid full set  lashes">
+<button class="x-fav" data-name="Hybrid Full Set" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Lashes</div><h3>Hybrid Full Set</h3>
+<p class="x-price">$110</p><a class="btn" href="contact.html?service=Hybrid Full Set">Book this</a></article><article class="x-card x-svc" data-cat="Lashes" data-text="volume full set  lashes">
+<button class="x-fav" data-name="Volume Full Set" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Lashes</div><h3>Volume Full Set</h3>
+<p class="x-price">$125</p><a class="btn" href="contact.html?service=Volume Full Set">Book this</a></article><article class="x-card x-svc" data-cat="Lashes" data-text="mega volume full set  lashes">
+<button class="x-fav" data-name="Mega Volume Full Set" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Lashes</div><h3>Mega Volume Full Set</h3>
+<p class="x-price">$145</p><a class="btn" href="contact.html?service=Mega Volume Full Set">Book this</a></article><article class="x-card x-svc" data-cat="Lashes" data-text="lash refill  lashes">
+<button class="x-fav" data-name="Lash Refill" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Lashes</div><h3>Lash Refill</h3>
+<p class="x-price">$75–$110</p><a class="btn" href="contact.html?service=Lash Refill">Book this</a></article><article class="x-card x-svc" data-cat="Lashes" data-text="eyelash lift + tint  lashes">
+<button class="x-fav" data-name="Eyelash Lift + Tint" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Lashes</div><h3>Eyelash Lift + Tint</h3>
+<p class="x-price">$75</p><a class="btn" href="contact.html?service=Eyelash Lift + Tint">Book this</a></article><article class="x-card x-svc" data-cat="Brows" data-text="eyebrow wax &amp; shape  brows">
+<button class="x-fav" data-name="Eyebrow Wax &amp; Shape" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Brows</div><h3>Eyebrow Wax &amp; Shape</h3>
+<p class="x-price">$25</p><a class="btn" href="contact.html?service=Eyebrow Wax &amp; Shape">Book this</a></article><article class="x-card x-svc" data-cat="Brows" data-text="eyebrow wax + tint  brows">
+<button class="x-fav" data-name="Eyebrow Wax + Tint" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Brows</div><h3>Eyebrow Wax + Tint</h3>
+<p class="x-price">$40</p><a class="btn" href="contact.html?service=Eyebrow Wax + Tint">Book this</a></article><article class="x-card x-svc" data-cat="Brows" data-text="brow lamination + wax + tint  brows">
+<button class="x-fav" data-name="Brow Lamination + Wax + Tint" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Brows</div><h3>Brow Lamination + Wax + Tint</h3>
+<p class="x-price">$90</p><a class="btn" href="contact.html?service=Brow Lamination + Wax + Tint">Book this</a></article><article class="x-card x-svc" data-cat="Nails" data-text="regular manicure  nails">
+<button class="x-fav" data-name="Regular Manicure" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Nails</div><h3>Regular Manicure</h3>
+<p class="x-price">$38</p><a class="btn" href="contact.html?service=Regular Manicure">Book this</a></article><article class="x-card x-svc" data-cat="Nails" data-text="american no chip manicure  nails">
+<button class="x-fav" data-name="American No Chip Manicure" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Nails</div><h3>American No Chip Manicure</h3>
+<p class="x-price">$50</p><a class="btn" href="contact.html?service=American No Chip Manicure">Book this</a></article><article class="x-card x-svc" data-cat="Nails" data-text="russian gel manicure  nails">
+<button class="x-fav" data-name="Russian Gel Manicure" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Nails</div><h3>Russian Gel Manicure</h3>
+<p class="x-price">$70</p><a class="btn" href="contact.html?service=Russian Gel Manicure">Book this</a></article><article class="x-card x-svc" data-cat="Nails" data-text="gel-x  nails">
+<button class="x-fav" data-name="Gel-X" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Nails</div><h3>Gel-X</h3>
+<p class="x-price">$80</p><a class="btn" href="contact.html?service=Gel-X">Book this</a></article><article class="x-card x-svc" data-cat="Nails" data-text="uv gel full set  nails">
+<button class="x-fav" data-name="UV Gel Full Set" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Nails</div><h3>UV Gel Full Set</h3>
+<p class="x-price">$90</p><a class="btn" href="contact.html?service=UV Gel Full Set">Book this</a></article><article class="x-card x-svc" data-cat="Nails" data-text="hard gel extension  nails">
+<button class="x-fav" data-name="Hard Gel Extension" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Nails</div><h3>Hard Gel Extension</h3>
+<p class="x-price">$120</p><a class="btn" href="contact.html?service=Hard Gel Extension">Book this</a></article><article class="x-card x-svc" data-cat="Nails" data-text="pedicure  nails">
+<button class="x-fav" data-name="Pedicure" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Nails</div><h3>Pedicure</h3>
+<p class="x-price">$40–$69</p><a class="btn" href="contact.html?service=Pedicure">Book this</a></article></div></section>
+<section><h2>Saved favourites</h2><ul id="x-saved"></ul></section>
+<section class="x-est"><h2>Price estimator</h2><p>Tick services — the estimate uses only the prices shown here. Final price is confirmed by message.</p><div class="x-card"><label><span><input type="checkbox" class="x-est-i" value="90.0"> Classic Full Set</span><b>$90</b></label><label><span><input type="checkbox" class="x-est-i" value="110.0"> Hybrid Full Set</span><b>$110</b></label><label><span><input type="checkbox" class="x-est-i" value="125.0"> Volume Full Set</span><b>$125</b></label><label><span><input type="checkbox" class="x-est-i" value="145.0"> Mega Volume Full Set</span><b>$145</b></label><label><span><input type="checkbox" class="x-est-i" value="75.0"> Lash Refill</span><b>$75–$110</b></label><label><span><input type="checkbox" class="x-est-i" value="75.0"> Eyelash Lift + Tint</span><b>$75</b></label><label><span><input type="checkbox" class="x-est-i" value="25.0"> Eyebrow Wax &amp; Shape</span><b>$25</b></label><label><span><input type="checkbox" class="x-est-i" value="40.0"> Eyebrow Wax + Tint</span><b>$40</b></label><label><span><input type="checkbox" class="x-est-i" value="90.0"> Brow Lamination + Wax + Tint</span><b>$90</b></label><label><span><input type="checkbox" class="x-est-i" value="38.0"> Regular Manicure</span><b>$38</b></label><label><span><input type="checkbox" class="x-est-i" value="50.0"> American No Chip Manicure</span><b>$50</b></label><label><span><input type="checkbox" class="x-est-i" value="70.0"> Russian Gel Manicure</span><b>$70</b></label><label><span><input type="checkbox" class="x-est-i" value="80.0"> Gel-X</span><b>$80</b></label><label><span><input type="checkbox" class="x-est-i" value="90.0"> UV Gel Full Set</span><b>$90</b></label><label><span><input type="checkbox" class="x-est-i" value="120.0"> Hard Gel Extension</span><b>$120</b></label><label><span><input type="checkbox" class="x-est-i" value="40.0"> Pedicure</span><b>$40–$69</b></label>
+<p class="x-price">Estimated from: $<span id="x-total">0</span></p></div></section>
+<script>document.querySelectorAll('.x-est-i').forEach(i=>i.addEventListener('change',()=>{let t=0;document.querySelectorAll('.x-est-i:checked').forEach(c=>t+=parseFloat(c.value));document.getElementById('x-total').textContent=t%1?t.toFixed(2):t}))</script>
+<section><h2>Style finder</h2><p><button class="chip" onclick="document.getElementById('x-find').textContent='Not sure yet — I have a question'">Products &amp; More</button><button class="chip" onclick="document.getElementById('x-find').textContent='Classic Full Set — $90'">Lashes</button><button class="chip" onclick="document.getElementById('x-find').textContent='Hybrid Full Set — $110'">Lashes</button><button class="chip" onclick="document.getElementById('x-find').textContent='Volume Full Set — $125'">Lashes</button><button class="chip" onclick="document.getElementById('x-find').textContent='Mega Volume Full Set — $145'">Lashes</button><button class="chip" onclick="document.getElementById('x-find').textContent='Lash Refill — $75–$110'">Lashes</button></p><p id="x-find" class="x-price"></p></section>
+<section><h2>You may also like</h2><div class="x-grid"><article class="x-card x-svc" data-cat="Products &amp; More" data-text="not sure yet  products &amp; more">
+<button class="x-fav" data-name="Not sure yet" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Products &amp; More</div><h3>Not sure yet</h3>
+<p class="x-price">I have a question</p><a class="btn" href="contact.html?service=Not sure yet">Book this</a></article><article class="x-card x-svc" data-cat="Lashes" data-text="classic full set  lashes">
+<button class="x-fav" data-name="Classic Full Set" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Lashes</div><h3>Classic Full Set</h3>
+<p class="x-price">$90</p><a class="btn" href="contact.html?service=Classic Full Set">Book this</a></article><article class="x-card x-svc" data-cat="Lashes" data-text="hybrid full set  lashes">
+<button class="x-fav" data-name="Hybrid Full Set" onclick="xToggleFav(this)" aria-label="Save">♡</button>
+<div class="kicker">Lashes</div><h3>Hybrid Full Set</h3>
+<p class="x-price">$110</p><a class="btn" href="contact.html?service=Hybrid Full Set">Book this</a></article></div></section><section><h2>FAQ</h2><details><summary>Where is Nails Lashes Studio?</summary><p>643 W Grand Ave, Chicago, IL 60654 — in River West, a short trip from downtown, River North and the West Loop. Get directions →</p></details><details><summary>When are you open?</summary><p>Open every day of the week, 9:00 AM to 9:00 PM — including weekends.</p></details><details><summary>How do I book an appointment?</summary><p>Just get in touch — message the studio on Instagram @nails_lashes_studio_chicago , call (312) 764-9271 , or text that number. You can also use the message form on this page to write your request and send it by Instagram DM or text.</p></details><details><summary>What is the Russian manicure?</summary><p>It&#x27;s the studio&#x27;s specialty — a precise technique focused on meticulous cuticle work for a very clean look and a smooth, long-lasting gel finish. At this studio, the Russian Gel Manicure is $70.</p></details><details><summary>How often do lash extensions need a refill?</summary><p>Most clients book a refill every 2–3 weeks to keep their set looking full. Refills here are $75–$110, depending on your set.</p></details><details><summary>Can I get nails, lashes and brows in one visit?</summary><p>Yes — the studio offers all three under one roof. Use the Build Your Visit estimator above to combine services and see your estimated total price and time, then send it to us with the message form .</p></details><details><summary>Where can I see your latest work and prices?</summary><p>Latest work is on Instagram @nails_lashes_studio_chicago , and prices for every service are listed in the menu on this page . For current availability, message or call the studio.</p></details></section>
+<script>
+let xCat='all';
+function xFilter(){let q=document.getElementById('x-q').value.toLowerCase();document.querySelectorAll('.x-svc').forEach(c=>{c.style.display=((xCat==='all'||c.dataset.cat===xCat)&&c.dataset.text.includes(q))?'':'none'})}
+document.getElementById('x-q').addEventListener('input',xFilter);
+document.querySelectorAll('.x-chip').forEach(ch=>ch.addEventListener('click',()=>{document.querySelectorAll('.x-chip').forEach(c=>c.classList.remove('on'));ch.classList.add('on');xCat=ch.dataset.cat;xFilter()}));
+</script></main>
+<footer>Nails Lashes Studio · <a href="services.html">Services</a> · <a href="gallery.html">Gallery</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a><br>Concept website by Ratan Barmon</footer>
+<div class="sticky stickybar" style="display:none"><a href="https://ig.me/m/nails_lashes_studio_chicago">Instagram</a><a href="tel:+13127649271">Call</a><a href="contact.html">Book by message</a></div>
+<script>
+const XKEY='fav-nails-lashes-studio';
+function xTheme(){document.documentElement.classList.toggle('x-dark');try{localStorage.setItem('theme-nails-lashes-studio',document.documentElement.classList.contains('x-dark')?'dark':'light')}catch(e){}}
+try{if(localStorage.getItem('theme-nails-lashes-studio')==='dark')document.documentElement.classList.add('x-dark')}catch(e){}
+function xFavs(){try{return JSON.parse(localStorage.getItem(XKEY)||'[]')}catch(e){return[]}}
+function xToggleFav(btn){let f=xFavs(),n=btn.dataset.name;f=f.includes(n)?f.filter(x=>x!==n):[...f,n];try{localStorage.setItem(XKEY,JSON.stringify(f))}catch(e){}xPaintFavs()}
+function xPaintFavs(){let f=xFavs();document.querySelectorAll('.x-fav').forEach(b=>{b.classList.toggle('on',f.includes(b.dataset.name));b.textContent=f.includes(b.dataset.name)?'♥':'♡'});let el=document.getElementById('x-saved');if(el)el.innerHTML=f.length?f.map(x=>'<li>'+x+'</li>').join(''):'<li>Nothing saved yet — tap ♡ on any service.</li>'}
+document.addEventListener('DOMContentLoaded',xPaintFavs);
+</script><!--x-expand--><style id="x-expand-css">
+.x-pagenav{position:fixed;left:14px;bottom:76px;z-index:60;display:flex;gap:6px;flex-wrap:wrap;max-width:calc(100vw - 28px)}
+.x-pagenav a{background:rgba(20,16,20,.88);color:#fff;padding:9px 14px;border-radius:999px;text-decoration:none;font-size:.92rem}
+.x-themebtn{position:fixed;right:14px;top:76px;z-index:60;width:44px;height:44px;border-radius:50%;border:0;background:rgba(20,16,20,.88);color:#fff;cursor:pointer;font-size:1.1rem;padding:0!important}
+html.x-dark body{background:#161216!important;color:#f6eef3!important}
+html.x-dark .card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile{background:#241c24!important;color:#f6eef3!important}
+html.x-dark header{background:rgba(22,18,22,.94)!important;color:#f6eef3!important}
+html.x-dark header a{color:#f6eef3!important}
+</style><nav class="x-pagenav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+<button class="x-themebtn" onclick="document.documentElement.classList.toggle('x-dark');try{localStorage.setItem('theme-nails-lashes-studio',document.documentElement.classList.contains('x-dark')?'dark':'light')}catch(e){}" aria-label="Switch theme">◐</button>
+<script>try{if(localStorage.getItem('theme-nails-lashes-studio')==='dark')document.documentElement.classList.add('x-dark')}catch(e){}</script></body></html>
