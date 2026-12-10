@@ -19,7 +19,39 @@ img{max-width:100%}
 @media(max-width:900px){html{font-size:16.5px}.wrap,.container,.inner{width:calc(100% - 40px)!important}section{padding-top:60px!important;padding-bottom:60px!important}.card,.tile,.why-card,.owner-card,.panel{padding:24px!important}}
 @media(max-width:560px){html{font-size:16px}body{line-height:1.6}.wrap,.container,.inner{width:calc(100% - 32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}h1{font-size:clamp(2.35rem,11vw,3rem)!important}h2{font-size:clamp(1.8rem,8vw,2.25rem)!important}.grid,.grid3,.gallery{gap:16px!important}.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:20px!important;border-radius:16px!important}.btn,.btn-primary,.btn-outline,.pill-btn{padding:13px 20px!important}}
 </style>
-</head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:wght@500;700&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#f8f1e8;--bt-ink:#33241a;--bt-accent:#a85b2a;--bt-soft:#efddc9;--bt-card:#fffdf8;--bg:#f8f1e8;--ink:#33241a;--accent:#a85b2a;--soft:#efddc9;--card:#fffdf8;--line:transparent}
+html,body{background:#f8f1e8!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Work Sans',system-ui,sans-serif!important;color:#33241a!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'DM Serif Display',serif!important;color:#33241a!important}
+header,.site-header,.topbar{background:#f8f1e8f2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#33241a!important}
+.hero,.x-hero{color:#33241a!important}.hero p,.x-hero p,section p{color:#33241a!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#33241a!important}
+.kicker{color:#a85b2a!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#a85b2a!important;color:#fff!important;border:0!important;border-radius:14px!important}
+.chip,.x-chip,.filter,.badge{background:#efddc9!important;color:#33241a!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#a85b2a!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#fffdf8!important;color:#33241a!important;border:0!important;border-top:6px solid #a85b2a!important;border-radius:14px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#fffdf8!important;color:#33241a!important;border:1px solid #efddc9!important}
+td{border-bottom:1px solid #efddc9!important}
+a{color:#a85b2a}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#33241a!important;color:#f8f1e8!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#a85b2a!important;color:#fff!important}
+.sticky{background:#33241a!important}.sticky a{background:#a85b2a!important;color:#fff!important;border:0!important}
+.hero,.x-hero{background:radial-gradient(circle at 88% 12%,var(--bt-soft) 0 34%,transparent 35%)!important}
+html.x-dark body{background:#21150d!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#21150df2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#33241a!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
+</style></head><body>
 <header><b>Taylor'd Hair Beauty Lashes</b><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#finder">Finder</a><a href="#faq">FAQ</a><a href="#book">Book</a></nav><a class="btn" href="#book">Book now</a></header>
 <div class="hero"><div><div class="kicker">London</div><h1>Hair, beauty and lashes on Holloway Road.</h1><div class="badge">★ 4.8 · 1,152 reviews</div><p>Tue–Fri 10 AM–7 PM · Sat 10 AM–6 PM</p><p><a class="btn" href="#book">Book by message</a> <a class="btn" href="mailto:taylordhairandbeauty@live.com">Email us</a></p></div><img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=1000&q=80" alt="Beauty studio"></div>
 <section id="services"><h2>Services</h2><div class="grid"><article class="card"><h3>Gel Nails</h3><p>Gel nail services from £10.</p><strong>from £10</strong><button onclick="pick('Gel Nails')">Book this</button></article><article class="card"><h3>Manicure + Pedicure</h3><p>Combined mani and pedi appointment.</p><strong>£60</strong><button onclick="pick('Manicure + Pedicure')">Book this</button></article><article class="card"><h3>Tint</h3><p>Tinting services from £8.50.</p><strong>from £8.50</strong><button onclick="pick('Tint')">Book this</button></article></div></section>

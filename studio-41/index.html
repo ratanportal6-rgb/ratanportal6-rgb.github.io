@@ -51,7 +51,39 @@ img{max-width:100%}
 @media(max-width:900px){html{font-size:16.5px}.wrap,.container,.inner{width:calc(100% - 40px)!important}section{padding-top:60px!important;padding-bottom:60px!important}.card,.tile,.why-card,.owner-card,.panel{padding:24px!important}}
 @media(max-width:560px){html{font-size:16px}body{line-height:1.6}.wrap,.container,.inner{width:calc(100% - 32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}h1{font-size:clamp(2.35rem,11vw,3rem)!important}h2{font-size:clamp(1.8rem,8vw,2.25rem)!important}.grid,.grid3,.gallery{gap:16px!important}.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:20px!important;border-radius:16px!important}.btn,.btn-primary,.btn-outline,.pill-btn{padding:13px 20px!important}}
 </style>
-</head>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#14181d;--bt-ink:#f2ede4;--bt-accent:#c9a45c;--bt-soft:#232b34;--bt-card:#1e242c;--bg:#14181d;--ink:#f2ede4;--accent:#c9a45c;--soft:#232b34;--card:#1e242c;--line:transparent}
+html,body{background:#14181d!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Inter',system-ui,sans-serif!important;color:#f2ede4!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Space Grotesk',serif!important;color:#f2ede4!important}
+header,.site-header,.topbar{background:#14181df2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#f2ede4!important}
+.hero,.x-hero{color:#f2ede4!important}.hero p,.x-hero p,section p{color:#f2ede4!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#f2ede4!important}
+.kicker{color:#c9a45c!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#c9a45c!important;color:#fff!important;border:0!important;border-radius:12px!important}
+.chip,.x-chip,.filter,.badge{background:#232b34!important;color:#f2ede4!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#c9a45c!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#1e242c!important;color:#f2ede4!important;border:0!important;border-top:6px solid #c9a45c!important;border-radius:12px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#1e242c!important;color:#f2ede4!important;border:1px solid #232b34!important}
+td{border-bottom:1px solid #232b34!important}
+a{color:#c9a45c}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#f2ede4!important;color:#14181d!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#c9a45c!important;color:#fff!important}
+.sticky{background:#f2ede4!important}.sticky a{background:#c9a45c!important;color:#fff!important;border:0!important}
+.hero,.x-hero{background:var(--bt-soft)!important;border-radius:0 0 36px 36px}
+html.x-dark body{background:#0d1013!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#0d1013f2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#1e242c!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
+</style></head>
 <body class="v-studio-41">
 <nav><div class="wrap"><div class="logo">Studio 41</div><div class="links"><a href="#services">Leistungen</a><a href="#finder">Finde deine passende Leistung</a><a href="#gallery">Stil-Inspiration</a><a href="#faq">Fragen</a><a href="#book">Per Nachricht buchen</a></div></div></nav>
 <section class="hero"><div class="wrap grid"><div><p><span class="badge">Berlin-Mitte · Nägel · Wimpern · Head Spa · Massage</span></p><h1>Beauty mit Ruhe — mitten in Berlin.</h1><p>Nägel, Wimpern, Head Spa und Massage in der Torstraße 41, nahe U Rosa-Luxemburg-Platz.</p><p><span class="badge">★ 4,8 · 1.245 Bewertungen · ★ 4,7 · 193 Bewertungen (öffentlich gelistete Bewertungen)</span></p>
