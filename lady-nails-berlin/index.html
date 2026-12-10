@@ -19,7 +19,39 @@ img{max-width:100%}
 @media(max-width:900px){html{font-size:16.5px}.wrap,.container,.inner{width:calc(100% - 40px)!important}section{padding-top:60px!important;padding-bottom:60px!important}.card,.tile,.why-card,.owner-card,.panel{padding:24px!important}}
 @media(max-width:560px){html{font-size:16px}body{line-height:1.6}.wrap,.container,.inner{width:calc(100% - 32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}h1{font-size:clamp(2.35rem,11vw,3rem)!important}h2{font-size:clamp(1.8rem,8vw,2.25rem)!important}.grid,.grid3,.gallery{gap:16px!important}.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:20px!important;border-radius:16px!important}.btn,.btn-primary,.btn-outline,.pill-btn{padding:13px 20px!important}}
 </style>
-</head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Work+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#fdf4f2;--bt-ink:#2b1512;--bt-accent:#c0392b;--bt-soft:#f8dcd6;--bt-card:#ffffff;--bg:#fdf4f2;--ink:#2b1512;--accent:#c0392b;--soft:#f8dcd6;--card:#ffffff;--line:transparent}
+html,body{background:#fdf4f2!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Work Sans',system-ui,sans-serif!important;color:#2b1512!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Montserrat',serif!important;color:#2b1512!important}
+header,.site-header,.topbar{background:#fdf4f2f2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#2b1512!important}
+.hero,.x-hero{color:#2b1512!important}.hero p,.x-hero p,section p{color:#2b1512!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#2b1512!important}
+.kicker{color:#c0392b!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#c0392b!important;color:#fff!important;border:0!important;border-radius:6px!important}
+.chip,.x-chip,.filter,.badge{background:#f8dcd6!important;color:#2b1512!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#c0392b!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#ffffff!important;color:#2b1512!important;border:0!important;border-top:8px solid #c0392b!important;border-radius:6px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#ffffff!important;color:#2b1512!important;border:1px solid #f8dcd6!important}
+td{border-bottom:1px solid #f8dcd6!important}
+a{color:#c0392b}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#2b1512!important;color:#fdf4f2!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#c0392b!important;color:#fff!important}
+.sticky{background:#2b1512!important}.sticky a{background:#c0392b!important;color:#fff!important;border:0!important}
+.hero,.x-hero{background:radial-gradient(circle at 88% 12%,var(--bt-soft) 0 34%,transparent 35%)!important}
+html.x-dark body{background:#240d0a!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#240d0af2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#3a1a15!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
+</style></head><body>
 <header><b>Lady Nails</b><nav><a href="#services">Services</a><a href="#prices">Prices</a><a href="#finder">Finder</a><a href="#faq">FAQ</a><a href="#book">Book</a></nav><a class="btn" href="#book">Book now</a></header>
 <div class="hero"><div><div class="kicker">Berlin</div><h1>Shellac manicures and pedicures in Berlin.</h1><div class="badge">★ 4.6 · 3,102 reviews</div><p>Mon–Fri 9:30 AM–7 PM · Sat 9:30 AM–5 PM</p><p><a class="btn" href="#book">Book by message</a> <a class="btn" href="mailto:lindaquyen86@gmail.com">Email us</a></p></div><img src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=1000&q=80" alt="Beauty studio"></div>
 <section id="services"><h2>Services</h2><div class="grid"><article class="card"><h3>Shellac Manicure</h3><p>Shellac manicure.</p><strong>€25</strong><button onclick="pick('Shellac Manicure')">Book this</button></article><article class="card"><h3>Gel Refill</h3><p>Gel refill from €25.</p><strong>from €25</strong><button onclick="pick('Gel Refill')">Book this</button></article><article class="card"><h3>Shellac Pedicure</h3><p>Shellac pedicure.</p><strong>€33</strong><button onclick="pick('Shellac Pedicure')">Book this</button></article></div></section>

@@ -21,7 +21,39 @@ img{max-width:100%}
 @media(max-width:900px){html{font-size:16.5px}.wrap,.container,.inner{width:calc(100% - 40px)!important}section{padding-top:60px!important;padding-bottom:60px!important}.card,.tile,.why-card,.owner-card,.panel{padding:24px!important}}
 @media(max-width:560px){html{font-size:16px}body{line-height:1.6}.wrap,.container,.inner{width:calc(100% - 32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}h1{font-size:clamp(2.35rem,11vw,3rem)!important}h2{font-size:clamp(1.8rem,8vw,2.25rem)!important}.grid,.grid3,.gallery{gap:16px!important}.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:20px!important;border-radius:16px!important}.btn,.btn-primary,.btn-outline,.pill-btn{padding:13px 20px!important}}
 </style>
-</head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#f3f0ff;--bt-ink:#2b2350;--bt-accent:#6d5bd0;--bt-soft:#e0d9ff;--bt-card:#ffffff;--bg:#f3f0ff;--ink:#2b2350;--accent:#6d5bd0;--soft:#e0d9ff;--card:#ffffff;--line:transparent}
+html,body{background:#f3f0ff!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Inter',system-ui,sans-serif!important;color:#2b2350!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Space Grotesk',serif!important;color:#2b2350!important}
+header,.site-header,.topbar{background:#f3f0fff2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#2b2350!important}
+.hero,.x-hero{color:#2b2350!important}.hero p,.x-hero p,section p{color:#2b2350!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#2b2350!important}
+.kicker{color:#6d5bd0!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#6d5bd0!important;color:#fff!important;border:0!important;border-radius:20px!important}
+.chip,.x-chip,.filter,.badge{background:#e0d9ff!important;color:#2b2350!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#6d5bd0!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#ffffff!important;color:#2b2350!important;border:0!important;border-top:5px solid #6d5bd0!important;border-radius:20px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#ffffff!important;color:#2b2350!important;border:1px solid #e0d9ff!important}
+td{border-bottom:1px solid #e0d9ff!important}
+a{color:#6d5bd0}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#2b2350!important;color:#f3f0ff!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#6d5bd0!important;color:#fff!important}
+.sticky{background:#2b2350!important}.sticky a{background:#6d5bd0!important;color:#fff!important;border:0!important}
+.hero h1,.x-hero h1{letter-spacing:-.03em;text-transform:uppercase}
+html.x-dark body{background:#171233!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#171233f2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#2b2350!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
+</style></head><body>
 <nav><div class="wrap"><div class="logo">Lash her studio</div><div class="links"><a href="#services">Services</a><a href="#finder">Finder</a><a href="#faq">FAQ</a><a href="#book">Book</a></div></div></nav>
 <section class="hero"><div class="wrap grid"><div><p><span class="badge">Melbourne CBD · Lash Studio</span></p><h1>Lashes, made<br>for her.</h1><p>Classic, hybrid and volume extensions, plus lash lift & tint, in the heart of Melbourne CBD.</p><p><a class="btn solid" href="#book">Book by Message</a> <a class="btn" href="tel:+61412906418">Call</a></p><p>📍 6E/180 Bourke St, Melbourne VIC 3000<br>🕐 Sun 10–6:30 · Mon 10:30–6 · Tue/Thu/Fri 10–6:30</p></div><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1000&q=80" alt="Beauty treatment"></div></section>
 <section id="services"><div class="wrap"><h2>Services</h2><div class="grid"><div class="card"><h3>Classic Extensions</h3><p>A natural, mascara-like look, one extension per lash.</p><p><b>Message for pricing</b></p><a class="btn" href="#book" onclick="pick('Classic Extensions')">Book This</a></div><div class="card"><h3>Hybrid Extensions</h3><p>A textured mix of classic and volume.</p><p><b>Message for pricing</b></p><a class="btn" href="#book" onclick="pick('Hybrid Extensions')">Book This</a></div><div class="card"><h3>Volume Extensions</h3><p>Fuller, fluffier fans for a glam finish.</p><p><b>Message for pricing</b></p><a class="btn" href="#book" onclick="pick('Volume Extensions')">Book This</a></div><div class="card"><h3>Lash Lift</h3><p>Your natural lashes, lifted and curled.</p><p><b>Message for pricing</b></p><a class="btn" href="#book" onclick="pick('Lash Lift')">Book This</a></div><div class="card"><h3>Lash Lift & Tint</h3><p>Lift plus tint for darker definition.</p><p><b>Message for pricing</b></p><a class="btn" href="#book" onclick="pick('Lash Lift & Tint')">Book This</a></div></div></div></section>

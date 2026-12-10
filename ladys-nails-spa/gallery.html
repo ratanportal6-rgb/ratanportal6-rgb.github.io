@@ -76,6 +76,38 @@ html.x-dark input,html.x-dark select,html.x-dark textarea{background:#2e2430;col
 .x-est label{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.08)}
 .x-est input{width:auto}
 @media(max-width:640px){.x-wrap{width:calc(100% - 32px)}.x-hero{padding-top:36px}}
+</style><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#fdf1f3;--bt-ink:#3d2430;--bt-accent:#b04a6b;--bt-soft:#f6d7df;--bt-card:#ffffff;--bg:#fdf1f3;--ink:#3d2430;--accent:#b04a6b;--soft:#f6d7df;--card:#ffffff;--line:transparent}
+html,body{background:#fdf1f3!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Manrope',system-ui,sans-serif!important;color:#3d2430!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Cormorant Garamond',serif!important;color:#3d2430!important}
+header,.site-header,.topbar{background:#fdf1f3f2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#3d2430!important}
+.hero,.x-hero{color:#3d2430!important}.hero p,.x-hero p,section p{color:#3d2430!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#3d2430!important}
+.kicker{color:#b04a6b!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#b04a6b!important;color:#fff!important;border:0!important;border-radius:32px!important}
+.chip,.x-chip,.filter,.badge{background:#f6d7df!important;color:#3d2430!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#b04a6b!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#ffffff!important;color:#3d2430!important;border:0!important;border-top:0 solid #b04a6b!important;border-radius:32px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#ffffff!important;color:#3d2430!important;border:1px solid #f6d7df!important}
+td{border-bottom:1px solid #f6d7df!important}
+a{color:#b04a6b}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#3d2430!important;color:#fdf1f3!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#b04a6b!important;color:#fff!important}
+.sticky{background:#3d2430!important}.sticky a{background:#b04a6b!important;color:#fff!important;border:0!important}
+.hero img,.x-hero img{border-radius:220px 220px 24px 24px!important}
+html.x-dark body{background:#28131c!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#28131cf2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#3d2430!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
 </style></head>
 <body><header><b><a href="index.html" style="color:inherit;text-decoration:none">Lady&#x27;s Nails &amp; Spa</a></b><nav class="x-nav"><a class="" href="index.html">Start</a><a class="" href="services.html">Leistungen</a><a class="on" href="gallery.html">Galerie</a><a class="" href="about.html">Über uns</a><a class="" href="contact.html">Kontakt</a><button type="button" onclick="xTheme()" aria-label="Design wechseln">◐</button></nav></header><main class="x-wrap"><div class="x-hero"><div class="kicker">Lady&#x27;s Nails &amp; Spa</div><h1>Galerie</h1><p>Inspirationsbilder (illustrativ) — sende dein Wunschdesign gern per Nachricht mit.</p></div>
 <div class="x-tools"><button class="chip x-chip on" data-cat="all">Alle</button><button class="chip x-chip" data-cat="Brows">Brows</button><button class="chip x-chip" data-cat="Hair">Hair</button><button class="chip x-chip" data-cat="Lashes">Lashes</button><button class="chip x-chip" data-cat="Nails">Nails</button><button class="chip x-chip" data-cat="Products &amp; More">Products &amp; More</button></div><section style="padding-top:8px"><div class="x-gal"><figure class="x-fig" data-cat="Hair" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Head Spa Basic"><figcaption>Head Spa Basic</figcaption></figure><figure class="x-fig" data-cat="Hair" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Head Spa Premium"><figcaption>Head Spa Premium</figcaption></figure><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Wimpernlifting"><figcaption>Wimpernlifting</figcaption></figure><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Wimpernlifting mit Färben"><figcaption>Wimpernlifting mit Färben</figcaption></figure><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Wimpern färben"><figcaption>Wimpern färben</figcaption></figure><figure class="x-fig" data-cat="Brows" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Brauen formen + färben"><figcaption>Brauen formen + färben</figcaption></figure><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Wimpern Refills"><figcaption>Wimpern Refills</figcaption></figure><figure class="x-fig" data-cat="Lashes" onclick="xLight(this)"><img loading="lazy" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Inspiration — Volumen Wimpern"><figcaption>Volumen Wimpern</figcaption></figure></div></section>

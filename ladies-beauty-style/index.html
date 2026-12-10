@@ -31,7 +31,39 @@ img{max-width:100%}
 @media(max-width:900px){html{font-size:16.5px}.wrap,.container,.inner{width:calc(100% - 40px)!important}section{padding-top:60px!important;padding-bottom:60px!important}.card,.tile,.why-card,.owner-card,.panel{padding:24px!important}}
 @media(max-width:560px){html{font-size:16px}body{line-height:1.6}.wrap,.container,.inner{width:calc(100% - 32px)!important}section{padding-top:48px!important;padding-bottom:48px!important}h1{font-size:clamp(2.35rem,11vw,3rem)!important}h2{font-size:clamp(1.8rem,8vw,2.25rem)!important}.grid,.grid3,.gallery{gap:16px!important}.card,.tile,.why-card,.owner-card,.panel,.faq-item{padding:20px!important;border-radius:16px!important}.btn,.btn-primary,.btn-outline,.pill-btn{padding:13px 20px!important}}
 </style>
-</head><body>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style id="brand-theme-fix">
+/* Distinct brand theme + no vertical background lines */
+:root{--bt-bg:#eef3ec;--bt-ink:#243528;--bt-accent:#4d7c5f;--bt-soft:#d7e6d4;--bt-card:#fbfdfb;--bg:#eef3ec;--ink:#243528;--accent:#4d7c5f;--soft:#d7e6d4;--card:#fbfdfb;--line:transparent}
+html,body{background:#eef3ec!important;background-image:none!important;overflow-x:hidden}
+body{font-family:'Manrope',system-ui,sans-serif!important;color:#243528!important}
+main,section,.wrap,.container,.inner,.x-wrap,.hero,.x-hero{background-image:none!important;border-left:0!important;border-right:0!important;box-shadow:none!important}
+section{background:transparent!important}
+body::before,body::after,main::before,main::after,.hero-media::after{display:none!important;content:none!important;background:none!important}
+h1,h2,h3,.logo,header b,header strong{font-family:'Merriweather',serif!important;color:#243528!important}
+header,.site-header,.topbar{background:#eef3ecf2!important;border-bottom:0!important;box-shadow:0 10px 30px rgba(0,0,0,.06)!important;color:#243528!important}
+.hero,.x-hero{color:#243528!important}.hero p,.x-hero p,section p{color:#243528!important}
+html.x-dark .hero p,html.x-dark .x-hero p,html.x-dark section p{color:#f6eef3!important}
+header a,nav a{color:#243528!important}
+.kicker{color:#4d7c5f!important;letter-spacing:.22em}
+.btn,.btn-primary,button:not(.x-fav):not(.x-themebtn):not(.chip):not(.x-chip):not(.filter){background:#4d7c5f!important;color:#fff!important;border:0!important;border-radius:14px!important}
+.chip,.x-chip,.filter,.badge{background:#d7e6d4!important;color:#243528!important;border:0!important}
+.chip.on,.x-chip.on,.filter.active{background:#4d7c5f!important;color:#fff!important;outline:0!important}
+.card,.x-card,.tile,.why-card,.owner-card,.panel,.faq-item,details,form,table{background:#fbfdfb!important;color:#243528!important;border:0!important;border-top:6px solid #4d7c5f!important;border-radius:14px!important;box-shadow:0 18px 44px rgba(0,0,0,.08)!important}
+input,select,textarea{background:#fbfdfb!important;color:#243528!important;border:1px solid #d7e6d4!important}
+td{border-bottom:1px solid #d7e6d4!important}
+a{color:#4d7c5f}
+.x-pagenav{top:auto!important;bottom:76px!important;height:auto!important;align-items:center!important}
+.x-pagenav a{background:#243528!important;color:#eef3ec!important;height:auto!important;align-self:center!important;flex:0 0 auto!important;width:auto!important;margin:0!important;padding:9px 14px!important}
+.x-themebtn{background:#4d7c5f!important;color:#fff!important}
+.sticky{background:#243528!important}.sticky a{background:#4d7c5f!important;color:#fff!important;border:0!important}
+.hero,.x-hero{background:var(--bt-soft)!important;border-radius:0 0 36px 36px}
+html.x-dark body{background:#142019!important;color:#f6eef3!important}
+html.x-dark h1,html.x-dark h2,html.x-dark h3,html.x-dark header b{color:#f6eef3!important}
+html.x-dark header{background:#142019f2!important}html.x-dark header a,html.x-dark nav a{color:#f6eef3!important}
+html.x-dark .card,html.x-dark .x-card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile,html.x-dark .panel{background:#243528!important;color:#f6eef3!important}
+html.x-dark .hero,html.x-dark .x-hero{background:transparent!important}
+</style></head><body>
 <div class="top"><div class="wrap"><span>78 Smallbrook Queensway, Birmingham B5 4EG</span><span>Open every day · 10am–6pm</span><a href="tel:+447551010636">+44 7551 010636</a></div></div>
 <nav><div class="wrap"><div class="logo">Ladies Beauty Style</div><div class="links"><a href="#treatments">Treatments</a><a href="#finder">Package Finder</a><a href="#prices">Prices</a><a href="#faq">FAQ</a><a href="#book">Book</a></div></div></nav>
 <section><div class="wrap hero"><div><p class="kicker">Laser Hair Removal · Birmingham</p><h1>Smooth skin, calm moments, right in the city centre.</h1><p>Laser hair removal and body &amp; face massage at Ladies Beauty Style, Smallbrook Queensway — open seven days a week.</p><p><span class="badge">★ 5.0 · 9 reviews</span> <span class="badge">Open daily 10–6</span></p><p><a class="btn solid" href="#book">Book by Message</a> <a class="btn" href="tel:+447551010636">Call Us</a></p></div>
