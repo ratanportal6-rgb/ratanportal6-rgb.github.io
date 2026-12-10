@@ -47,7 +47,7 @@ html.x-dark input,html.x-dark select,html.x-dark textarea{background:#2e2430;col
 .x-est label{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.08)}
 .x-est input{width:auto}
 @media(max-width:640px){.x-wrap{width:calc(100% - 32px)}.x-hero{padding-top:36px}}
-</style><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+</style><link rel="preconnect" href="https://fonts.googleapis.com">
 <style id="brand-theme-fix">
 /* Distinct brand theme + no vertical background lines */
 :root{--bt-bg:#fff3ec;--bt-ink:#402114;--bt-accent:#e05a33;--bt-soft:#ffdcc9;--bt-card:#fffdfa;--bg:#fff3ec;--ink:#402114;--accent:#e05a33;--soft:#ffdcc9;--card:#fffdfa;--line:transparent}
@@ -106,8 +106,91 @@ header,nav{background:#f3e6e8f2!important;backdrop-filter:blur(10px);border-bott
 .lk-map{max-width:1240px;margin:0 auto;padding:20px} .lk-map iframe{width:100%;height:360px;border:0;border-radius:18px}
 .lk-dots{text-align:center;padding:12px} .lk-dots button{width:12px;height:12px;border-radius:50%;border:0;background:#e2c6cc;margin:4px;cursor:pointer} .lk-dots button.on{background:#9b5a6e}
 @media(max-width:760px){body{font-size:16px}h1{font-size:clamp(2.2rem,11vw,3.4rem)!important}section{padding-top:44px!important;padding-bottom:44px!important}}
-.hero{padding:0!important;min-height:82vh;display:flex;align-items:flex-end;background:linear-gradient(180deg,#b98a97,#3a2730)!important} .hero img{position:absolute;inset:0;height:100%;opacity:.55;filter:saturate(.75)} .hero .wrap,.hero>div{position:relative;z-index:2;color:#fff;padding:90px 24px} .hero h1,.hero p{color:#fff!important} .hero h1{font-style:italic}</style></head>
-<body class="lakrua-4"><header><b><a href="index.html" style="color:inherit;text-decoration:none">Sunset Glam Studio</a></b><nav class="x-nav"><a class="" href="index.html">Home</a><a class="" href="services.html">Services</a><a class="" href="gallery.html">Gallery</a><a class="on" href="about.html">About</a><a class="" href="contact.html">Contact</a><button type="button" onclick="xTheme()" aria-label="Switch theme">◐</button></nav></header><main class="x-wrap"><div class="x-hero"><div class="kicker">Sunset Glam Studio</div><h1>Lashes with a sunset glow.</h1><p>Mon–Fri 9:30 AM–6 PM · Sat 10 AM–3 PM</p><p>What are you in the mood for?</p><p>Pick a service above or use the style finder.</p></div>
+.hero{padding:0!important;min-height:82vh;display:flex;align-items:flex-end;background:linear-gradient(180deg,#b98a97,#3a2730)!important} .hero img{position:absolute;inset:0;height:100%;opacity:.55;filter:saturate(.75)} .hero .wrap,.hero>div{position:relative;z-index:2;color:#fff;padding:90px 24px} .hero h1,.hero p{color:#fff!important} .hero h1{font-style:italic}</style><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet"><style id="lk2-style">
+:root{--lk2-bg:#f6eef0;--lk2-ink:#3a2530;--lk2-acc:#9a5b74;--lk2-soft:#ead9df}
+html{scroll-behavior:smooth}body{background:var(--lk2-bg)!important;color:var(--lk2-ink)!important;font-family:'Montserrat',sans-serif!important;margin:0}
+h1,h2,h3,.lk2-logo,.lk2-foot-brand{font-family:'Cormorant',serif!important}
+.wrap,.container,.inner,.x-wrap{width:min(1200px,calc(100% - 44px))!important;max-width:1200px!important;margin-left:auto!important;margin-right:auto!important}
+section{padding-top:96px!important;padding-bottom:96px!important}
+.card,.x-card{border-radius:2px!important;background:#fff!important;color:#2b2118!important;box-shadow:0 18px 44px rgba(60,30,40,.10)!important;border:1px solid rgba(0,0,0,.06)!important}
+.btn,button.chip{border-radius:999px!important}
+.lk2-head{position:relative;z-index:40;display:flex;align-items:center;justify-content:space-between;gap:22px;padding:20px clamp(20px,4vw,54px);background:var(--lk2-bg);color:var(--lk2-ink);border-bottom:1px solid rgba(0,0,0,.08)}
+.lk2-head nav{display:flex;gap:24px;flex-wrap:wrap}.lk2-head nav a{text-decoration:none;color:inherit;font-weight:600;letter-spacing:.04em;font-size:.95rem}.lk2-head nav a.on{color:var(--lk2-acc)}
+.lk2-logo{font-size:1.55rem;font-weight:700;text-decoration:none;color:inherit;letter-spacing:.02em}
+.lk2-book{background:var(--lk2-acc);color:#fff!important;text-decoration:none;padding:13px 24px;border-radius:999px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.85rem}
+.lk2-overlay{position:absolute;top:0;left:0;right:0;background:transparent!important;border-bottom:0;color:#fff!important;text-shadow:0 1px 14px rgba(0,0,0,.45)}
+.lk2-head-1{display:grid;grid-template-columns:1fr auto 1fr}.lk2-head-1 .lk2-logo{text-align:center;font-size:1.9rem}.lk2-head-right{text-align:right}
+.lk2-head-9,.lk2-head-12{flex-direction:column;gap:12px;padding:34px 20px 22px;text-align:center}.lk2-head-9 .lk2-logo,.lk2-head-12 .lk2-logo{font-size:2.1rem;letter-spacing:.14em;text-transform:uppercase}
+.lk2-hero{position:relative;padding:0!important;overflow:hidden}
+.lk2-hero h1{font-size:clamp(2.7rem,6vw,5.4rem);line-height:1.04;margin:.18em 0 .35em;font-weight:600}
+.lk2-kicker{text-transform:uppercase;letter-spacing:.32em;font-size:.78rem;font-weight:700;color:var(--lk2-acc)}
+.lk2-lead{font-size:1.14rem;line-height:1.75;max-width:56ch}
+.lk2-script{font-family:'Cormorant',serif;font-size:2.6rem;color:var(--lk2-acc);margin:0;line-height:1}
+.lk2-badge{display:inline-block;border:1px solid var(--lk2-acc);color:var(--lk2-acc);padding:7px 14px;border-radius:999px;font-weight:700;margin:4px 6px 4px 0}
+.lk2-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}.lk2-center{justify-content:center}
+.lk2-btn{display:inline-block;padding:15px 28px;border:2px solid var(--lk2-acc);color:var(--lk2-acc);border-radius:999px;text-decoration:none;font-weight:700;letter-spacing:.05em;background:transparent}
+.lk2-btn-solid{background:var(--lk2-acc);color:#fff}
+.lk2-hero-1{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;padding:34px clamp(18px,4vw,54px) 54px!important;background:var(--lk2-bg)}
+.lk2-panel{border-radius:38px;overflow:hidden}.lk2-panel-text{background:var(--lk2-soft);padding:clamp(34px,5vw,72px)}.lk2-panel-img img{width:100%;height:100%;min-height:560px;object-fit:cover}
+.lk2-slider,.lk2-pano{position:relative;height:88vh;min-height:560px;background:var(--lk2-soft)}.lk2-slider img,.lk2-pano img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:lk2fade3 15s infinite}
+.lk2-slider img:nth-child(2),.lk2-pano img:nth-child(2){animation-delay:5s}.lk2-slider img:nth-child(3),.lk2-pano img:nth-child(3){animation-delay:10s}
+@keyframes lk2fade3{0%{opacity:1}30%{opacity:1}38%{opacity:0}92%{opacity:0}100%{opacity:1}}
+.lk2-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,10,8,.62),rgba(20,10,8,.08))}
+.lk2-mauve{background:linear-gradient(90deg,rgba(74,42,58,.72),rgba(154,91,116,.12))}.lk2-dark-shade{background:radial-gradient(circle at center,rgba(0,0,0,.25),rgba(10,5,8,.78))}
+.lk2-hero-inner{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:110px clamp(22px,7vw,110px) 60px;color:#fff;max-width:900px}
+.lk2-hero-inner .lk2-lead{color:#fff}.lk2-bottom{justify-content:flex-end}.lk2-centered{margin:auto;text-align:center;align-items:center;max-width:1000px}
+.lk2-dots{display:flex;gap:9px;margin-top:34px}.lk2-dots span{width:11px;height:11px;border-radius:50%;background:#fff;opacity:.55}.lk2-dots span:first-child{opacity:1;background:var(--lk2-acc)}
+.lk2-dots-dark{justify-content:center;padding:18px}.lk2-dots-dark span{background:#8a7a68}
+.lk2-strip{background:var(--lk2-soft);color:var(--lk2-ink);text-align:center;padding:16px 20px;letter-spacing:.14em;text-transform:uppercase;font-size:.85rem;font-weight:600}
+.lk2-strip-dark{background:#241a20;color:#f6ecef}
+.lk2-hero-3{display:grid;grid-template-columns:1fr 1fr;min-height:86vh;background:#fff}
+.lk2-split-text{display:flex;flex-direction:column;justify-content:center;padding:clamp(36px,6vw,96px)}.lk2-split-img img{width:100%;height:100%;min-height:86vh;object-fit:cover}
+.lk2-ticker{overflow:hidden;background:var(--lk2-acc);color:#fff;padding:14px 0;white-space:nowrap}.lk2-ticker div{display:inline-block;animation:lk2tick 26s linear infinite;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+@keyframes lk2tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.lk2-hero-4,.lk2-hero-10{height:92vh;min-height:600px}.lk2-full-img{width:100%;height:100%;object-fit:cover;display:block}.lk2-dark-img{filter:brightness(.72) saturate(1.15)}
+.lk2-hero-5 .lk2-pano{height:72vh;min-height:440px}
+.lk2-intro{text-align:center;max-width:900px;margin:auto;padding-left:22px;padding-right:22px}.lk2-intro .lk2-lead{margin:auto}.lk2-intro-left{text-align:left;margin:0;max-width:1100px}.lk2-intro-left .lk2-lead{margin:0}
+.lk2-intro h1{font-size:clamp(2.6rem,5.5vw,4.8rem);line-height:1.05}
+.lk2-map iframe{width:100%;height:340px;border:0;border-radius:18px;margin-top:34px}
+.lk2-hero-6{display:grid;grid-template-columns:1.1fr .9fr;min-height:84vh;background:linear-gradient(90deg,var(--lk2-soft) 0 58%,var(--lk2-bg) 58%)}
+.lk2-offset-block{padding:clamp(40px,7vw,110px);display:flex;flex-direction:column;justify-content:center}.lk2-num{font-size:4.5rem;font-family:'Cormorant',serif;color:var(--lk2-acc);opacity:.5}
+.lk2-offset-img{position:relative;padding:70px 54px 70px 0}.lk2-offset-img>img:first-child{width:100%;height:100%;min-height:560px;object-fit:cover}.lk2-offset-small{position:absolute;left:-90px;bottom:34px;width:230px;height:290px;object-fit:cover;border:10px solid var(--lk2-bg)}
+.lk2-hero-7{padding:64px clamp(18px,5vw,70px)!important;background:#fff}
+.lk2-cardwrap{position:relative;max-width:1220px;margin:auto}.lk2-hot-img img{width:68%;height:640px;object-fit:cover;border-radius:30px}
+.lk2-float-card{position:absolute;right:0;top:50%;transform:translateY(-50%);width:min(560px,88%);background:rgba(255,255,255,.94);padding:clamp(30px,4vw,56px);border-radius:30px;box-shadow:0 30px 80px rgba(236,46,126,.20)}
+.lk2-hero-8{height:78vh;min-height:520px}.lk2-big-ticker{position:absolute;left:0;right:0;bottom:8%;overflow:hidden;white-space:nowrap;color:#fff;text-shadow:0 3px 24px rgba(0,0,0,.5)}
+.lk2-big-ticker div{display:inline-block;font-family:'Bebas Neue',sans-serif;font-size:clamp(4rem,10vw,9rem);letter-spacing:.04em;animation:lk2tick 22s linear infinite}
+.lk2-hero-9{text-align:center;max-width:980px;margin:auto;padding:90px 24px 70px!important}.lk2-hero-9 .lk2-lead{margin:auto}.lk2-wide-img{width:100%;height:520px;object-fit:cover;margin-top:56px}
+.lk2-hero-11{padding:44px clamp(18px,5vw,70px) 20px!important}.lk2-contained-slider{position:relative;height:68vh;min-height:460px;overflow:hidden;border-radius:24px}
+.lk2-contained-slider img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:lk2fade 12s infinite}.lk2-contained-slider img:nth-child(2){animation-delay:6s}
+@keyframes lk2fade{0%,45%{opacity:1}55%,95%{opacity:0}100%{opacity:1}}
+.lk2-contained-caption{position:absolute;left:34px;bottom:28px;background:rgba(255,255,255,.92);padding:24px 30px;border-radius:18px;max-width:640px}.lk2-contained-caption h1{font-size:clamp(2rem,4vw,3.4rem);margin:0}
+.lk2-iconrow{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1220px;margin:34px auto 0}.lk2-icon{background:#fff;border-radius:20px;padding:28px 18px;text-align:center;box-shadow:0 14px 36px rgba(60,70,50,.10)}.lk2-icon span{display:block;font-size:2rem;color:var(--lk2-acc);margin-bottom:10px}
+.lk2-intro-slim{padding-top:34px!important;padding-bottom:34px!important}
+.lk2-hero-12{text-align:center;padding:86px 22px 64px!important;max-width:1240px;margin:auto}.lk2-hero-12 .lk2-lead{margin:auto}.lk2-hero-12 h1{letter-spacing:.03em}
+.lk2-imgstrip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:54px}.lk2-imgstrip img{width:100%;height:340px;object-fit:cover}.lk2-imgstrip img:nth-child(even){margin-top:38px}
+.lk2-banner{height:300px;overflow:hidden}.lk2-banner img{width:100%;height:100%;object-fit:cover}
+.lk2-foot{background:var(--lk2-soft);color:var(--lk2-ink);text-align:center;padding:64px 22px 90px;margin-top:0}
+.lk2-foot-brand{font-size:2.4rem;margin-bottom:18px}.lk2-foot nav{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}.lk2-foot nav a{color:inherit;text-decoration:none;font-weight:600}.lk2-concept{opacity:.65;font-size:.9rem}
+.x-pagenav{display:none!important}
+header.lk2-head{background:var(--lk2-bg)!important;color:var(--lk2-ink)!important;position:relative!important;height:auto!important;box-shadow:none!important}
+header.lk2-overlay{background:transparent!important;color:#fff!important;position:absolute!important}
+.lk2-head nav{background:transparent!important;position:static!important;height:auto!important;width:auto!important}
+.lk2-head nav a,.lk2-head .lk2-logo{background:transparent!important;color:inherit!important}
+.lk2-head nav a{color:var(--lk2-ink)!important}.lk2-overlay nav a,.lk2-overlay a,.lk2-overlay .lk2-logo{color:#fff!important}
+.lk2-hero-inner,.lk2-hero-inner h1,.lk2-hero-inner p{color:#fff!important}
+.lk2-hero img{background:var(--lk2-soft)}
+.lk2-cardwrap{min-height:640px}.lk2-hot-img{height:640px;background:var(--lk2-soft);border-radius:30px;overflow:hidden}.lk2-hot-img img{height:100%!important}
+.lk2-panel-img{background:var(--lk2-soft);min-height:560px}.lk2-split-img{background:var(--lk2-soft)}.lk2-offset-img>img:first-child{background:var(--lk2-soft)}
+.lk2-head-1 nav{gap:16px;flex-wrap:nowrap}.lk2-head-1 nav a{font-size:.88rem;white-space:nowrap}
+.lk2-banner{background:var(--lk2-soft)}
+html.x-dark body{background:#1c1519!important;color:#f6ecef!important}
+@media(max-width:820px){.lk2-head{flex-wrap:wrap;justify-content:center;text-align:center}.lk2-head-1{display:flex;flex-direction:column}.lk2-head nav{justify-content:center;gap:14px}
+.lk2-hero-1,.lk2-hero-3,.lk2-hero-6{grid-template-columns:1fr}.lk2-panel-img img,.lk2-split-img img{min-height:360px;height:360px}
+.lk2-offset-img{padding:0 22px 40px}.lk2-offset-small{display:none}.lk2-hot-img img{width:100%;height:420px}.lk2-float-card{position:relative;transform:none;width:auto;margin:-70px 14px 0}
+.lk2-iconrow,.lk2-imgstrip{grid-template-columns:repeat(2,1fr)}.lk2-imgstrip img{height:220px}.lk2-hero-inner{padding:100px 24px 44px}section{padding-top:52px!important;padding-bottom:52px!important}}
+</style></head>
+<body class="lakrua-4"><header class="lk2-head lk2-head-4"><a class="lk2-logo" href="index.html">Sunset Glam Studio</a><nav><a class="" href="index.html">Home</a><a class="" href="services.html">Services</a><a class="" href="gallery.html">Gallery</a><a class="on" href="about.html">About</a><a class="" href="contact.html">Contact</a></nav><a class="lk2-book" href="contact.html">Book Now</a></header><div class="lk2-banner"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1400&q=80" alt="Illustrative beauty image"></div><main class="x-wrap"><div class="x-hero"><div class="kicker">Sunset Glam Studio</div><h1>Lashes with a sunset glow.</h1><p>Mon–Fri 9:30 AM–6 PM · Sat 10 AM–3 PM</p><p>What are you in the mood for?</p><p>Pick a service above or use the style finder.</p></div>
 <section><div class="x-grid"><article class="x-card"><h3>4 Services</h3><p>Lashes</p></article></div></section>
 <section><h2>Your first visit</h2><div class="x-grid"><article class="x-card"><h3>1 · Choose</h3><p>Pick a service or use the style finder.</p></article><article class="x-card"><h3>2 · Message</h3><p>Send your preferred day, time and service.</p></article><article class="x-card"><h3>3 · Confirm</h3><p>Your appointment is confirmed directly with the studio.</p></article></div></section>
 <section><h2>Why a website like this helps Sunset Glam Studio</h2><p>Clients can see services and prices, find the right treatment, and book by message — without digging through social posts.</p></section>
@@ -121,7 +204,7 @@ header,nav{background:#f3e6e8f2!important;backdrop-filter:blur(10px);border-bott
 <button class="x-fav" data-name="Volume Lashes" onclick="xToggleFav(this)" aria-label="Save">♡</button>
 <div class="kicker">Lashes</div><h3>Volume Lashes</h3><p>Volume full set.</p>
 <p class="x-price">$85</p><a class="btn" href="contact.html?service=Volume Lashes">Book this</a></article></div></section><section><h2>FAQ</h2><details><summary>Where are you located?</summary><p>Ellisborough Blvd SE, Calgary.</p></details><details><summary>What are your hours?</summary><p>Mon–Fri 9:30 AM–6 PM · Sat 10 AM–3 PM.</p></details><details><summary>How do I book?</summary><p>Use the book-by-message form below, or email studio.sunsetglam@gmail.com.</p></details></section></main>
-<footer>Sunset Glam Studio · <a href="services.html">Services</a> · <a href="gallery.html">Gallery</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a><br>Concept website by Ratan Barmon</footer>
+<footer class="lk2-foot lk2-foot-4"><div class="lk2-foot-brand">Sunset Glam Studio</div><nav><a class="" href="index.html">Home</a><a class="" href="services.html">Services</a><a class="" href="gallery.html">Gallery</a><a class="" href="about.html">About</a><a class="" href="contact.html">Contact</a></nav><p>Ellisborough Blvd SE, Calgary Mon–Fri 9:30 AM–6 PM · Sat 10 AM–3 PM studio.sunsetglam@gmail.com</p><p class="lk2-concept">Concept website by Ratan Barmon</p></footer>
 <div class="sticky stickybar" style="display:none"><a href="mailto:studio.sunsetglam@gmail.com">Email</a><a href="contact.html">Book by message</a></div>
 <script>
 const XKEY='fav-sunset-glam-studio';
@@ -139,6 +222,6 @@ html.x-dark body{background:#161216!important;color:#f6eef3!important}
 html.x-dark .card,html.x-dark details,html.x-dark form,html.x-dark table,html.x-dark .tile{background:#241c24!important;color:#f6eef3!important}
 html.x-dark header{background:rgba(22,18,22,.94)!important;color:#f6eef3!important}
 html.x-dark header a{color:#f6eef3!important}
-</style><nav class="x-pagenav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</style>
 <button class="x-themebtn" onclick="document.documentElement.classList.toggle('x-dark');try{localStorage.setItem('theme-sunset-glam-studio',document.documentElement.classList.contains('x-dark')?'dark':'light')}catch(e){}" aria-label="Switch theme">◐</button>
 <script>try{if(localStorage.getItem('theme-sunset-glam-studio')==='dark')document.documentElement.classList.add('x-dark')}catch(e){}</script></body></html>
