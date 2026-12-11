@@ -654,7 +654,7 @@ document.getElementById('contactForm').addEventListener('submit',function(e){
 
 // Scroll reveal (staggered) + active side nav
 const reducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const revealEls=[...document.querySelectorAll('section > *:not(.cards):not(.skills):not(.pricing):not(.timeline):not(.stats):not(form), .cards > .card, .skills > .skill, .pricing > .price, .timeline > .job, form .field, form .send')].filter(el=>!el.closest('#introduce'));
+const revealEls=[...document.querySelectorAll('section > *:not(.cards):not(.skills):not(.pricing):not(.timeline):not(.stats):not(form), .skills > .skill, .pricing > .price, .timeline > .job, form .field, form .send')].filter(el=>!el.closest('#introduce'));
 revealEls.forEach(el=>{
   const siblings=[...el.parentElement.children].filter(n=>n.matches('.card,.skill,.price,.job,.stat,.field'));
   const idx=siblings.indexOf(el);
@@ -667,6 +667,8 @@ if(reducedMotion||!('IntersectionObserver' in window)){
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -6% 0px'});
   revealEls.forEach(el=>io.observe(el));
 }
+// Safety net: nothing may stay invisible if the observer never fires
+setTimeout(()=>{document.querySelectorAll('.reveal:not(.in)').forEach(el=>el.classList.add('in'))},1200);
 // Gentle count-up for hero stats
 document.querySelectorAll('.stat b').forEach(el=>{
   const target=parseInt(el.textContent,10);
