@@ -295,10 +295,15 @@ main{width:min(880px,calc(100% - 590px));margin-left:480px}
 .fiverr-slide .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .fiverr-slide .chips span{font-size:12px;color:#ddd;border:1px solid #3a3a3a;border-radius:20px;padding:4px 10px}
 .fiverr-avatar{width:52px;height:52px;flex:0 0 auto;border-radius:50%;display:grid;place-items:center;background:#1dbf73;color:#06281a;font-weight:800;font-size:22px}
+.fiverr-avatar-img{width:52px;height:52px;flex:0 0 auto;border-radius:50%;object-fit:cover;display:block;border:2px solid #1dbf73}
+.fiverr-head-avatar{width:34px;height:34px;flex:0 0 auto;border-radius:50%;object-fit:cover;display:block;border:2px solid #1dbf73}
+.fiverr-logo-row{margin-top:12px;border:1px solid #3a3a3a;border-radius:18px;background:#242424;padding:14px 22px;display:flex;align-items:center;justify-content:center}
+.fiverr-logo-row a{display:block;line-height:0}
+.fiverr-logo-row img{height:34px;width:auto;display:block}
 .fiverr-dots{display:flex;gap:8px;padding:0 20px 14px}
 .fiverr-dots button{width:9px;height:9px;border-radius:50%;border:0;background:#555;padding:0;cursor:pointer}
 .fiverr-dots button.active{background:var(--accent);width:28px;border-radius:10px}
-@media(max-width:640px){.fiverr-links{margin-left:0}.fiverr-logo{font-size:32px}.fiverr-slide{padding:14px 16px;gap:12px}.fiverr-slide .fiverr-cta{display:none}}
+@media(max-width:640px){.fiverr-links{margin-left:0}.fiverr-logo{font-size:32px}.fiverr-slide{padding:14px 16px;gap:12px}.fiverr-slide .fiverr-cta{display:none}.fiverr-logo-row img{height:28px}}
 .preview-note{margin-top:14px;font-size:13px;color:#999}
 .preview-note a{color:var(--accent)}
 .copy-link{font:inherit;font-size:14px;color:var(--text);background:transparent;border:1px solid var(--line);border-radius:30px;padding:7px 18px;margin:14px 0 0 12px;cursor:pointer;transition:.25s;white-space:nowrap}
@@ -629,6 +634,7 @@ main{width:min(880px,calc(100% - 590px));margin-left:480px}
 
     <div class="fiverr-strip">
       <div class="fiverr-head">
+        <img class="fiverr-head-avatar" src="./previews/ratan-avatar.svg" alt="Ratan Barmon">
         <b>Also on Fiverr <span>&mdash; 5.0&#9733; rated</span></b>
         <div class="fiverr-links">
           <a href="https://www.fiverr.com/ratangrfx" target="_blank" rel="noopener">View my Fiverr profile</a>
@@ -639,11 +645,13 @@ main{width:min(880px,calc(100% - 590px));margin-left:480px}
         <div class="fiverr-track" id="fiverrTrack">
           <div class="fiverr-slide"><span class="fiverr-logo">fiverr.</span><div><h4>Hire me on Fiverr</h4><p>Full-stack websites with custom design &amp; branding &mdash; <span class="stars">5.0&#9733;</span> rated seller</p></div><a class="fiverr-cta" href="https://www.fiverr.com/ratangrfx" target="_blank" rel="noopener">View profile &rarr;</a></div>
           <div class="fiverr-slide"><div><h4>I will build a full stack website with custom design and branding</h4><p>Custom graphics, UI/UX, frontend &amp; backend, domain &amp; hosting &mdash; handled end to end.</p><div class="chips"><span>Basic $245</span><span>Standard $495</span><span>Premium $895</span></div></div><a class="fiverr-cta" href="https://www.fiverr.com/s/qbj94x2" target="_blank" rel="noopener">Order this gig &rarr;</a></div>
-          <div class="fiverr-slide"><span class="fiverr-avatar">R</span><div><h4>ratangrfx &mdash; Ratan Chandro</h4><p>Web Development and Graphic Design Expert &middot; Member since Jan 2023 &middot; Bangladesh &middot; <span class="stars">5.0&#9733; (1 review)</span></p></div><a class="fiverr-cta" href="https://www.fiverr.com/ratangrfx" target="_blank" rel="noopener">View profile &rarr;</a></div>
+          <div class="fiverr-slide"><img class="fiverr-avatar-img" src="./previews/ratan-avatar.svg" alt="Ratan Barmon — ratangrfx on Fiverr"><div><h4>ratangrfx &mdash; Ratan Chandro</h4><p>Web Development and Graphic Design Expert &middot; Member since Jan 2023 &middot; Bangladesh &middot; <span class="stars">5.0&#9733; (1 review)</span></p></div><a class="fiverr-cta" href="https://www.fiverr.com/ratangrfx" target="_blank" rel="noopener">View profile &rarr;</a></div>
         </div>
         <div class="fiverr-dots" id="fiverrDots" aria-label="Choose Fiverr slide"></div>
       </div>
     </div>
+
+    <div class="fiverr-logo-row"><a href="https://www.fiverr.com/ratangrfx" target="_blank" rel="noopener" aria-label="Ratan Barmon on Fiverr"><img src="./previews/fiverr-logo.svg" alt="Fiverr logo"></a></div>
 
     <section id="contact">
       <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>Contact</span>
