@@ -39,6 +39,13 @@ h2{font-size:clamp(40px,7vw,68px);letter-spacing:.01em}
 .detail:nth-child(2){transform:translateY(18px)}
 .detail:nth-child(4){transform:translateY(18px)}
 .detail .art{aspect-ratio:1/1;display:flex;align-items:flex-end;padding:12px;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#fff;text-align:left}
+.detail .art-img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.work-item .work-img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.hero-portrait img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero-portrait>*:not(.ph){position:relative;z-index:1}
+.hero-cap{text-align:center;font-size:13px;color:var(--grey);margin-top:10px}
+.train-img{width:100%;border-radius:6px;display:block;margin-bottom:10px;border:2px solid rgba(255,255,255,.3)}
+.train-cap{font-size:13px;color:#dbe7ff;margin-bottom:18px}
 .detail p{padding:10px 12px;font-size:13px;font-weight:600}
 .d1{background:linear-gradient(150deg,#333,#000)}
 .d2{background:linear-gradient(150deg,#555,#111)}
@@ -136,10 +143,12 @@ footer b{color:#111}
   <div class="wrap">
     <div class="hero-name">S<span class="out">AA</span>VY</div>
     <div class="hero-portrait">
+      <img class="ph" src="https://www.institut-beautelo.fr/themes/themefd25531/images/banner-1.webp?1791455662" alt="Lash artist applying extensions to a client — style example photo">
       <div class="lbs">LBS</div>
       <div class="script">Lashes by Saavy</div>
       <div class="eye">🧿</div>
     </div>
+    <p class="hero-cap">Portrait photo is a style example — Sammy's real work is on Instagram @lashesbysaavyco.</p>
     <p class="hero-tag">Slay lashes, made to suit <em>your eyes</em> and your mornings. One chair, one artist, no rush.</p>
     <div class="hero-meta">
       <span>Lash artist &amp; educator</span>
@@ -152,10 +161,10 @@ footer b{color:#111}
 
 <!-- ============ MAREN staggered detail photos ============ -->
 <div class="details">
-  <div class="detail"><div class="art d1">Close-up<br>hybrid set</div><p>Hybrid, close up</p></div>
-  <div class="detail"><div class="art d2">Applied<br>one by one</div><p>Lashes, applied one by one</p></div>
-  <div class="detail"><div class="art d3">Volume<br>fan</div><p>A hand-made volume fan</p></div>
-  <div class="detail"><div class="art d4">The<br>lash tray</div><p>Ready for your set</p></div>
+  <div class="detail"><img class="art-img" src="https://i.pinimg.com/originals/a0/23/92/a023926580c03021ad0e7f5bb302b9aa.jpg" alt="Hybrid set close-up — style example" loading="lazy"><p>Hybrid, close up</p></div>
+  <div class="detail"><img class="art-img" src="https://cdn.shopify.com/s/files/1/2161/8119/files/8.5-6.jpg?v=1637205586" alt="Lashes applied one by one — style example" loading="lazy"><p>Lashes, applied one by one</p></div>
+  <div class="detail"><img class="art-img" src="https://www.pinneacle.ca/cdn/shop/files/IMG_6155.jpg?v=1764478115&width=1946" alt="Hand-made volume fan in tweezers — style example" loading="lazy"><p>A hand-made volume fan</p></div>
+  <div class="detail"><img class="art-img" src="https://kiliaslashes.dk/cdn/shop/files/IMG_2812.jpg?v=1762340118&width=1946" alt="Lash trays and supplies — style example" loading="lazy"><p>Ready for your set</p></div>
 </div>
 
 <!-- ============ MAREN wavy announcement ribbon ============ -->
@@ -198,14 +207,14 @@ footer b{color:#111}
     <h2>Fresh sets</h2>
     <p class="lede">POV: got ur lashes done by LBS 💕</p>
     <div class="work-grid">
-      <div class="work-item"><div class="art w1">Fresh<br>set</div><p>Fresh set 💕<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
-      <div class="work-item"><div class="art w2">Client<br>transformation</div><p>Today's client transformation ✨<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
-      <div class="work-item"><div class="art w3">Volume<br>fluffy</div><p>Full, fluffy volume<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
-      <div class="work-item"><div class="art w4">Classic<br>natural</div><p>Soft, natural classic<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
-      <div class="work-item"><div class="art w5">Mega<br>volume</div><p>Maximum fullness<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
-      <div class="work-item"><div class="art w6">Lash lift<br>+ tint</div><p>Lifted from the root<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
+      <div class="work-item"><img class="work-img" src="https://i.pinimg.com/originals/a8/c3/49/a8c349fb91560a8ce44c019f051c06b4.jpg" alt="Fresh classic set — style example" loading="lazy"><p>Fresh set 💕<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
+      <div class="work-item"><img class="work-img" src="https://i.pinimg.com/originals/9d/61/e9/9d61e9c34fe428ab0fdfa5d3c6b62a80.jpg" alt="Client transformation, classic set — style example" loading="lazy"><p>Today's client transformation ✨<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
+      <div class="work-item"><img class="work-img" src="https://i.pinimg.com/originals/ff/14/15/ff1415dad5b626833163b15a6874b511.jpg" alt="Full, fluffy volume set — style example" loading="lazy"><p>Full, fluffy volume<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
+      <div class="work-item"><img class="work-img" src="https://i.pinimg.com/originals/c4/39/07/c43907cfd679402eba80435bee3a3730.jpg" alt="Soft, natural classic set — style example" loading="lazy"><p>Soft, natural classic<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
+      <div class="work-item"><img class="work-img" src="https://cdn.bokadirekt.se/ucdn/15787fb2-cbeb-4b6a-8bc7-7180a8053d02/" alt="Mega volume set — style example" loading="lazy"><p>Maximum fullness<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
+      <div class="work-item"><img class="work-img" src="https://d375139ucebi94.cloudfront.net/region2/gb/61371/service_photos/bd615bfe21d04bad89cc0c7882c84d5b.jpeg" alt="Lash lift and tint, before and after — style example" loading="lazy"><p>Lifted from the root<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
     </div>
-    <p class="note-ill">Photos are illustrative stand-ins. Her real sets are on Instagram — @lashesbysaavyco and @lashesbysaavyco.van.</p>
+    <p class="note-ill">Photos are style examples, not Saavy's own sets. Her real sets are on Instagram — @lashesbysaavyco and @lashesbysaavyco.van.</p>
   </div>
 </section>
 
@@ -281,6 +290,8 @@ footer b{color:#111}
         </ul>
       </div>
       <div>
+        <img class="train-img" src="https://newsbeautynow.com/wp-content/uploads/2026/02/eyelash-extension-training-classroom.webp" alt="Lash extension training class in session — style example photo" loading="lazy">
+        <p class="train-cap">Style example — Saavy's real training photos are on Instagram @lashesbysaavyco.</p>
         <p class="big">“Ready for a career change? Get certified as a lash tech in 5 days.”</p>
         <p style="margin-top:16px;font-weight:600">No experience needed. Limited spots — DM Saavy to ask about the next course dates and price.</p>
         <a class="btn-white" href="https://www.instagram.com/lashesbysaavyco" target="_blank" rel="noopener">Ask about training →</a>
