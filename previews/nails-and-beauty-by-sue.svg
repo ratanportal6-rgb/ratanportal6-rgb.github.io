@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#FBF7F1"/>
+  <circle cx="900" cy="320" r="250" fill="#C9B8E3"/>
+  <circle cx="900" cy="320" r="250" fill="none" stroke="#3D2C4E" stroke-width="4"/>
+  <circle cx="900" cy="320" r="190" fill="none" stroke="#FBF7F1" stroke-width="2" stroke-dasharray="10 12"/>
+  <text x="900" y="300" font-family="Georgia, serif" font-size="120" fill="#3D2C4E" text-anchor="middle">Sue</text>
+  <text x="900" y="380" font-family="Georgia, serif" font-size="46" font-style="italic" fill="#FBF7F1" text-anchor="middle">Nails &amp; Beauty</text>
+  <text x="900" y="440" font-family="Arial, sans-serif" font-size="22" fill="#3D2C4E" text-anchor="middle" letter-spacing="4">CROXTETH · LIVERPOOL</text>
+  <text x="900" y="640" font-family="Arial, sans-serif" font-size="20" fill="#3D2C4E" text-anchor="middle" letter-spacing="3">5.0★ · 19 BOOKSY REVIEWS</text>
+  <g font-family="Arial, sans-serif" font-size="22" font-weight="bold">
+    <rect x="70" y="96" width="130" height="52" rx="26" fill="#3D2C4E"/><text x="135" y="130" fill="#FBF7F1" text-anchor="middle">BIAB</text>
+    <rect x="220" y="96" width="170" height="52" rx="26" fill="#7C5CBF"/><text x="305" y="130" fill="#FBF7F1" text-anchor="middle">LVL LIFT</text>
+    <rect x="410" y="96" width="180" height="52" rx="26" fill="#FBF7F1" stroke="#3D2C4E" stroke-width="3"/><text x="500" y="130" fill="#3D2C4E" text-anchor="middle">NAIL ART</text>
+  </g>
+  <text x="70" y="260" font-family="Georgia, serif" font-size="76" fill="#3D2C4E">Beautiful nails,</text>
+  <text x="70" y="340" font-family="Georgia, serif" font-size="76" font-style="italic" fill="#7C5CBF">lashes &amp; brows.</text>
+  <text x="70" y="420" font-family="Arial, sans-serif" font-size="24" fill="#6F6578">BIAB · Gel extensions · LVL · Lashes</text>
+  <text x="70" y="458" font-family="Arial, sans-serif" font-size="24" fill="#6F6578">Brows · Waxing · Toe reconstruction</text>
+  <g font-family="Arial, sans-serif" font-weight="bold">
+    <rect x="70" y="520" width="230" height="64" rx="12" fill="#3D2C4E"/><text x="185" y="561" font-size="24" fill="#FBF7F1" text-anchor="middle">BIAB from £20</text>
+    <rect x="320" y="520" width="230" height="64" rx="12" fill="#7C5CBF"/><text x="435" y="561" font-size="24" fill="#FBF7F1" text-anchor="middle">LVL lift £25</text>
+    <rect x="70" y="600" width="280" height="64" rx="12" fill="#FBF7F1" stroke="#3D2C4E" stroke-width="3"/><text x="210" y="641" font-size="24" fill="#3D2C4E" text-anchor="middle">HBA Finalist 2025/26</text>
+  </g>
+  <g stroke="#7C5CBF" stroke-width="5" stroke-linecap="round">
+    <line x1="60" y1="720" x2="180" y2="720"/><line x1="210" y1="720" x2="280" y2="720"/><line x1="310" y1="720" x2="430" y2="720"/>
+  </g>
+</svg>
