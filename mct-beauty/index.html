@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>m.c.t beauty — Nails, Lashes &amp; Brows in Hastings</title>
+<meta name="description" content="m.c.t beauty is a small home beauty studio in St Leonards-on-Sea, Hastings — gel nails, BIAB, classic, hybrid and volume lashes, and brows. DM to book.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sand:#F6EFE3;--cream:#FFFDF8;--teal:#1F4E4A;--teal-soft:#2C6B64;--coral:#E07856;--coral-soft:#FBE9E2;--ink:#2B2622;--muted:#6E6259;--line:#E5D9C8;--rose:#F3E3D8}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Work Sans',system-ui,sans-serif;background:var(--sand);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:600px;margin:0 auto;padding:0 18px 64px}
+.demo-note{background:var(--teal);color:#EAF3F0;text-align:center;font-size:12px;letter-spacing:.06em;padding:8px 14px}
+.demo-note b{font-weight:700}
+/* profile block */
+.profile{text-align:center;padding:38px 0 8px}
+.profile .avatar{width:118px;height:118px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 8px 24px rgba(31,78,74,.18);display:block;margin:0 auto 16px}
+.profile h1{font-family:'Gilda Display',serif;font-size:40px;font-weight:400;line-height:1.1;color:var(--teal)}
+.profile .tagline{font-size:15px;color:var(--muted);margin-top:8px}
+.profile .tagline b{color:var(--ink);font-weight:600}
+.profile .loc{margin-top:10px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--coral);font-weight:600}
+.profile .motto{margin-top:14px;display:inline-block;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:13.5px;color:var(--teal);font-weight:500}
+/* offer bar */
+.offerbar{margin:22px -18px 0;background:var(--teal);color:#F3EFE6;overflow:hidden;white-space:nowrap;padding:10px 0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.offerbar span{display:inline-block;animation:slide 22s linear infinite}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:26px 0 6px}
+.chips a{text-decoration:none;background:var(--cream);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:600;color:var(--teal)}
+.chips a:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+/* blocks */
+.block{background:var(--cream);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin-top:20px}
+.block h2{font-family:'Gilda Display',serif;font-size:24px;font-weight:400;color:var(--teal);margin-bottom:4px}
+.block .sub{font-size:14px;color:var(--muted);margin-bottom:16px}
+.block h2 .num{color:var(--coral)}
+/* filterable list */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.filters button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 15px;font:600 13px 'Work Sans',sans-serif;color:var(--teal);cursor:pointer}
+.filters button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.trow{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:13px 2px;border-top:1px dashed var(--line)}
+.trow:first-of-type{border-top:0}
+.trow .tname{font-weight:600;font-size:15px}
+.trow .tdesc{font-size:13.5px;color:var(--muted);margin-top:2px}
+.trow .tprice{white-space:nowrap;font-size:13px;font-weight:600;color:var(--coral);background:var(--coral-soft);border-radius:999px;padding:4px 10px}
+.trow.hide{display:none}
+.note{font-size:13px;color:var(--muted);background:var(--rose);border-radius:12px;padding:11px 14px;margin-top:14px}
+/* lash guide rows */
+.lashrow{display:flex;gap:14px;padding:14px 2px;border-top:1px dashed var(--line)}
+.lashrow:first-of-type{border-top:0}
+.lashrow .dot{flex:0 0 44px;height:44px;border-radius:50%;background:var(--teal);color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Gilda Display',serif;font-size:19px}
+.lashrow:nth-child(2) .dot{background:var(--teal-soft)}
+.lashrow:nth-child(3) .dot{background:var(--coral)}
+.lashrow h3{font-size:15.5px;font-weight:600;color:var(--teal)}
+.lashrow p{font-size:13.5px;color:var(--muted);margin-top:2px}
+/* message buttons */
+.msg-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.msg-btn{display:flex;align-items:center;gap:10px;text-decoration:none;background:var(--teal);color:#fff;border-radius:14px;padding:13px 14px;font-weight:600;font-size:14.5px}
+.msg-btn.alt{background:#fff;color:var(--teal);border:1px solid var(--line)}
+.msg-btn .ic{font-size:18px}
+.msg-btn small{display:block;font-weight:400;font-size:12px;opacity:.85}
+/* work */
+.work-link{display:flex;gap:14px;align-items:center;text-decoration:none;background:var(--teal);color:#fff;border-radius:16px;padding:16px}
+.work-link .ig{font-size:26px}
+.work-link b{font-size:16px;display:block}
+.work-link span{font-size:13px;opacity:.85}
+.gallery{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:12px}
+.gallery img{width:100%;height:120px;object-fit:cover;border-radius:12px;display:block}
+.ill{font-size:12px;color:var(--muted);margin-top:8px;text-align:center}
+/* form */
+form label{display:block;font-size:13px;font-weight:600;color:var(--teal);margin:12px 0 5px}
+form input,form select,form textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 13px;font:400 15px 'Work Sans',sans-serif;background:#fff;color:var(--ink)}
+form textarea{min-height:84px;resize:vertical}
+.send-btn{width:100%;margin-top:16px;background:var(--coral);color:#fff;border:0;border-radius:14px;padding:14px;font:700 15.5px 'Work Sans',sans-serif;cursor:pointer}
+.send-btn:hover{background:#CE6443}
+#readyMsg{display:none;margin-top:14px;background:#EDF3F1;border:1px solid #CFE0DB;border-radius:12px;padding:13px 14px;font-size:14px}
+#readyMsg p{margin-bottom:10px}
+#readyMsg .row{display:flex;gap:8px;flex-wrap:wrap}
+#readyMsg a{text-decoration:none;background:var(--teal);color:#fff;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600}
+/* good to know chat */
+.qa{margin-top:6px}
+.bubble{max-width:88%;padding:11px 14px;border-radius:16px;font-size:14px;margin-top:10px}
+.bubble.q{background:#fff;border:1px solid var(--line);border-bottom-left-radius:4px;margin-right:auto}
+.bubble.a{background:var(--teal);color:#fff;border-bottom-right-radius:4px;margin-left:auto}
+/* client word */
+.quote{font-family:'Gilda Display',serif;font-size:19px;line-height:1.5;color:var(--teal)}
+.quote-by{margin-top:10px;font-size:13px;color:var(--muted)}
+/* about */
+.about p{font-size:15px;margin-top:8px}
+.about p:first-of-type{margin-top:0}
+.about .heart{color:var(--coral)}
+/* find us */
+.findus{text-align:center}
+.findus .pin{font-size:30px}
+.findus h2{margin-top:4px}
+.findus p{font-size:14.5px;color:var(--muted);margin-top:6px}
+.findus .town{font-weight:600;color:var(--ink)}
+footer{text-align:center;font-size:12.5px;color:var(--muted);margin-top:28px}
+footer a{color:var(--teal);font-weight:600}
+@media(max-width:420px){.profile h1{font-size:34px}.gallery img{height:96px}}
+</style>
+</head>
+<body>
+<div class="demo-note">DEMO WEBSITE — a preview made for <b>m.c.t beauty</b>, not her official site yet</div>
+<div class="wrap">
+
+  <!-- PROFILE -->
+  <header class="profile">
+    <img class="avatar" src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80&auto=format&fit=crop" alt="Nails and lashes by m.c.t beauty — illustrative photo">
+    <h1>m.c.t beauty</h1>
+    <p class="tagline"><b>Gel &middot; BIAB &middot; Lashes &middot; Brows</b><br>Small by choice. Detail obsessed.</p>
+    <p class="loc">Hastings &middot; St Leonards-on-Sea</p>
+    <span class="motto">A little bit of time, just for you &#129293;</span>
+  </header>
+
+  <!-- OFFER BAR -->
+  <div class="offerbar" aria-hidden="true"><span>Small by choice &nbsp;&middot;&nbsp; Detail obsessed &nbsp;&middot;&nbsp; DM to book &nbsp;&middot;&nbsp; Gel &middot; BIAB &middot; Lashes &middot; Brows &nbsp;&middot;&nbsp; Small by choice &nbsp;&middot;&nbsp; Detail obsessed &nbsp;&middot;&nbsp; DM to book &nbsp;&middot;&nbsp; Gel &middot; BIAB &middot; Lashes &middot; Brows &nbsp;&middot;&nbsp;</span></div>
+
+  <!-- CHIPS -->
+  <nav class="chips">
+    <a href="#treatments">Treatments</a>
+    <a href="#lashes">Lash match</a>
+    <a href="#message">Message us</a>
+    <a href="#visit">Visit</a>
+  </nav>
+
+  <!-- TREATMENTS : filterable list -->
+  <section class="block" id="treatments">
+    <h2><span class="num">01</span> &nbsp;Treatments</h2>
+    <p class="sub">Tap a tag to see just that list. Prices are shared by message — Meryn&rsquo;s list lives on her social pages, so ask and she&rsquo;ll send it over.</p>
+    <div class="filters">
+      <button class="on" data-f="all">All</button>
+      <button data-f="nails">Nails</button>
+      <button data-f="lashes">Lashes</button>
+      <button data-f="brows">Brows</button>
+    </div>
+    <div class="trow" data-cat="nails">
+      <div><div class="tname">Gel nails</div><div class="tdesc">Glossy gel colour on your natural nails, neat and long-lasting.</div></div>
+      <span class="tprice">Price on request</span>
+    </div>
+    <div class="trow" data-cat="nails">
+      <div><div class="tname">BIAB</div><div class="tdesc">Builder gel for strength and a little extra length, with colour on top.</div></div>
+      <span class="tprice">Price on request</span>
+    </div>
+    <div class="trow" data-cat="nails">
+      <div><div class="tname">Gel removal &amp; tidy-up</div><div class="tdesc">Gentle soak-off and a fresh, healthy base before your next set.</div></div>
+      <span class="tprice">Price on request</span>
+    </div>
+    <div class="trow" data-cat="lashes">
+      <div><div class="tname">Classic lashes</div><div class="tdesc">One lash on each natural lash — a natural, barely-there lift.</div></div>
+      <span class="tprice">Price on request</span>
+    </div>
+    <div class="trow" data-cat="lashes">
+      <div><div class="tname">Hybrid lashes</div><div class="tdesc">Classic and volume mixed for soft texture with a little more fullness.</div></div>
+      <span class="tprice">Price on request</span>
+    </div>
+    <div class="trow" data-cat="lashes">
+      <div><div class="tname">Volume lashes</div><div class="tdesc">Light handmade fans for a fuller, fluffier finish.</div></div>
+      <span class="tprice">Price on request</span>
+    </div>
+    <div class="trow" data-cat="lashes">
+      <div><div class="tname">Lash infill</div><div class="tdesc">A top-up to keep your set looking fresh between full sets.</div></div>
+      <span class="tprice">Price on request</span>
+    </div>
+    <div class="trow" data-cat="brows">
+      <div><div class="tname">Brow shaping</div><div class="tdesc">Brows tidied and shaped to suit your face.</div></div>
+      <span class="tprice">Price on request</span>
+    </div>
+    <div class="trow" data-cat="brows">
+      <div><div class="tname">Brow tint</div><div class="tdesc">A little colour to define your brows — pairs with a shape.</div></div>
+      <span class="tprice">Price on request</span>
+    </div>
+    <p class="note">No prices are listed here because Meryn shares her price list by message. Send her a DM and she&rsquo;ll reply with it — no obligation.</p>
+  </section>
+
+  <!-- LASH MATCH : plain rows -->
+  <section class="block" id="lashes">
+    <h2><span class="num">02</span> &nbsp;Which lashes are right for you?</h2>
+    <p class="sub">Meryn&rsquo;s own guide — if you&rsquo;ve ever wondered what the difference is, here it is.</p>
+    <div class="lashrow"><div class="dot">C</div><div><h3>Classic — natural, barely-there</h3><p>One extension on each natural lash. Looks like your lashes, only better. Best if you love a soft, everyday finish.</p></div></div>
+    <div class="lashrow"><div class="dot">H</div><div><h3>Hybrid — the in-between</h3><p>Classic singles mixed with light volume fans. A little texture, a little fullness, still soft.</p></div></div>
+    <div class="lashrow"><div class="dot">V</div><div><h3>Volume — fuller and fluffier</h3><p>Fine handmade fans on each lash for a fuller look. Best if you want your eyes to really stand out.</p></div></div>
+    <p class="note">Not sure? Tell Meryn what you like when you message — she&rsquo;ll help you pick.</p>
+  </section>
+
+  <!-- MESSAGE US -->
+  <section class="block" id="message">
+    <h2><span class="num">03</span> &nbsp;Message us</h2>
+    <p class="sub">No booking app, no forms to fight — just message Meryn and she&rsquo;ll look after you.</p>
+    <div class="msg-grid">
+      <a class="msg-btn" href="https://www.instagram.com/m.c.t_beauty" target="_blank" rel="noopener"><span class="ic">&#128247;</span><span>Instagram DM<small>@m.c.t_beauty</small></span></a>
+      <a class="msg-btn alt" href="sms:+447479504627"><span class="ic">&#128172;</span><span>Text<small>07479 504627</small></span></a>
+      <a class="msg-btn alt" href="tel:+447479504627"><span class="ic">&#128222;</span><span>Call<small>07479 504627</small></span></a>
+      <a class="msg-btn" href="mailto:meryntucker2@gmail.com"><span class="ic">&#9993;</span><span>Email<small>meryntucker2@gmail.com</small></span></a>
+    </div>
+  </section>
+
+  <!-- OUR WORK -->
+  <section class="block" id="work">
+    <h2><span class="num">04</span> &nbsp;Our work</h2>
+    <p class="sub">Recent sets live on Instagram — that&rsquo;s where Meryn shares her work.</p>
+    <a class="work-link" href="https://www.instagram.com/m.c.t_beauty" target="_blank" rel="noopener">
+      <span class="ig">&#128247;</span>
+      <span><b>See the latest sets on Instagram</b><span>@m.c.t_beauty — nails, BIAB and lashes</span></span>
+    </a>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80&auto=format&fit=crop" alt="Gel nails — illustrative photo">
+      <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=600&q=80&auto=format&fit=crop" alt="Nail art — illustrative photo">
+      <img src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=600&q=80&auto=format&fit=crop" alt="Lash treatment — illustrative photo">
+    </div>
+    <p class="ill">Photos above are illustrative — Meryn&rsquo;s real work is on her Instagram.</p>
+  </section>
+
+  <!-- ASK FOR AN APPOINTMENT -->
+  <section class="block" id="book">
+    <h2><span class="num">05</span> &nbsp;Ask for an appointment</h2>
+    <p class="sub">Tell Meryn what you&rsquo;d like and when suits you — she&rsquo;ll reply with times and her price list.</p>
+    <form id="apptForm">
+      <label for="fname">Your name</label>
+      <input id="fname" type="text" placeholder="e.g. Sarah" required>
+      <label for="ftreat">What would you like?</label>
+      <select id="ftreat">
+        <option>Gel nails</option>
+        <option>BIAB</option>
+        <option>Classic lashes</option>
+        <option>Hybrid lashes</option>
+        <option>Volume lashes</option>
+        <option>Lash infill</option>
+        <option>Brows — shape &amp; tint</option>
+        <option>Not sure yet — help me choose</option>
+      </select>
+      <label for="fday">When suits you best?</label>
+      <input id="fday" type="text" placeholder="e.g. Thursday afternoon, or next week">
+      <label for="fmsg">Anything else? (optional)</label>
+      <textarea id="fmsg" placeholder="e.g. I have a wedding next month…"></textarea>
+      <button class="send-btn" type="submit">Write my message &rarr;</button>
+    </form>
+    <div id="readyMsg">
+      <p><b>Your message is ready — send it to Meryn:</b></p>
+      <p id="readyText" style="font-size:13.5px;color:var(--muted)"></p>
+      <div class="row">
+        <a href="https://www.instagram.com/m.c.t_beauty" target="_blank" rel="noopener">Send on Instagram</a>
+        <a href="mailto:meryntucker2@gmail.com">Send by email</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOOD TO KNOW : chat style -->
+  <section class="block" id="goodtoknow">
+    <h2><span class="num">06</span> &nbsp;Good to know</h2>
+    <p class="sub">The questions Meryn gets asked most — answered the way she&rsquo;d answer them.</p>
+    <div class="qa">
+      <div class="bubble q">Do you have a price list?</div>
+      <div class="bubble a">Yes — message me and I&rsquo;ll send it over. It&rsquo;s easier than keeping it on a dozen different pages.</div>
+      <div class="bubble q">Where is the studio?</div>
+      <div class="bubble a">My little home studio is in St Leonards-on-Sea, Hastings. I&rsquo;ll share the full address when you book.</div>
+      <div class="bubble q">What are your hours?</div>
+      <div class="bubble a">I work by appointment, around family life — message me with the days that suit you and we&rsquo;ll find a time.</div>
+      <div class="bubble q">I&rsquo;ve never had lashes before — which set should I pick?</div>
+      <div class="bubble a">Start with Classic if you like a natural look, or Hybrid if you want a little more. I&rsquo;ll help you choose.</div>
+    </div>
+  </section>
+
+  <!-- CLIENT WORD -->
+  <section class="block">
+    <h2><span class="num">07</span> &nbsp;What neighbours say</h2>
+    <p class="sub">A recommendation from Nextdoor, Hastings.</p>
+    <p class="quote">&ldquo;Nails and lashes done by Meryn at her home salon, in St Leonards. Lovely, welcoming environment. Attentive, friendly, and an absolute perfectionist. Would definitely recommend.&rdquo;</p>
+    <p class="quote-by">— N. T., a neighbour on Nextdoor</p>
+  </section>
+
+  <!-- ABOUT MERYN -->
+  <section class="block about">
+    <h2><span class="num">08</span> &nbsp;Meet Meryn</h2>
+    <p>&ldquo;I&rsquo;m the face behind m.c.t beauty, a little home beauty studio based in Hastings, specialising in nails, BIAB and lashes.&rdquo;</p>
+    <p>&ldquo;I&rsquo;m a mum of two little girls, an animal lover and a nail &amp; lash artist who loves helping women feel good about themselves, even if it&rsquo;s just having a little bit of time to themselves.&rdquo; <span class="heart">&#10084;</span></p>
+    <p>&ldquo;My studio is small, cosy and relaxed, and I want every appointment to feel like a little bit of time just for you.&rdquo;</p>
+  </section>
+
+  <!-- FIND US -->
+  <section class="block findus" id="visit">
+    <div class="pin">&#128205;</div>
+    <h2>Find us</h2>
+    <p><span class="town">St Leonards-on-Sea, Hastings, East Sussex</span><br>
+    A small home studio — the full address is shared when you book.<br>
+    By appointment — message for times.</p>
+    <p style="margin-top:14px"><a href="https://www.instagram.com/m.c.t_beauty" target="_blank" rel="noopener" style="color:var(--teal);font-weight:700">Instagram @m.c.t_beauty</a> &nbsp;&middot;&nbsp; <a href="tel:+447479504627" style="color:var(--teal);font-weight:700">07479 504627</a></p>
+  </section>
+
+  <footer>
+    Demo website made for m.c.t beauty &middot; Photos are illustrative — her real work is on Instagram<br>
+    Built by <a href="https://ratanportal6-rgb.github.io/">Ratan Barmon</a> &middot; <a href="https://www.fiverr.com/s/qbj94x2" target="_blank" rel="noopener">Fiverr</a>
+  </footer>
+</div>
+<script>
+// treatment filter
+document.querySelectorAll('.filters button').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.filters button').forEach(function(b){b.classList.remove('on')});
+    btn.classList.add('on');
+    var f=btn.getAttribute('data-f');
+    document.querySelectorAll('.trow').forEach(function(row){
+      row.classList.toggle('hide', f!=='all' && row.getAttribute('data-cat')!==f);
+    });
+  });
+});
+// appointment form -> ready message
+document.getElementById('apptForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var name=document.getElementById('fname').value.trim()||'Hi';
+  var treat=document.getElementById('ftreat').value;
+  var day=document.getElementById('fday').value.trim();
+  var extra=document.getElementById('fmsg').value.trim();
+  var text='Hi Meryn! I\u2019m '+name+'. I\u2019d love to book '+treat+(day?(' — '+day+' would suit me best'):'')+'. Could you send me your price list and times?'+(extra?(' '+extra):'')+' Thank you!';
+  document.getElementById('readyText').textContent='\u201C'+text+'\u201D';
+  document.getElementById('readyMsg').style.display='block';
+  document.getElementById('readyMsg').scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+</body>
+</html>
