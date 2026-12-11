@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#E4E4E0"/>
+  <rect x="0" y="0" width="1200" height="64" fill="#E4E4E0"/>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#111110" stroke-width="3"/>
+  <text x="36" y="42" font-family="monospace" font-size="22" letter-spacing="2" fill="#111110">CLAWED×MK</text>
+  <text x="900" y="42" font-family="monospace" font-size="22" letter-spacing="2" fill="#111110">WORK / PRICES / BOOK</text>
+  <text x="36" y="330" font-family="Arial Black, Arial, sans-serif" font-size="230" font-weight="900" fill="none" stroke="#111110" stroke-width="3" letter-spacing="-4">CLAWED</text>
+  <text x="36" y="330" font-family="Arial Black, Arial, sans-serif" font-size="230" font-weight="900" fill="#E3002B" letter-spacing="-4">CLAW</text>
+  <text x="36" y="450" font-family="Arial Black, Arial, sans-serif" font-size="92" font-weight="900" fill="#111110">× MK — NAILS AS OBJECTS.</text>
+  <line x1="36" y1="500" x2="1164" y2="500" stroke="#111110" stroke-width="3"/>
+  <g font-family="monospace" font-size="24" fill="#111110">
+    <text x="36" y="560">001 ACRYLIC FULL SET — MEDIUM</text>
+    <text x="1000" y="560" fill="#E3002B" font-weight="bold">$45</text>
+    <text x="36" y="610">002 GEL-X FULL SET</text>
+    <text x="36" y="660">003 FREESTYLE SET</text>
+    <text x="36" y="710">004 PRESS-ONS</text>
+  </g>
+  <g font-family="monospace" font-size="24" fill="#3A3A36">
+    <text x="900" y="610">ON REQUEST</text>
+    <text x="900" y="660">ON REQUEST</text>
+    <text x="900" y="710">ON REQUEST</text>
+  </g>
+  <rect x="36" y="740" width="1128" height="3" fill="#111110"/>
+</svg>
