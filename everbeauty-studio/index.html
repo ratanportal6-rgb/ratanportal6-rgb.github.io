@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Everbeauty Studio — Lash Extensions | Vancouver &amp; Burnaby, BC</title>
+<meta name="description" content="Everbeauty Studio is a lash extensions studio in Vancouver & Burnaby, BC. Opening offers: Classic $50 (was $85), Wispy $75 (was $120), Hybrid $65, Wet $65, Volume $75, coloured lashes. Book by message.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,700;1,6..96,400;1,6..96,600&family=Mulish:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#150e26;--night2:#0e0819;--panel:#221540;--panel2:#2c1c52;--shimmer:#c9a7ff;--pink:#ff7ad9;--pink2:#ff9de2;--ink:#efe9fb;--muted:#b9aed6;--line:rgba(201,167,255,.22);--gold:#f2c94c}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Mulish',system-ui,sans-serif;background:var(--night);color:var(--ink);line-height:1.6}
+h1,h2,h3,.display{font-family:'Bodoni Moda',Georgia,serif;font-weight:600}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.kicker{letter-spacing:.3em;text-transform:uppercase;font-size:11px;font-weight:700;color:var(--shimmer)}
+/* static top strip — no sticky header */
+.topstrip{border-bottom:1px solid var(--line);background:var(--night2)}
+.topstrip-in{max-width:1120px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-family:'Bodoni Moda',serif;font-size:24px;text-decoration:none;line-height:1;color:var(--ink)}
+.logo em{color:var(--pink);font-style:italic}
+.logo small{display:block;font-family:'Mulish',sans-serif;font-size:9px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+.btn{display:inline-block;background:var(--pink);color:#2b0a22;text-decoration:none;padding:12px 26px;border-radius:999px;font-weight:800;font-size:14px;border:1px solid var(--pink)}
+.btn:hover{background:var(--pink2)}
+.btn-ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--shimmer)}
+/* hero — winged liner stroke sweep */
+.hero{position:relative;overflow:hidden;padding:74px 0 60px;background:radial-gradient(ellipse 80% 60% at 80% 0%,rgba(255,122,217,.22),transparent 60%),radial-gradient(ellipse 60% 55% at 8% 90%,rgba(201,167,255,.20),transparent 60%),var(--night)}
+.glitter{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(1.5px 1.5px at 12% 22%,#fff,transparent),radial-gradient(2px 2px at 28% 68%,#ffd6f2,transparent),radial-gradient(1.5px 1.5px at 44% 30%,#c9a7ff,transparent),radial-gradient(2px 2px at 61% 78%,#fff,transparent),radial-gradient(1.5px 1.5px at 76% 18%,#ffd6f2,transparent),radial-gradient(2px 2px at 88% 58%,#c9a7ff,transparent),radial-gradient(1.5px 1.5px at 95% 28%,#fff,transparent),radial-gradient(1.5px 1.5px at 35% 88%,#fff,transparent)}
+.hero-in{position:relative;text-align:center}
+.hero .kicker{display:block;margin-bottom:18px}
+.hero h1{font-size:clamp(52px,10vw,116px);line-height:.98;letter-spacing:-.01em}
+.hero h1 em{color:var(--pink);font-style:italic}
+.stroke{display:block;margin:6px auto 0;max-width:640px;width:92%}
+.hero p.lede{max-width:560px;margin:26px auto 0;font-size:17px;color:var(--muted)}
+.hero p.lede b{color:var(--ink)}
+.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.offer-ribbon{display:inline-flex;gap:10px;align-items:center;margin-top:30px;background:var(--panel);border:1px dashed var(--shimmer);border-radius:999px;padding:10px 20px;font-size:14px;font-weight:700}
+.offer-ribbon .was{text-decoration:line-through;color:var(--muted);font-weight:600}
+.offer-ribbon .now{color:var(--gold)}
+/* ticket stubs — tonight's offers */
+section{padding:72px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 40px}
+.sec-head h2{font-size:clamp(30px,4.4vw,46px);line-height:1.08}
+.sec-head h2 em{color:var(--pink);font-style:italic}
+.sec-head p{color:var(--muted);margin-top:12px}
+.tickets{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ticket{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px 24px 24px;position:relative;overflow:hidden}
+.ticket::before,.ticket::after{content:"";position:absolute;width:26px;height:26px;border-radius:50%;background:var(--night);border:1px solid var(--line);top:50%;margin-top:-13px}
+.ticket::before{left:-14px}
+.ticket::after{right:-14px}
+.ticket .tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--shimmer)}
+.ticket h3{font-size:28px;margin:8px 0 4px}
+.ticket p{font-size:14.5px;color:var(--muted);min-height:66px}
+.ticket .price-row{display:flex;align-items:baseline;gap:10px;border-top:1px dashed var(--line);margin-top:16px;padding-top:16px}
+.ticket .price{font-family:'Bodoni Moda',serif;font-size:34px;font-weight:700;color:#fff}
+.ticket .was{text-decoration:line-through;color:var(--muted);font-size:15px}
+.ticket .save{margin-left:auto;background:rgba(255,122,217,.16);color:var(--pink2);font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px}
+.ticket.featured{background:linear-gradient(160deg,#3a2368,#221540);border-color:var(--pink)}
+.ticket.featured .tag{color:var(--pink2)}
+/* pick your flutter — stacked comparison rows */
+.flutter{background:var(--night2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rows{max-width:820px;margin:0 auto}
+.row{display:flex;gap:20px;align-items:baseline;padding:22px 6px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .num{font-family:'Bodoni Moda',serif;font-size:30px;color:var(--shimmer);min-width:44px}
+.row h3{font-size:22px}
+.row p{color:var(--muted);font-size:15px;max-width:520px}
+.row .p{margin-left:auto;font-family:'Bodoni Moda',serif;font-size:26px;font-weight:700;white-space:nowrap}
+.row .p small{display:block;font-family:'Mulish',sans-serif;font-size:12px;color:var(--muted);text-align:right;font-weight:600}
+/* colour pop */
+.swatches{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.swatch{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:12px 20px 12px 12px;font-weight:700;font-size:15px}
+.swatch .dot{width:30px;height:30px;border-radius:50%;border:2px solid rgba(255,255,255,.35)}
+.dot-violet{background:linear-gradient(135deg,#8b5cf6,#c9a7ff)}
+.dot-pink{background:linear-gradient(135deg,#ff7ad9,#ffb3e6)}
+.dot-blue{background:linear-gradient(135deg,#5aa9ff,#a8d8ff)}
+.dot-brown{background:linear-gradient(135deg,#8d5a2b,#d9a066)}
+.dot-ombre{background:linear-gradient(135deg,#2b1055 0%,#ff7ad9 55%,#ffd6f2 100%)}
+.dot-green{background:linear-gradient(135deg,#2fbf71,#a8e6c3)}
+.colour-note{text-align:center;color:var(--muted);margin-top:22px;font-size:15px}
+/* gallery — horizontal filmstrip */
+.strip{display:flex;gap:16px;overflow-x:auto;padding-bottom:14px;scroll-snap-type:x mandatory}
+.strip::-webkit-scrollbar{height:6px}
+.strip::-webkit-scrollbar-thumb{background:var(--panel2);border-radius:6px}
+.frame{flex:0 0 260px;height:320px;border-radius:18px;scroll-snap-align:start;position:relative;overflow:hidden;border:1px solid var(--line)}
+.frame small{position:absolute;left:14px;bottom:14px;background:rgba(14,8,25,.75);padding:6px 12px;border-radius:999px;font-size:12px;letter-spacing:.08em}
+.f1{background:linear-gradient(160deg,#3a2368,#150e26 70%)}
+.f2{background:linear-gradient(160deg,#5b2a6e,#241040 70%)}
+.f3{background:linear-gradient(160deg,#7a2e6d,#2b1030 70%)}
+.f4{background:linear-gradient(160deg,#2c1c52,#120a24 70%)}
+.f5{background:linear-gradient(160deg,#4a1e5c,#1a0e2e 70%)}
+.f6{background:linear-gradient(160deg,#33205e,#160b2c 70%)}
+.frame::after{content:"✦";position:absolute;top:16px;right:18px;font-size:26px;color:rgba(255,255,255,.5)}
+.gallery-note{text-align:center;color:var(--muted);font-size:14px;margin-top:18px}
+/* before your appointment — 3 steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px 24px}
+.step .n{font-family:'Bodoni Moda',serif;font-size:40px;color:var(--pink);line-height:1}
+.step h3{font-size:20px;margin:12px 0 6px}
+.step p{color:var(--muted);font-size:15px}
+/* visit + book */
+.visit-book{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:start}
+.visit-book h2{font-size:clamp(30px,4vw,42px);line-height:1.1}
+.visit-book h2 em{color:var(--pink);font-style:italic}
+.contact-list{list-style:none;margin-top:24px}
+.contact-list li{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px}
+.contact-list b{min-width:110px;color:var(--shimmer);font-weight:700}
+.contact-list a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.form{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:30px}
+.form h3{font-size:22px;margin-bottom:4px}
+.form p{font-size:14px;color:var(--muted);margin-bottom:18px}
+.form label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:var(--ink)}
+.form input,.form select,.form textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:15px;background:var(--night);color:var(--ink)}
+.form textarea{min-height:96px;resize:vertical}
+.form .btn{width:100%;text-align:center;margin-top:18px;cursor:pointer}
+.form .fine{font-size:12.5px;color:var(--muted);text-align:center;margin-top:12px}
+/* footer */
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted);font-size:14px}
+.foot-in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a{color:var(--ink)}
+.demo-note{margin-top:22px;font-size:12.5px;color:var(--muted);max-width:720px}
+@media(max-width:860px){
+  .tickets{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .visit-book{grid-template-columns:1fr}
+  .row{flex-wrap:wrap}
+  .row .p{margin-left:0}
+  .hero{padding:56px 0 48px}
+  section{padding:54px 0}
+}
+</style>
+</head>
+<body>
+
+<div class="topstrip">
+  <div class="topstrip-in">
+    <a class="logo" href="#">Ever<em>beauty</em><small>Lash Studio · Vancouver / Burnaby</small></a>
+    <a class="btn" href="#book">Message to book</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="glitter" aria-hidden="true"></div>
+  <div class="wrap hero-in">
+    <span class="kicker">Lash extensions · Vancouver / Burnaby, BC</span>
+    <h1>Wake up<br><em>fluttering.</em></h1>
+    <svg class="stroke" viewBox="0 0 640 60" fill="none" aria-hidden="true">
+      <path d="M8 44 C 140 10, 300 6, 470 22 S 600 44, 632 30" stroke="#ff7ad9" stroke-width="5" stroke-linecap="round"/>
+      <path d="M470 22 L 632 30 L 596 46 Z" fill="#ff7ad9"/>
+      <path d="M120 52 C 260 34, 420 30, 560 44" stroke="#c9a7ff" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+    </svg>
+    <p class="lede">Soft, hand-made lash extensions — one lash at a time, shaped around <b>your</b> eyes. New-client opening offers, while they last.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#offers">See tonight's offers</a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/everbeauty.studio" target="_blank" rel="noopener">Instagram @everbeauty.studio</a>
+    </div>
+    <div class="offer-ribbon">✦ Opening offer — Classic <span class="was">$85</span> <span class="now">$50</span> · Wispy <span class="was">$120</span> <span class="now">$75</span></div>
+  </div>
+</header>
+
+<section id="offers">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Tonight's offers</p>
+      <h2>Pick a set. <em>Keep the glow.</em></h2>
+      <p>Full sets at opening prices — every set is customised to your eye shape and natural lashes.</p>
+    </div>
+    <div class="tickets">
+      <div class="ticket featured">
+        <span class="tag">✦ Most loved</span>
+        <h3>Classic</h3>
+        <p>One extension on each natural lash. The everyday, mascara look — natural, light, effortless.</p>
+        <div class="price-row"><span class="price">$50</span><span class="was">$85</span><span class="save">Save $35</span></div>
+      </div>
+      <div class="ticket featured">
+        <span class="tag">✦ Most loved</span>
+        <h3>Wispy</h3>
+        <p>Feathery spikes and soft texture — the fluttery, strip-lash effect everyone asks for.</p>
+        <div class="price-row"><span class="price">$75</span><span class="was">$120</span><span class="save">Save $45</span></div>
+      </div>
+      <div class="ticket">
+        <span class="tag">Full set</span>
+        <h3>Hybrid</h3>
+        <p>Classic singles mixed with soft volume fans — fuller than Classic, softer than Volume.</p>
+        <div class="price-row"><span class="price">$65</span></div>
+      </div>
+      <div class="ticket">
+        <span class="tag">Full set</span>
+        <h3>Wet Look</h3>
+        <p>Spiky, glossy, just-out-of-the-shower shine — bold texture with a wet finish.</p>
+        <div class="price-row"><span class="price">$65</span></div>
+      </div>
+      <div class="ticket">
+        <span class="tag">Full set</span>
+        <h3>Volume</h3>
+        <p>Lightweight handmade fans on every lash — full, fluffy and dramatic, still comfortable.</p>
+        <div class="price-row"><span class="price">$75</span></div>
+      </div>
+      <div class="ticket">
+        <span class="tag">Add a little colour</span>
+        <h3>Coloured Lashes</h3>
+        <p>Violet, pink, blue, brown or ombré pops — a flash of colour woven into any set.</p>
+        <div class="price-row"><span class="price">Ask</span><span class="was">Price on request</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="flutter">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Pick your flutter</p>
+      <h2>Not sure? <em>Start here.</em></h2>
+      <p>Five ways to wear your lashes — from barely-there to full glam.</p>
+    </div>
+    <div class="rows">
+      <div class="row"><span class="num">01</span><div><h3>Classic — the natural one</h3><p>Looks like your lashes, only better. Best first set.</p></div><span class="p">$50<small>was $85</small></span></div>
+      <div class="row"><span class="num">02</span><div><h3>Wispy — the fluttery one</h3><p>Spikes and softness, like a strip lash that never comes off.</p></div><span class="p">$75<small>was $120</small></span></div>
+      <div class="row"><span class="num">03</span><div><h3>Hybrid — the in-between</h3><p>A little fullness, a little softness — the easy everyday glam.</p></div><span class="p">$65</span></div>
+      <div class="row"><span class="num">04</span><div><h3>Wet Look — the bold one</h3><p>Glossy spikes, high shine, made to be noticed.</p></div><span class="p">$65</span></div>
+      <div class="row"><span class="num">05</span><div><h3>Volume — the fullest</h3><p>Maximum fluff and drama, feather-light on your eyes.</p></div><span class="p">$75</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Colour pop</p>
+      <h2>A flash of <em>colour.</em></h2>
+      <p>Coloured lashes woven into any set — subtle at the corners, or all the way.</p>
+    </div>
+    <div class="swatches">
+      <span class="swatch"><span class="dot dot-violet"></span>Violet</span>
+      <span class="swatch"><span class="dot dot-pink"></span>Hot pink</span>
+      <span class="swatch"><span class="dot dot-blue"></span>Ice blue</span>
+      <span class="swatch"><span class="dot dot-brown"></span>Soft brown</span>
+      <span class="swatch"><span class="dot dot-ombre"></span>Ombré</span>
+      <span class="swatch"><span class="dot dot-green"></span>Emerald</span>
+    </div>
+    <p class="colour-note">Tell us your colour when you book — we will mix it into your set.</p>
+  </div>
+</section>
+
+<section class="flutter">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">The work</p>
+      <h2>Fresh sets, <em>fresh eyes.</em></h2>
+      <p>Every set is built lash by lash. These are illustrative frames — see @everbeauty.studio for real work.</p>
+    </div>
+    <div class="strip">
+      <div class="frame f1"><small>Classic · natural</small></div>
+      <div class="frame f2"><small>Wispy · fluttery</small></div>
+      <div class="frame f3"><small>Wet Look · glossy</small></div>
+      <div class="frame f4"><small>Volume · full</small></div>
+      <div class="frame f5"><small>Hybrid · soft glam</small></div>
+      <div class="frame f6"><small>Colour pop · violet</small></div>
+    </div>
+    <p class="gallery-note">Illustrative images — real sets live on Instagram: <a href="https://www.instagram.com/everbeauty.studio" target="_blank" rel="noopener">@everbeauty.studio</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Before your appointment</p>
+      <h2>Three little <em>things.</em></h2>
+      <p>A little prep goes a long way — your set will last longer and look better.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><h3>Come clean</h3><p>Arrive with clean, makeup-free lashes — no mascara, no strip-lash glue, no oils.</p></div>
+      <div class="step"><span class="n">2</span><h3>Bring a photo</h3><p>Show us a look you love — Classic, Wispy, Volume — and we will shape it to your eyes.</p></div>
+      <div class="step"><span class="n">3</span><h3>Keep them dry</h3><p>Skip water, steam and rubbing for the first day so your new set sets beautifully.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="flutter" id="book">
+  <div class="wrap visit-book">
+    <div>
+      <p class="kicker">Visit &amp; book</p>
+      <h2>Message us — <em>we answer fast.</em></h2>
+      <p style="color:var(--muted);margin-top:12px">Everbeauty Studio is a lash studio in Vancouver / Burnaby, BC. Book by Instagram DM, text, call or email — the exact studio address is shared when you book.</p>
+      <ul class="contact-list">
+        <li><b>Instagram</b><a href="https://www.instagram.com/everbeauty.studio" target="_blank" rel="noopener">@everbeauty.studio</a></li>
+        <li><b>Call / text</b><a href="tel:+12368859386">236-885-9386</a></li>
+        <li><b>Email</b><a href="mailto:everbeautystudiobc@gmail.com">everbeautystudiobc@gmail.com</a></li>
+        <li><b>Where</b><span>Vancouver / Burnaby, BC — address shared when you book</span></li>
+        <li><b>When</b><span>By appointment — message for times</span></li>
+      </ul>
+    </div>
+    <form class="form" onsubmit="event.preventDefault();this.querySelector('.fine').textContent='Thank you! Your message is ready — copy it and send it to Everbeauty on Instagram, by text, or by email.';">
+      <h3>Book by message</h3>
+      <p>Fill this in, then send it to Everbeauty — Instagram DM, text, or email.</p>
+      <label for="service">Set you want</label>
+      <select id="service"><option>Classic — $50 (was $85)</option><option>Wispy — $75 (was $120)</option><option>Hybrid — $65</option><option>Wet Look — $65</option><option>Volume — $75</option><option>Coloured lashes — ask</option><option>A fill — ask</option><option>Not sure yet — help me choose</option></select>
+      <label for="colour">Colour (optional)</label>
+      <select id="colour"><option>No colour — classic black</option><option>Violet</option><option>Hot pink</option><option>Ice blue</option><option>Soft brown</option><option>Ombré</option><option>Emerald</option></select>
+      <label for="name">Your name</label>
+      <input id="name" type="text" placeholder="Your name">
+      <label for="msg">Your message</label>
+      <textarea id="msg" placeholder="Hi Everbeauty! I'd like to book… My preferred day is…"></textarea>
+      <button class="btn" type="submit">Prepare my message</button>
+      <p class="fine">Demo website — this form prepares a message for you; it does not book automatically.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <div>
+      <p><b style="color:var(--ink)">Everbeauty Studio</b><br>Lash extensions · Vancouver / Burnaby, BC</p>
+      <p style="margin-top:10px">Instagram <a href="https://www.instagram.com/everbeauty.studio" target="_blank" rel="noopener">@everbeauty.studio</a><br>Call / text <a href="tel:+12368859386">236-885-9386</a><br>Email <a href="mailto:everbeautystudiobc@gmail.com">everbeautystudiobc@gmail.com</a></p>
+    </div>
+    <div>
+      <p><b style="color:var(--ink)">Opening offers</b><br>Classic $50 (was $85) · Wispy $75 (was $120)<br>Hybrid $65 · Wet $65 · Volume $75<br>Coloured lashes — ask</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="demo-note">Demo website — not the studio's official site. Prices in Canadian dollars, as listed on Everbeauty's Instagram — please confirm when you book. Gallery images are illustrative; see @everbeauty.studio for real work.</p>
+  </div>
+</footer>
+
+</body>
+</html>
