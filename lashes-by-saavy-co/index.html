@@ -3,387 +3,304 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lashes by Saavy Co. — Luxury Lashes, Brows &amp; PMU | Surrey &amp; Downtown Vancouver</title>
-<meta name="description" content="Lashes by Saavy Co. is a luxury lash, brow, nail, makeup and permanent makeup studio in Surrey and Downtown Vancouver, BC. Classic $90, Hybrid $100, Volume $110, Mega Volume $120, lash lift $80. Book by message.">
+<title>Lashes by Saavy Co. — LBS | Slay Lashes &amp; Nails — Surrey &amp; Downtown Vancouver</title>
+<meta name="description" content="Lashes by Saavy Co. — LBS. Lash artistry & education by Sammy, Surrey BC & Downtown Vancouver. Classic, Hybrid, Volume & Mega Volume sets, lash lift, brow lami, PMU, nails — and 5-day lash training.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--pine:#17352e;--pine2:#0f2620;--gold:#c9a227;--gold2:#a9881f;--ivory:#faf6ef;--cream:#f3ecdd;--ink:#22271f;--muted:#6b6f66;--line:#e3dccb;--white:#fff}
+:root{--ink:#141414;--paper:#FFF6F8;--pink:#FF2E88;--pink-soft:#FFD6E8;--blue:#1E7FE0;--white:#fff;--grey:#6b6b6b}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:'Inter',system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.6}
-h1,h2,h3,.serif{font-family:'Libre Caslon Text',Georgia,serif;font-weight:400}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;overflow-x:hidden}
 a{color:inherit}
-img{max-width:100%}
-.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-.kicker{letter-spacing:.28em;text-transform:uppercase;font-size:11px;font-weight:600;color:var(--gold2)}
-/* slim top bar */
-.topbar{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.topbar-in{max-width:1120px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{font-family:'Libre Caslon Text',serif;font-size:22px;color:var(--pine);text-decoration:none;line-height:1.1}
-.logo small{display:block;font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2)}
-.topnav{display:flex;gap:26px;font-size:14px}
-.topnav a{text-decoration:none;color:var(--ink)}
-.topnav a:hover{color:var(--gold2)}
-.btn{display:inline-block;background:var(--pine);color:#fff;text-decoration:none;padding:12px 26px;border-radius:999px;font-weight:600;font-size:14px;border:1px solid var(--pine)}
-.btn:hover{background:var(--pine2)}
-.btn-gold{background:var(--gold);border-color:var(--gold);color:#1d1a08}
-.btn-gold:hover{background:var(--gold2);color:#fff}
-.btn-outline{background:transparent;color:var(--pine);border:1px solid var(--pine)}
-/* hero — slider-style full-bleed photo panel */
-.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
-.hero-bg{position:absolute;inset:0;background:linear-gradient(115deg,#0f2620 0%,#17352e 45%,#2c4a3a 75%,#7a6a3a 100%)}
-.hero-bg::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 75% 20%,rgba(201,162,39,.45),transparent 60%),radial-gradient(ellipse 50% 45% at 20% 85%,rgba(255,255,255,.12),transparent 60%)}
-.hero-bg::after{content:"LASHES · BROWS · PMU";position:absolute;right:26px;top:34px;writing-mode:vertical-rl;letter-spacing:.5em;font-size:11px;color:rgba(255,255,255,.55)}
-.hero-in{position:relative;max-width:1120px;margin:0 auto;padding:90px 22px 64px;width:100%}
-.hero h1{font-size:clamp(44px,7.2vw,84px);line-height:1.02;max-width:640px}
-.hero h1 em{color:var(--gold);font-style:italic}
-.hero p{max-width:520px;margin:20px 0 28px;font-size:17px;color:rgba(255,255,255,.88)}
-.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
-.hero-note{margin-top:26px;font-size:13px;color:rgba(255,255,255,.7)}
-.hero-dots{display:flex;gap:8px;margin-top:34px}
-.hero-dots span{width:26px;height:4px;border-radius:4px;background:rgba(255,255,255,.35)}
-.hero-dots span.on{background:var(--gold)}
-/* city chooser — two big panels */
-.cities{padding:76px 0 10px}
-.cities h2{font-size:clamp(30px,4vw,44px);color:var(--pine);text-align:center}
-.cities .sub{text-align:center;color:var(--muted);max-width:560px;margin:10px auto 36px}
-.city-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.city{border-radius:20px;padding:38px 34px;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;position:relative;overflow:hidden}
-.city-surrey{background:linear-gradient(150deg,#17352e,#2c5a44);color:#fff}
-.city-van{background:linear-gradient(150deg,#3a2f1c,#8a6d1f);color:#fff}
-.city h3{font-size:32px;margin-bottom:6px}
-.city p{color:rgba(255,255,255,.85);max-width:340px;font-size:15px}
-.city .tag{align-self:flex-start;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:6px 14px;border-radius:999px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
-.city .go{margin-top:18px;font-weight:600;color:#fff}
-.city .go::after{content:" →"}
-/* lash map — stepped scale */
-.map{padding:76px 0 10px}
-.map h2{font-size:clamp(30px,4vw,44px);color:var(--pine)}
-.map .sub{color:var(--muted);max-width:620px;margin:10px 0 36px}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:end}
-.step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 22px;position:relative}
-.step:nth-child(1){min-height:190px}.step:nth-child(2){min-height:225px}.step:nth-child(3){min-height:260px}.step:nth-child(4){min-height:295px;background:var(--pine);color:#fff;border-color:var(--pine)}
-.step .n{font-family:'Libre Caslon Text',serif;font-size:44px;color:var(--gold);line-height:1}
-.step h3{font-size:22px;margin:10px 0 4px}
-.step p{font-size:14px;color:var(--muted)}
-.step:nth-child(4) p{color:rgba(255,255,255,.8)}
-.step .price{font-weight:700;font-size:18px;margin-top:12px;color:var(--pine)}
-.step:nth-child(4) .price{color:var(--gold)}
-.step .time{font-size:13px;color:var(--muted)}
-.step:nth-child(4) .time{color:rgba(255,255,255,.7)}
-/* price menu — two columns, printed menu */
-.menu{padding:76px 0 10px}
-.menu h2{font-size:clamp(30px,4vw,44px);color:var(--pine);text-align:center}
-.menu .sub{text-align:center;color:var(--muted);max-width:560px;margin:10px auto 40px}
-.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px}
-.menu-col h3{font-size:20px;color:var(--pine);border-bottom:2px solid var(--gold);padding-bottom:10px;margin-bottom:6px;letter-spacing:.04em}
-.mi{display:flex;justify-content:space-between;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
-.mi:last-child{border-bottom:0}
-.mi .name{font-weight:600}
-.mi .desc{font-size:13.5px;color:var(--muted);margin-top:2px}
-.mi .pr{text-align:right;flex-shrink:0}
-.mi .pr b{font-size:17px;color:var(--pine);display:block}
-.mi .pr span{font-size:12.5px;color:var(--muted)}
-.menu-note{text-align:center;color:var(--muted);font-size:14px;margin-top:28px}
-.menu-note b{color:var(--pine)}
-/* filmstrip gallery */
-.film{padding:76px 0 10px}
-.film h2{font-size:clamp(30px,4vw,44px);color:var(--pine)}
-.film .sub{color:var(--muted);max-width:620px;margin:10px 0 30px}
-.strip{display:flex;gap:14px;overflow-x:auto;padding-bottom:14px;scroll-snap-type:x mandatory}
-.frame{flex:0 0 300px;height:360px;border-radius:18px;scroll-snap-align:start;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:20px;color:#fff}
-.frame span{position:relative;font-weight:600}
-.frame small{position:absolute;top:14px;left:14px;background:rgba(0,0,0,.45);padding:5px 10px;border-radius:999px;font-size:11px;letter-spacing:.1em;text-transform:uppercase}
-.f1{background:linear-gradient(160deg,#4a3b2a,#8a6d3f)}
-.f2{background:linear-gradient(160deg,#17352e,#2c5a44)}
-.f3{background:linear-gradient(160deg,#5c2a3a,#a35a6e)}
-.f4{background:linear-gradient(160deg,#2a2a3a,#5a5a7a)}
-.f5{background:linear-gradient(160deg,#6b4a1f,#c9a227)}
-.illus{font-size:12.5px;color:var(--muted);margin-top:6px}
-/* more services */
-.more{padding:76px 0 10px}
-.more h2{font-size:clamp(30px,4vw,44px);color:var(--pine);text-align:center}
-.more .sub{text-align:center;color:var(--muted);max-width:560px;margin:10px auto 36px}
-.more-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.more-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 24px;text-align:center}
-.more-card .ic{font-size:30px}
-.more-card h3{font-size:19px;margin:12px 0 6px;color:var(--pine)}
-.more-card p{font-size:14px;color:var(--muted)}
-.more-card .ask{display:inline-block;margin-top:14px;font-weight:600;font-size:13.5px;color:var(--gold2)}
-/* training band */
-.train{background:var(--pine);color:#fff;border-radius:24px;padding:56px 48px;margin:76px 0 10px;display:grid;grid-template-columns:1.4fr 1fr;gap:36px;align-items:center}
-.train h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15}
-.train h2 em{color:var(--gold);font-style:italic}
-.train p{color:rgba(255,255,255,.85);margin-top:14px;max-width:480px}
-.train .side{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:26px}
-.train .side h3{font-size:19px;margin-bottom:8px}
-.train .side p{font-size:14px;margin-top:0}
-.train .side .btn{margin-top:18px}
-/* aftercare steps */
-.after{padding:76px 0 10px}
-.after h2{font-size:clamp(30px,4vw,44px);color:var(--pine)}
-.after-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
-.after-step{border-top:3px solid var(--gold);padding-top:18px}
-.after-step b{display:block;font-family:'Libre Caslon Text',serif;font-size:19px;color:var(--pine);margin-bottom:6px}
-.after-step p{font-size:14px;color:var(--muted)}
-/* FAQ — two column Q&A list */
-.faq{padding:76px 0}
-.faq h2{font-size:clamp(30px,4vw,44px);color:var(--pine);margin-bottom:30px}
-.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 44px}
-.faq-item h3{font-size:18px;color:var(--pine);margin-bottom:6px}
-.faq-item p{font-size:14.5px;color:var(--muted)}
-/* book section */
-.book{background:var(--cream);border-top:1px solid var(--line);padding:76px 0}
-.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
-.book h2{font-size:clamp(30px,4vw,44px);color:var(--pine)}
-.book p{color:var(--muted);margin:12px 0 22px;max-width:440px}
-.contact-list{list-style:none}
-.contact-list li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:14px}
-.contact-list li b{color:var(--pine)}
-.contact-list a{color:var(--gold2);font-weight:600;text-decoration:none}
-.form{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px}
-.form h3{font-size:21px;color:var(--pine);margin-bottom:4px}
-.form p{font-size:14px;color:var(--muted);margin-bottom:18px}
-.form label{display:block;font-size:13px;font-weight:600;margin:12px 0 5px}
-.form input,.form select,.form textarea{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:15px;background:var(--ivory)}
-.form textarea{min-height:96px;resize:vertical}
-.form .btn{width:100%;text-align:center;margin-top:18px;cursor:pointer}
-.form .fine{font-size:12.5px;color:var(--muted);text-align:center;margin-top:12px}
-/* footer */
-footer{background:var(--pine2);color:rgba(255,255,255,.75);padding:44px 0 90px}
-.foot{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
-.foot .logo{color:#fff}
-.foot p{font-size:14px;max-width:420px}
-.foot a{color:var(--gold)}
-.demo-note{margin-top:22px;font-size:12.5px;color:rgba(255,255,255,.5)}
-/* floating book button (mobile) */
-.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--gold);color:#1d1a08;display:none;align-items:center;justify-content:center;font-weight:700;font-size:13px;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28);text-align:center;line-height:1.2}
-@media(max-width:860px){
-.topnav{display:none}
-.city-grid,.menu-grid,.book-grid,.train{grid-template-columns:1fr}
-.steps{grid-template-columns:1fr 1fr}
-.step:nth-child(n){min-height:0}
-.more-grid,.after-grid{grid-template-columns:1fr 1fr}
-.faq-grid{grid-template-columns:1fr}
-.train{padding:40px 26px}
-.fab{display:flex}
-.hero{min-height:64vh}
-}
-@media(max-width:560px){
-.steps,.more-grid,.after-grid{grid-template-columns:1fr}
-.city{padding:28px 22px;min-height:200px}
-}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.eyebrow{font-weight:800;letter-spacing:.22em;text-transform:uppercase;font-size:12px}
+h2{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(38px,7vw,64px);line-height:1.02;letter-spacing:.01em;text-transform:uppercase}
+h2 .pink{color:var(--pink)}
+.lede{font-size:17px;color:#3d3d3d;max-width:640px}
+section{padding:64px 0}
+/* ticker */
+.ticker{background:var(--pink);color:#fff;overflow:hidden;white-space:nowrap;padding:10px 0;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+.ticker span{display:inline-block;padding-left:100%;animation:tick 22s linear infinite}
+@keyframes tick{to{transform:translateX(-100%)}}
+/* hero — giant LBS monogram, like her own announcement graphic */
+.hero{background:var(--ink);color:#fff;padding:56px 0 0;position:relative;overflow:hidden}
+.hero .lbs{font-family:'Anton',sans-serif;font-size:clamp(150px,42vw,420px);line-height:.82;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:2px rgba(255,255,255,.9);text-align:center;user-select:none}
+.hero .script{font-family:'Caveat',cursive;font-size:clamp(34px,7vw,64px);color:var(--pink);text-align:center;margin-top:-.55em;position:relative;z-index:2;transform:rotate(-2deg)}
+.hero .tag{text-align:center;margin-top:18px;font-weight:900;letter-spacing:.3em;text-transform:uppercase;font-size:clamp(13px,2.6vw,19px)}
+.hero .tag b{color:var(--pink)}
+.hero .sub{text-align:center;color:#d8d8d8;max-width:560px;margin:14px auto 0;font-size:16px}
+.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:28px 0 0}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none;border:2px solid transparent}
+.btn-pink{background:var(--pink);color:#fff}
+.btn-ghost{border-color:#fff;color:#fff}
+.hero .meta{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:30px 0 0;padding-bottom:34px}
+.chip{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700}
+.chip b{color:var(--pink)}
+/* meet sammy */
+.meet{background:var(--paper)}
+.meet-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start;margin-top:28px}
+@media(max-width:760px){.meet-grid{grid-template-columns:1fr}}
+.meet .photo{border-radius:24px;background:linear-gradient(135deg,var(--pink),#FF7AB8 55%,var(--blue));min-height:340px;display:flex;align-items:flex-end;padding:22px;color:#fff}
+.meet .photo .cap{font-family:'Caveat',cursive;font-size:30px;line-height:1.1}
+.quote{margin-top:22px;border-left:5px solid var(--pink);padding:6px 0 6px 18px;font-size:19px;font-weight:700;line-height:1.45}
+.quote small{display:block;margin-top:8px;font-size:13px;font-weight:600;color:var(--grey)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.fact{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:12px 16px;font-weight:800;font-size:14px;box-shadow:4px 4px 0 var(--ink)}
+.fact span{display:block;font-size:12px;font-weight:600;color:var(--grey)}
+/* cities — two bold colour blocks */
+.cities{background:#fff}
+.city-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+@media(max-width:640px){.city-grid{grid-template-columns:1fr}}
+.city{border-radius:22px;padding:30px 26px;color:#fff;min-height:220px;display:flex;flex-direction:column;justify-content:space-between}
+.city.surrey{background:var(--pink)}
+.city.van{background:var(--blue)}
+.city h3{font-family:'Anton',sans-serif;font-weight:400;font-size:34px;text-transform:uppercase;line-height:1}
+.city p{margin-top:10px;font-size:15px;opacity:.95}
+.city .handle{font-weight:800;font-size:15px;margin-top:16px}
+.city .note{font-size:13px;opacity:.85;margin-top:6px}
+/* menu — single-column giant type list */
+.menu{background:var(--ink);color:#fff}
+.menu h2{color:#fff}
+.menu .lede{color:#cfcfcf}
+.set-group{margin-top:36px}
+.set-group h3{font-family:'Caveat',cursive;font-size:32px;color:var(--pink);margin-bottom:6px}
+.set-row{display:flex;align-items:baseline;gap:14px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.set-row .name{font-family:'Anton',sans-serif;font-size:clamp(22px,4.5vw,32px);text-transform:uppercase;line-height:1.05}
+.set-row .desc{font-size:14px;color:#c9c9c9;max-width:420px}
+.set-row .price{margin-left:auto;font-weight:900;font-size:clamp(20px,4vw,28px);color:var(--pink);white-space:nowrap}
+.set-row .time{display:block;font-size:12px;font-weight:600;color:#9a9a9a;text-align:right}
+.more{background:#fff;color:var(--ink);border-radius:22px;padding:28px;margin-top:36px}
+.more h3{font-family:'Anton',sans-serif;font-weight:400;font-size:26px;text-transform:uppercase}
+.more ul{list-style:none;margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px}
+@media(max-width:640px){.more ul{grid-template-columns:1fr}}
+.more li{font-weight:700;font-size:15px}
+.more li span{color:var(--pink);font-weight:800}
+.more p{margin-top:14px;font-size:14px;color:#555}
+/* training — black educator section */
+.train{background:var(--pink);color:#fff}
+.train h2{color:#fff}
+.train .lede{color:#ffe3ef}
+.train-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;margin-top:28px;align-items:start}
+@media(max-width:760px){.train-grid{grid-template-columns:1fr}}
+.train .card{background:#141414;border-radius:22px;padding:26px}
+.train .card h3{font-family:'Anton',sans-serif;font-weight:400;font-size:24px;text-transform:uppercase;color:#fff}
+.train .card ul{list-style:none;margin-top:14px}
+.train .card li{padding:9px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:15px}
+.train .card li b{color:var(--pink)}
+.train .big{font-family:'Anton',sans-serif;font-size:clamp(26px,5vw,40px);line-height:1.1;text-transform:uppercase}
+/* fresh sets filmstrip */
+.sets{background:var(--paper)}
+.strip{display:flex;gap:16px;overflow-x:auto;padding:6px 2px 18px;margin-top:28px;scroll-snap-type:x mandatory}
+.frame{flex:0 0 260px;scroll-snap-align:start;border-radius:20px;overflow:hidden;background:#fff;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+.frame .art{height:200px;display:flex;align-items:center;justify-content:center;font-family:'Anton',sans-serif;font-size:26px;text-transform:uppercase;text-align:center;padding:16px;color:#fff}
+.frame p{padding:14px 16px;font-size:14px;font-weight:600}
+.frame p small{display:block;color:var(--grey);font-weight:500;margin-top:4px}
+.art.a1{background:linear-gradient(135deg,#FF2E88,#FF9EC6)}
+.art.a2{background:linear-gradient(135deg,#141414,#3a3a3a)}
+.art.a3{background:linear-gradient(135deg,#1E7FE0,#7FB8F5)}
+.art.a4{background:linear-gradient(135deg,#FF7AB8,#FFD6E8);color:#141414}
+.art.a5{background:linear-gradient(135deg,#141414,#FF2E88)}
+.note-ill{font-size:13px;color:var(--grey);margin-top:4px}
+/* before you book */
+.know{background:#fff}
+.know-list{margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.know-list{grid-template-columns:1fr}}
+.know-item{border:2px solid var(--ink);border-radius:16px;padding:18px 20px;font-weight:600;font-size:15px;background:var(--paper)}
+.know-item b{display:block;font-family:'Anton',sans-serif;font-weight:400;font-size:19px;text-transform:uppercase;letter-spacing:.02em}
+/* book */
+.book{background:var(--ink);color:#fff;text-align:center}
+.book .lede{margin:14px auto 0;color:#cfcfcf}
+.book-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.book .btn{padding:16px 28px;font-size:16px}
+.book .fine{margin-top:26px;font-size:13px;color:#9a9a9a}
+footer{background:#000;color:#8a8a8a;padding:26px 0;font-size:13px;text-align:center}
+footer b{color:#fff}
 </style>
 </head>
 <body>
 
-<header class="topbar">
-  <div class="topbar-in">
-    <a class="logo" href="#">Lashes by Saavy Co.<small>Surrey · Vancouver</small></a>
-    <nav class="topnav">
-      <a href="#cities">Locations</a>
-      <a href="#menu">Menu</a>
-      <a href="#looks">Looks</a>
-      <a href="#training">Training</a>
-      <a href="#faq">FAQ</a>
-    </nav>
-    <a class="btn" href="#book">Book now</a>
+<div class="ticker"><span>EST. 2022 &nbsp;•&nbsp; SURREY BC &nbsp;•&nbsp; DOWNTOWN VANCOUVER &nbsp;•&nbsp; LASH ARTISTRY &amp; EDUCATION &nbsp;•&nbsp; SLAY LASHES &amp; NAILS &nbsp;•&nbsp; EST. 2022 &nbsp;•&nbsp; SURREY BC &nbsp;•&nbsp; DOWNTOWN VANCOUVER &nbsp;•&nbsp; LASH ARTISTRY &amp; EDUCATION &nbsp;•&nbsp; SLAY LASHES &amp; NAILS &nbsp;•&nbsp;</span></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="lbs" aria-label="LBS">LBS</div>
+    <div class="script">Lashes by Saavy</div>
+    <p class="tag">Slay lashes <b>&amp;</b> nails</p>
+    <p class="sub">Lash artistry &amp; education by Sammy — luxury lash, brow, nails, makeup and permanent makeup, made to make you feel confident and polished. 🪬</p>
+    <div class="cta">
+      <a class="btn btn-pink" href="https://lbstimeslots.as.me/schedule/abcc450f" target="_blank" rel="noopener">Book your set →</a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/lashesbysaavyco" target="_blank" rel="noopener">DM Saavy on Instagram</a>
+    </div>
+    <div class="meta">
+      <span class="chip">📍 Surrey <b>•</b> Downtown Vancouver</span>
+      <span class="chip">🪬 Est. 2022</span>
+      <span class="chip">📞 778-917-4507</span>
+    </div>
   </div>
 </header>
 
-<section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-in">
-    <span class="kicker" style="color:var(--gold)">Luxury lash · brow · nails · makeup · PMU</span>
-    <h1>Wake up <em>finished.</em><br>Lashes that fit your life.</h1>
-    <p>Custom lash extensions, lifts and permanent makeup — designed around your eye shape, your natural lashes and the look you actually want. Two studios: Surrey and Downtown Vancouver.</p>
-    <div class="hero-cta">
-      <a class="btn btn-gold" href="#book">Book your appointment</a>
-      <a class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.6)" href="#menu">See the menu</a>
+<section class="meet">
+  <div class="wrap">
+    <p class="eyebrow">Hi, it's me 👋</p>
+    <h2>Meet <span class="pink">Sammy</span></h2>
+    <div class="meet-grid">
+      <div class="photo">
+        <div class="cap">“22, building my dream business, making women feel beautiful — and helping future beauty artists.”</div>
+      </div>
+      <div>
+        <p class="lede">Sammy is 22, from Surrey, BC — a lash tech, nail tech and educator. She started Lashes by Saavy Co. in 2022 and grew it into two studios: Surrey and Downtown Vancouver. Every set is done by her, one client at a time.</p>
+        <div class="quote">“Some people call me Saavy, some call me Sav — I'd rather you call me when you want some slay lashes and nails 😉”
+          <small>— Sammy, on her Instagram</small>
+        </div>
+        <div class="facts">
+          <div class="fact">EST. 2022<span>Surrey, BC</span></div>
+          <div class="fact">2 STUDIOS<span>Surrey + Vancouver</span></div>
+          <div class="fact">LASH + NAIL TECH<span>&amp; educator</span></div>
+          <div class="fact">2.8K<span>on @lashesbysaavyco</span></div>
+        </div>
+      </div>
     </div>
-    <div class="hero-dots"><span class="on"></span><span></span><span></span></div>
-    <p class="hero-note">Classic $90 · Hybrid $100 · Volume $110 · Mega Volume $120 · Lash lift $80 — all prices in Canadian dollars.</p>
   </div>
 </section>
 
-<section class="cities wrap" id="cities">
-  <p class="kicker" style="text-align:center">Two studios, one standard</p>
-  <h2>Choose your city</h2>
-  <p class="sub">Saavy works from two locations. Pick the one nearest you — same menu, same care, same Saavy.</p>
-  <div class="city-grid">
-    <a class="city city-surrey" href="#book" data-city="Surrey">
-      <span class="tag">Surrey, BC</span>
-      <h3>Surrey</h3>
-      <p>Saavy's home studio in Surrey — relaxed, one-to-one appointments, easy parking. Exact address shared when you book.</p>
-      <span class="go">Book in Surrey</span>
-    </a>
-    <a class="city city-van" href="#book" data-city="Downtown Vancouver">
-      <span class="tag">Downtown Vancouver, BC</span>
-      <h3>Downtown Vancouver</h3>
-      <p>Downtown appointments for city clients — same menu, same luxury finish. Exact address shared when you book.</p>
-      <span class="go">Book downtown</span>
-    </a>
+<section class="cities">
+  <div class="wrap">
+    <p class="eyebrow">Two studios, one Saavy</p>
+    <h2>Where to <span class="pink">find me</span></h2>
+    <div class="city-grid">
+      <div class="city surrey">
+        <div><h3>Surrey</h3><p>Home studio, Surrey BC — where it all started in 2022.</p></div>
+        <div><div class="handle">@lashesbysaavyco</div><div class="note">Exact address is shared when you book.</div></div>
+      </div>
+      <div class="city van">
+        <div><h3>Downtown Vancouver</h3><p>The downtown studio — lashes, lash lift, brow lami, PMU.</p></div>
+        <div><div class="handle">@lashesbysaavyco.van</div><div class="note">Exact address is shared when you book.</div></div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="map wrap">
-  <p class="kicker">Find your set</p>
-  <h2>Your lash map</h2>
-  <p class="sub">Four levels of fullness. Start soft, go bold — every set is customised to your eye shape and natural lash density.</p>
-  <div class="steps">
-    <div class="step"><div class="n">01</div><h3>Classic</h3><p>One extension per natural lash. Soft, natural, everyday definition.</p><div class="price">$90</div><div class="time">Full set · 2 hours</div></div>
-    <div class="step"><div class="n">02</div><h3>Hybrid</h3><p>Classic + lightweight volume fans. Fuller, textured, still soft.</p><div class="price">$100</div><div class="time">Full set · 2 hours</div></div>
-    <div class="step"><div class="n">03</div><h3>Volume</h3><p>Lightweight fans on every lash. Fluffy, full, defined.</p><div class="price">$110</div><div class="time">Full set · 2 hrs 30 min</div></div>
-    <div class="step"><div class="n">04</div><h3>Mega Volume</h3><p>Ultra-fine fans for maximum fullness — without compromising lash health.</p><div class="price">$120</div><div class="time">Full set · 2 hrs 30 min</div></div>
-  </div>
-</section>
+<section class="menu">
+  <div class="wrap">
+    <p class="eyebrow">Pick your slay ✨</p>
+    <h2>The lash <span class="pink">menu</span></h2>
+    <p class="lede">Every set is customised to your eyes. Prices in Canadian dollars, from Saavy's own booking page.</p>
 
-<section class="menu wrap" id="menu">
-  <p class="kicker" style="text-align:center">The menu</p>
-  <h2>Priced, plain and simple</h2>
-  <p class="sub">Every price below is from Saavy's own booking menu. Fills are recommended every 2–3 weeks to keep your set full.</p>
-  <div class="menu-grid">
-    <div class="menu-col">
+    <div class="set-group">
       <h3>Full sets</h3>
-      <div class="mi"><div><div class="name">Classic full set</div><div class="desc">Timeless technique — one extension per suitable natural lash.</div></div><div class="pr"><b>$90</b><span>2 hours</span></div></div>
-      <div class="mi"><div><div class="name">Hybrid full set</div><div class="desc">Classic + volume fans — fuller and textured, soft finish.</div></div><div class="pr"><b>$100</b><span>2 hours</span></div></div>
-      <div class="mi"><div><div class="name">Volume full set</div><div class="desc">Lightweight fans — fuller, fluffier, more defined.</div></div><div class="pr"><b>$110</b><span>2 hrs 30 min</span></div></div>
-      <div class="mi"><div><div class="name">Mega volume full set</div><div class="desc">Ultra-fine fans — maximum fullness and definition.</div></div><div class="pr"><b>$120</b><span>2 hrs 30 min</span></div></div>
+      <div class="set-row"><div><div class="name">Classic</div><div class="desc">One extension per natural lash — soft, natural look.</div></div><div class="price">CA$90<span class="time">2 hours</span></div></div>
+      <div class="set-row"><div><div class="name">Hybrid</div><div class="desc">Classic + lightweight volume fans — fuller, textured.</div></div><div class="price">CA$100<span class="time">2 hours</span></div></div>
+      <div class="set-row"><div><div class="name">Volume</div><div class="desc">Lightweight fans — fuller, fluffier look.</div></div><div class="price">CA$110<span class="time">2 hrs 30 min</span></div></div>
+      <div class="set-row"><div><div class="name">Mega Volume</div><div class="desc">Ultra-fine fans — maximum fullness.</div></div><div class="price">CA$120<span class="time">2 hrs 30 min</span></div></div>
     </div>
-    <div class="menu-col">
-      <h3>Fills, lift &amp; care</h3>
-      <div class="mi"><div><div class="name">Classic fill · 2–3 weeks</div><div class="desc">Restores fullness; outgrown extensions removed.</div></div><div class="pr"><b>$70</b><span>1 hr 30 min</span></div></div>
-      <div class="mi"><div><div class="name">Hybrid fill · 2–3 weeks</div><div class="desc">Restores texture and definition of hybrid sets.</div></div><div class="pr"><b>$80</b><span>1 hr 30 min</span></div></div>
-      <div class="mi"><div><div class="name">Volume fill · 2–3 weeks</div><div class="desc">Fresh lightweight fans on suitable natural lashes.</div></div><div class="pr"><b>$90</b><span>1 hr 30 min</span></div></div>
-      <div class="mi"><div><div class="name">Mega volume fill</div><div class="desc">Fullness and density, topped back up.</div></div><div class="pr"><b>$100</b><span>2 hours</span></div></div>
-      <div class="mi"><div><div class="name">Lash lift</div><div class="desc">Lifts and curls your natural lashes from the root.</div></div><div class="pr"><b>$80</b><span>1 hr 20 min</span></div></div>
-      <div class="mi"><div><div class="name">Lash lift &amp; tint</div><div class="desc">Lifted, curled and darkened — no mascara needed.</div></div><div class="pr"><b>$90</b><span>1 hour</span></div></div>
-      <div class="mi"><div><div class="name">Lash removal</div><div class="desc">Gentle professional removal, natural lashes protected.</div></div><div class="pr"><b>$20</b><span>30 minutes</span></div></div>
+
+    <div class="set-group">
+      <h3>Fills · 2–3 weeks</h3>
+      <div class="set-row"><div><div class="name">Classic fill</div></div><div class="price">CA$70<span class="time">1 hr 30 min</span></div></div>
+      <div class="set-row"><div><div class="name">Hybrid fill</div></div><div class="price">CA$80<span class="time">1 hr 30 min</span></div></div>
+      <div class="set-row"><div><div class="name">Volume fill</div></div><div class="price">CA$90<span class="time">1 hr 30 min</span></div></div>
+      <div class="set-row"><div><div class="name">Mega volume fill</div></div><div class="price">CA$100<span class="time">2 hours</span></div></div>
     </div>
-  </div>
-  <p class="menu-note">All prices in <b>Canadian dollars</b>. Not sure which set? Start with Classic or Hybrid — Saavy will shape it to your eyes at your appointment.</p>
-</section>
 
-<section class="film wrap" id="looks">
-  <p class="kicker">The looks</p>
-  <h2>Before &amp; after, up close</h2>
-  <p class="sub">Scroll through the range — soft and natural to full and glamorous. Every set is built lash by lash.</p>
-  <div class="strip">
-    <div class="frame f1"><small>Classic</small><span>Soft, natural, everyday</span></div>
-    <div class="frame f2"><small>Hybrid</small><span>Textured, fuller, still soft</span></div>
-    <div class="frame f3"><small>Volume</small><span>Fluffy and defined</span></div>
-    <div class="frame f4"><small>Mega Volume</small><span>Maximum fullness</span></div>
-    <div class="frame f5"><small>Lash lift</small><span>Your lashes, lifted</span></div>
-  </div>
-  <p class="illus">Photos shown are illustrative. See Saavy's real work on Instagram — @lashesbysaavyco.</p>
-</section>
-
-<section class="more wrap">
-  <p class="kicker" style="text-align:center">More than lashes</p>
-  <h2>One studio, the whole look</h2>
-  <p class="sub">Saavy also offers brows, nails, makeup and permanent makeup. Prices for these are on enquiry — message her for details.</p>
-  <div class="more-grid">
-    <div class="more-card"><div class="ic">✦</div><h3>Brows</h3><p>Shaped, defined brows that frame your new lashes.</p><span class="ask">Price on enquiry →</span></div>
-    <div class="more-card"><div class="ic">✧</div><h3>Nails</h3><p>Polished nails to finish the look, in the same appointment.</p><span class="ask">Price on enquiry →</span></div>
-    <div class="more-card"><div class="ic">❋</div><h3>Makeup</h3><p>Occasion and everyday makeup, applied by Saavy.</p><span class="ask">Price on enquiry →</span></div>
-    <div class="more-card"><div class="ic">✦</div><h3>Permanent makeup</h3><p>Long-lasting brows and more — wake up polished.</p><span class="ask">Price on enquiry →</span></div>
-  </div>
-</section>
-
-<section class="wrap">
-  <div class="train" id="training">
-    <div>
-      <p class="kicker" style="color:var(--gold)">For future lash artists</p>
-      <h2>Learn to lash <em>with Saavy.</em></h2>
-      <p>Saavy offers lash training for beginners who want to build a lash business of their own. Hands-on, one-to-one, and taught by someone who lashes every day.</p>
+    <div class="set-group">
+      <h3>Lift &amp; care</h3>
+      <div class="set-row"><div><div class="name">Lash lift</div><div class="desc">Lift and curl from the root — no extensions.</div></div><div class="price">CA$80<span class="time">1 hr 20 min</span></div></div>
+      <div class="set-row"><div><div class="name">Lash lift &amp; tint</div></div><div class="price">CA$90<span class="time">1 hour</span></div></div>
+      <div class="set-row"><div><div class="name">Lash removal</div><div class="desc">Professional removal that preserves your natural lashes.</div></div><div class="price">CA$20<span class="time">30 min</span></div></div>
     </div>
-    <div class="side">
-      <h3>Training enquiries</h3>
-      <p>Course dates and prices are shared on enquiry — message Saavy on Instagram or by email and she will send the details.</p>
-      <a class="btn btn-gold" href="#book">Enquire about training</a>
-    </div>
-  </div>
-</section>
 
-<section class="after wrap">
-  <p class="kicker">Aftercare</p>
-  <h2>Keep them beautiful</h2>
-  <div class="after-grid">
-    <div class="after-step"><b>1 · First 24 hours</b><p>Keep lashes dry — no water, steam or sweat while the adhesive sets.</p></div>
-    <div class="after-step"><b>2 · Clean gently</b><p>Wash with a lash-safe cleanser and a soft brush; never rub or pull.</p></div>
-    <div class="after-step"><b>3 · Skip the mascara</b><p>No mascara or oil-based products on extensions — they break the bond.</p></div>
-    <div class="after-step"><b>4 · Fill every 2–3 weeks</b><p>Book your fill before your set thins out, and it stays full.</p></div>
-  </div>
-</section>
-
-<section class="faq wrap" id="faq">
-  <p class="kicker">Good to know</p>
-  <h2>Questions, answered</h2>
-  <div class="faq-grid">
-    <div class="faq-item"><h3>How long do extensions last?</h3><p>With fills every 2–3 weeks, your set stays full. Without fills it sheds naturally with your own lash cycle.</p></div>
-    <div class="faq-item"><h3>Will extensions damage my natural lashes?</h3><p>No — when applied properly to suitable natural lashes, as Saavy does, extensions are safe. Removal is always professional, never pulled off.</p></div>
-    <div class="faq-item"><h3>Which set should I choose?</h3><p>First time? Classic or Hybrid. Want drama? Volume or Mega Volume. Saavy tailors every set to your eye shape and lash density.</p></div>
-    <div class="faq-item"><h3>Where are you located?</h3><p>Two studios — Surrey and Downtown Vancouver. The exact address is shared when you book, for privacy.</p></div>
-    <div class="faq-item"><h3>Do I need an appointment?</h3><p>Yes, everything is by appointment. Message Saavy to check times — she will confirm your slot.</p></div>
-    <div class="faq-item"><h3>Can I get a lash lift instead?</h3><p>Yes — a lift curls your own lashes from the root, with or without tint, for a low-maintenance look. $80, or $90 with tint.</p></div>
-  </div>
-</section>
-
-<section class="book" id="book">
-  <div class="wrap book-grid">
-    <div>
-      <p class="kicker">Book</p>
-      <h2>Message Saavy to book</h2>
-      <p>Tell her your city, the set you want, and a day that suits you. She will confirm your appointment and share the studio address.</p>
-      <ul class="contact-list">
-        <li><b>Instagram</b><a href="https://www.instagram.com/lashesbysaavyco" target="_blank" rel="noopener">@lashesbysaavyco</a></li>
-        <li><b>Call / text</b><a href="tel:+17789174507">778-917-4507</a></li>
-        <li><b>Email</b><a href="mailto:makeup.lashesbysaavy@gmail.com">makeup.lashesbysaavy@gmail.com</a></li>
-        <li><b>Booking page</b><a href="https://lbstimeslots.as.me/schedule/abcc450f" target="_blank" rel="noopener">Book on Acuity →</a></li>
-        <li><b>Locations</b><span>Surrey · Downtown Vancouver, BC</span></li>
-        <li><b>Hours</b><span>By appointment — message for times</span></li>
+    <div class="more">
+      <h3>More than lashes</h3>
+      <ul>
+        <li>🧿 <span>Brow lamination</span></li>
+        <li>💅 <span>Nails</span></li>
+        <li>💄 <span>Makeup</span></li>
+        <li>✨ <span>Permanent makeup</span> — lip blush &amp; permanent brows</li>
       </ul>
+      <p>Prices for brows, nails, makeup and PMU are on enquiry — message Saavy and she'll price your look.</p>
     </div>
-    <form class="form" onsubmit="event.preventDefault();this.querySelector('.fine').textContent='Thank you! Your message is ready — copy it and send it to Saavy on Instagram, by text, or by email.';">
-      <h3>Book by message</h3>
-      <p>Fill this in, then send it to Saavy — Instagram DM, text, or email.</p>
-      <label for="city">Your city</label>
-      <select id="city"><option>Surrey</option><option>Downtown Vancouver</option><option>Not sure yet</option></select>
-      <label for="service">Service</label>
-      <select id="service"><option>Classic full set — $90</option><option>Hybrid full set — $100</option><option>Volume full set — $110</option><option>Mega volume full set — $120</option><option>Lash lift — $80</option><option>Lash lift &amp; tint — $90</option><option>A fill — from $70</option><option>Lash training enquiry</option><option>Something else (brows / nails / makeup / PMU)</option></select>
-      <label for="name">Your name</label>
-      <input id="name" type="text" placeholder="Your name">
-      <label for="msg">Your message</label>
-      <textarea id="msg" placeholder="Hi Saavy! I'd like to book… My preferred day is…"></textarea>
-      <button class="btn" type="submit">Prepare my message</button>
-      <p class="fine">Demo website — this form prepares a message for you; it does not book automatically.</p>
-    </form>
+  </div>
+</section>
+
+<section class="train">
+  <div class="wrap">
+    <p class="eyebrow">Saavy the educator 🎓</p>
+    <h2>Learn to lash <span style="color:#141414">with Saavy</span></h2>
+    <p class="lede">Saavy doesn't just do lashes — she trains future lash artists. Her 5-day in-person course is built for beginners, with real hands-on time.</p>
+    <div class="train-grid">
+      <div class="card">
+        <h3>5-day in-person training</h3>
+        <ul>
+          <li><b>5 days</b> — theory + hands-on practice</li>
+          <li><b>2 live models</b> — real practice, real feedback</li>
+          <li><b>$650 course kit</b> included</li>
+          <li><b>2 certificates</b> on completion</li>
+          <li><b>Lifetime mentorship</b> — she stays with you after</li>
+          <li>Classic, volume, hybrid &amp; mega volume techniques</li>
+          <li>Safety &amp; sanitation, anatomy, marketing, branding &amp; business start-up</li>
+        </ul>
+      </div>
+      <div>
+        <p class="big">“Ready for a career change? Get certified as a lash tech in 5 days.”</p>
+        <p style="margin-top:16px;font-weight:600">No experience needed. Limited spots — DM Saavy to ask about the next course dates and price.</p>
+        <a class="btn" style="background:#141414;color:#fff;margin-top:20px" href="https://www.instagram.com/lashesbysaavyco" target="_blank" rel="noopener">Ask about training →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sets">
+  <div class="wrap">
+    <p class="eyebrow">Fresh sets 💕</p>
+    <h2>POV: got ur lashes <span class="pink">done by LBS</span></h2>
+    <div class="strip">
+      <div class="frame"><div class="art a1">Classic<br>natural</div><p>Soft &amp; natural — one extension per lash<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
+      <div class="frame"><div class="art a2">Volume<br>fluffy</div><p>Full, fluffy fans<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
+      <div class="frame"><div class="art a3">Mega<br>volume</div><p>Maximum fullness<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
+      <div class="frame"><div class="art a4">Lash lift<br>+ tint</div><p>Lifted from the root, no extensions<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
+      <div class="frame"><div class="art a5">Client<br>transformation ✨</div><p>Today's client transformation<small>Illustrative — see @lashesbysaavyco for her real work</small></p></div>
+    </div>
+    <p class="note-ill">“The most satisfying part as a lash tech 💕 Each set done = each one of my customers trusted me.” — Sammy</p>
+  </div>
+</section>
+
+<section class="know">
+  <div class="wrap">
+    <p class="eyebrow">Before you book</p>
+    <h2>Good to <span class="pink">know</span></h2>
+    <div class="know-list">
+      <div class="know-item"><b>By appointment</b>Both studios are by appointment only — message Saavy for times.</div>
+      <div class="know-item"><b>Address on booking</b>The exact studio address is shared when you book.</div>
+      <div class="know-item"><b>Not sure what fits?</b>Take your time choosing — and don't hesitate to ask before booking.</div>
+      <div class="know-item"><b>Questions?</b>Call or text 778-917-4507, or DM @lashesbysaavyco.</div>
+    </div>
+  </div>
+</section>
+
+<section class="book">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--pink)">Your turn 💕</p>
+    <h2>Book your <span class="pink">slay</span></h2>
+    <p class="lede">Surrey or Downtown Vancouver — pick your city, pick your set, and message Saavy. She'll take care of the rest.</p>
+    <div class="book-btns">
+      <a class="btn btn-pink" href="https://lbstimeslots.as.me/schedule/abcc450f" target="_blank" rel="noopener">Book on Acuity →</a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/lashesbysaavyco" target="_blank" rel="noopener">Instagram DM</a>
+      <a class="btn btn-ghost" href="tel:+17789174507">Call / Text 778-917-4507</a>
+      <a class="btn btn-ghost" href="mailto:makeup.lashesbysaavy@gmail.com">Email Saavy</a>
+    </div>
+    <p class="fine">Lashes by Saavy Co. — Lash artistry &amp; education, Surrey BC &amp; Downtown Vancouver. Est. 2022 🪬</p>
   </div>
 </section>
 
 <footer>
-  <div class="wrap foot">
-    <div>
-      <a class="logo" href="#">Lashes by Saavy Co.<small style="color:var(--gold)">Surrey · Vancouver</small></a>
-      <p style="margin-top:14px">Luxury lash, brow, nail, makeup and permanent makeup — in Surrey and Downtown Vancouver, BC.</p>
-    </div>
-    <div>
-      <p><b style="color:#fff">Reach Saavy</b><br>Instagram <a href="https://www.instagram.com/lashesbysaavyco" target="_blank" rel="noopener">@lashesbysaavyco</a><br>Call / text <a href="tel:+17789174507">778-917-4507</a><br>Email <a href="mailto:makeup.lashesbysaavy@gmail.com">makeup.lashesbysaavy@gmail.com</a></p>
-    </div>
+  <div class="wrap">
+    <b>LBS</b> — Lashes by Saavy Co. &nbsp;•&nbsp; @lashesbysaavyco &nbsp;•&nbsp; @lashesbysaavyco.van &nbsp;•&nbsp; 778-917-4507<br>
+    Demo website made for Lashes by Saavy Co. — see @lashesbysaavyco for her real work.
   </div>
-  <p class="wrap demo-note">Demo website created to show how Lashes by Saavy Co. could look online. Prices are from the studio's own booking menu. Gallery images are illustrative.</p>
 </footer>
 
-<a class="fab" href="#book">Book</a>
-<script>
-document.querySelectorAll('.city').forEach(function(el){
-  el.addEventListener('click',function(){
-    var sel=document.getElementById('city');
-    if(sel){sel.value=el.getAttribute('data-city');}
-  });
-});
-</script>
 </body>
 </html>
