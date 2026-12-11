@@ -26,7 +26,7 @@ a{color:inherit}.layout{display:block}
 .hire{display:block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:500;font-size:16px;padding:13px 20px;border-radius:30px;text-transform:uppercase;letter-spacing:.02em}
 .hire:hover{background:#fff}
 /* main column */
-main{width:min(770px,calc(100% - 610px));margin-left:500px;min-width:0}
+main{width:min(880px,calc(100% - 590px));margin-left:480px;min-width:0}
 section{position:relative;padding:90px 0;scroll-margin-top:10px}
 section:first-child{padding-top:110px;min-height:100vh}
 .pill{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:30px;padding:7px 20px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--text);line-height:1.6}
@@ -62,7 +62,7 @@ h2 .accent{color:var(--accent)}
 .skill .mark{width:64px;height:64px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font-weight:700;color:var(--accent);font-size:17px;background:#262626}
 .skill b{display:block;font-weight:400;font-size:17px;margin-top:22px}
 .skill span{color:var(--muted);font-size:13px}
-.project{display:block;text-decoration:none;border:0;padding:0;margin-bottom:58px}
+.project{display:block;text-decoration:none;border:0;padding:0;margin-bottom:26px}
 .project:hover{border-color:transparent}
 .shot{position:relative;height:410px;border-radius:30px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(135deg,#2c2c2c,#242424)}
 .shot .mock{font-size:44px;font-weight:300;letter-spacing:-.02em;color:#e8e8e8;text-align:center;padding:20px}
@@ -89,10 +89,10 @@ footer{color:var(--muted);font-size:14px;padding:0 0 60px}
 .sidenav{position:fixed;right:64px;top:50%;transform:translateY(-50%);border:1px solid var(--line);border-radius:30px;padding:22px 0;display:flex;flex-direction:column;align-items:center;gap:4px;background:rgba(31,31,31,.75);z-index:10}
 .sidenav a{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;text-decoration:none;color:var(--muted);font-size:16px;transition:.25s}
 .sidenav a:hover{color:var(--accent)}
-@media(max-width:1500px){main{margin-left:470px;width:min(720px,calc(100% - 580px))}.sidenav{right:26px}}
+@media(max-width:1500px){main{margin-left:450px;width:min(830px,calc(100% - 560px))}.sidenav{right:26px}}
 @media(max-width:1220px){
  .profile{position:relative;left:auto;top:auto;transform:none;width:min(400px,calc(100% - 32px));margin:16px auto 0;max-height:none}
- main{width:min(770px,calc(100% - 40px));margin:0 auto}
+ main{width:min(880px,calc(100% - 40px));margin:0 auto}
  .sidenav{display:none}
  section{padding:70px 0}section:first-child{padding-top:80px;min-height:0}
 }
@@ -226,7 +226,7 @@ body.drawer-open{overflow:hidden}
 @media(max-width:640px){.profile{padding:36px 26px 34px}.photo{height:260px;margin:26px auto 24px}.icon-btn{top:16px}.settings-btn{left:16px}.menu-btn{right:16px}}
 
 /* Minimal skills refinement */
-main{width:min(770px,calc(100% - 610px));margin-left:500px}
+main{width:min(880px,calc(100% - 590px));margin-left:480px}
 .skills{gap:10px}
 .skill .ring{padding:28px 8px 24px;border-radius:70px}
 .skill .ring:before{inset:10px;border-radius:62px}
@@ -255,7 +255,7 @@ main{width:min(770px,calc(100% - 610px));margin-left:500px}
 .round .arrow .icon{width:20px;height:20px;position:static;animation:none}
 @media(max-width:640px){#introduce{padding-bottom:190px}.round{display:grid;right:18px;bottom:34px;width:138px;height:138px}.round .orbit{width:138px;height:138px}}
 /* Drake-like UI image inside each selected-work card */
-.shot{align-items:stretch;justify-items:stretch;padding:34px 34px 74px}
+.shot{align-items:stretch;justify-items:stretch;padding:34px 24px 74px}
 .ui{width:100%;border:1px solid rgba(255,255,255,.16);border-radius:18px;background:#151515;overflow:hidden;box-shadow:0 24px 55px rgba(0,0,0,.35);text-align:left}
 .ui-bar{height:38px;display:flex;align-items:center;gap:7px;padding:0 14px;border-bottom:1px solid rgba(255,255,255,.1);background:#202020}
 .ui-bar i{width:9px;height:9px;border-radius:50%;background:#555}.ui-bar i:first-child{background:var(--accent)}
@@ -277,13 +277,13 @@ main{width:min(770px,calc(100% - 610px));margin-left:500px}
 .ui{display:flex;flex-direction:column;height:100%}
 .ui-bar{flex:0 0 auto}
 .live-preview-img{flex:1 1 0;min-height:0;width:100%;object-fit:cover;object-position:top center;display:block;background:#fff}
-.fiverr-block{margin:22px 0 8px;border:1px solid #3a3a3a;border-radius:18px;padding:22px;background:#242424;text-align:left}
-.fiverr-block b{display:block;font-size:18px;font-weight:400;color:#fff}
-.fiverr-block b span{color:var(--accent)}
-.fiverr-block p{color:#999;font-size:14px;line-height:1.6;margin:6px 0 14px}
-.fiverr-block .fiverr-links{display:flex;flex-wrap:wrap;gap:10px}
-.fiverr-block a{font-size:14px;color:#1f1f1f;background:var(--accent);border-radius:30px;padding:9px 18px;text-decoration:none;font-weight:600}
-.fiverr-block a.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.fiverr-strip{margin:0 0 10px;border:1px solid #3a3a3a;border-radius:18px;padding:16px 22px;background:#242424;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.fiverr-strip b{font-size:17px;font-weight:400;color:#fff;white-space:nowrap}
+.fiverr-strip b span{color:var(--accent)}
+.fiverr-strip .fiverr-links{display:flex;flex-wrap:wrap;gap:10px;margin-left:auto}
+.fiverr-strip a{font-size:14px;color:#1f1f1f;background:var(--accent);border-radius:30px;padding:8px 18px;text-decoration:none;font-weight:600;white-space:nowrap}
+.fiverr-strip a.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+@media(max-width:640px){.fiverr-strip .fiverr-links{margin-left:0}}
 .preview-note{margin-top:14px;font-size:13px;color:#999}
 .preview-note a{color:var(--accent)}
 .copy-link{font:inherit;font-size:14px;color:var(--text);background:transparent;border:1px solid var(--line);border-radius:30px;padding:7px 18px;margin:14px 0 0 12px;cursor:pointer;transition:.25s;white-space:nowrap}
@@ -603,18 +603,18 @@ main{width:min(770px,calc(100% - 610px));margin-left:500px}
       <p class="custom-note">Don&rsquo;t find any package match with your plan! <a href="#contact">Contact me</a> for a tailor-made quote.</p>
     </section>
 
+    <div class="fiverr-strip">
+      <b>Also on Fiverr <span>&mdash; 5.0&#9733; rated</span></b>
+      <div class="fiverr-links">
+        <a href="https://www.fiverr.com/ratangrfx" target="_blank" rel="noopener">View my Fiverr profile</a>
+        <a class="ghost" href="https://www.fiverr.com/s/qbj94x2" target="_blank" rel="noopener">Order my gig &mdash; Full-stack website from $245</a>
+      </div>
+    </div>
+
     <section id="contact">
       <span class="pill"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>Contact</span>
       <h2>Let&rsquo;s work <span class="accent">together</span></h2>
       <p><a class="bigmail" href="mailto:ratan.careerline@gmail.com">ratan.careerline@gmail.com</a></p>
-      <div class="fiverr-block">
-        <b>Also on Fiverr <span>&mdash; 5.0&#9733; rated</span></b>
-        <p>Prefer to order through Fiverr? You can find me there &mdash; the same full-stack website service, from design to launch.</p>
-        <div class="fiverr-links">
-          <a href="https://www.fiverr.com/ratangrfx" target="_blank" rel="noopener">View my Fiverr profile</a>
-          <a class="ghost" href="https://www.fiverr.com/s/qbj94x2" target="_blank" rel="noopener">Order my gig &mdash; Full-stack website from $245</a>
-        </div>
-      </div>
       <form id="contactForm">
         <div class="field"><label for="name">Full name <i>*</i></label><input id="name" required autocomplete="name"></div>
         <div class="field"><label for="email">Email <i>*</i></label><input id="email" type="email" required autocomplete="email"></div>
