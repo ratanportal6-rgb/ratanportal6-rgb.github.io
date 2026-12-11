@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clawed x MK — Acrylic &amp; Gel-X Nail Tech, Southeast Edmonton</title>
+<meta name="description" content="Clawed x MK is an acrylic and Gel-X nail tech in Southeast Edmonton. Bold sets, freestyle designs and press-ons. Book by DM, text or email.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,900&family=Archivo+Black&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --steel:#E4E4E0; --steel-2:#D8D8D3; --steel-3:#CFCFC9;
+  --ink:#111110; --ink-2:#3A3A36; --line:#111110;
+  --red:#E3002B; --paper:#F2F2EE;
+  --mono:'Space Mono',ui-monospace,monospace;
+  --disp:'Archivo Black','Archivo',sans-serif;
+  --body:'Archivo',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--steel);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+::selection{background:var(--red);color:#fff}
+
+/* ---- top strip ---- */
+.topbar{border-bottom:2px solid var(--ink);background:var(--steel)}
+.topbar-in{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;max-width:1240px;margin:0 auto;flex-wrap:wrap}
+.brand{font-family:var(--disp);font-size:19px;letter-spacing:.02em;text-decoration:none}
+.brand em{font-style:normal;color:var(--red)}
+.topnav{display:flex;gap:22px;flex-wrap:wrap}
+.topnav a{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+.topnav a:hover{border-bottom-color:var(--red);color:var(--red)}
+.top-cta{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--paper);text-decoration:none;padding:9px 16px}
+.top-cta:hover{background:var(--red)}
+
+/* ---- hero : paint to reveal ---- */
+.hero{border-bottom:2px solid var(--ink);padding:54px 0 0;overflow:hidden}
+.hero-kicker{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.hero-kicker span{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.hero-kicker .dot{color:var(--red)}
+.paint-zone{position:relative;cursor:crosshair;user-select:none;-webkit-user-select:none;touch-action:pan-y}
+.paint-base,.paint-fill{font-family:var(--disp);font-size:clamp(64px,17.5vw,236px);line-height:.86;letter-spacing:-.02em;text-transform:uppercase;white-space:nowrap}
+.paint-base{color:transparent;-webkit-text-stroke:2px var(--ink);text-stroke:2px var(--ink)}
+.paint-fill{position:absolute;inset:0;color:var(--red);clip-path:inset(0 calc(100% - var(--paint,0%)) 0 0);pointer-events:none}
+.paint-sub{font-family:var(--disp);font-size:clamp(30px,6.4vw,84px);line-height:.95;text-transform:uppercase;letter-spacing:-.01em;margin-top:6px}
+.paint-sub em{font-style:normal;color:var(--red)}
+.paint-hint{display:flex;align-items:center;gap:10px;margin:26px 0 0;padding-bottom:26px}
+.paint-hint .brush{width:34px;height:10px;background:var(--red);position:relative;flex:none}
+.paint-hint .brush:after{content:"";position:absolute;right:-8px;top:-4px;border:9px solid transparent;border-left:12px solid var(--red)}
+.paint-hint p{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.hero-meta{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink)}
+.hero-meta div{padding:16px 18px;border-right:2px solid var(--ink)}
+.hero-meta div:last-child{border-right:0}
+.hero-meta b{display:block;font-family:var(--disp);font-size:20px;text-transform:uppercase}
+.hero-meta span{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+
+/* ---- section headers ---- */
+.sec{padding:64px 0;border-bottom:2px solid var(--ink)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.sec-head h2{font-family:var(--disp);font-size:clamp(34px,6vw,64px);line-height:.95;text-transform:uppercase;letter-spacing:-.01em}
+.sec-head h2 em{font-style:normal;color:var(--red)}
+.sec-head p{max-width:420px;font-size:15px;color:var(--ink-2)}
+.idx{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+
+/* ---- work grid (raw) ---- */
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);background:var(--ink);gap:2px}
+.work-cell{background:var(--steel);cursor:pointer;text-align:left;border:0;font:inherit;color:inherit;padding:0;display:block;width:100%}
+.work-cell:hover{background:var(--paper)}
+.work-cell:hover .work-art{transform:scale(1.04)}
+.work-art{aspect-ratio:4/3.4;overflow:hidden;border-bottom:2px solid var(--ink);display:flex;align-items:flex-end;justify-content:center;background:var(--steel-2);transition:transform .35s ease}
+.work-art svg{width:100%;height:100%}
+.work-info{display:flex;justify-content:space-between;gap:10px;padding:14px 16px 16px}
+.work-info h3{font-family:var(--disp);font-size:19px;line-height:1.05;text-transform:uppercase}
+.work-info .no{font-family:var(--mono);font-size:12px;color:var(--red);font-weight:700}
+.work-info .tag{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-top:6px}
+.work-price{font-family:var(--disp);font-size:18px;white-space:nowrap}
+.work-note{margin-top:14px;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+
+/* ---- detail view ---- */
+.detail{position:fixed;inset:0;background:rgba(17,17,16,.72);z-index:60;display:none;align-items:flex-start;justify-content:center;padding:24px 14px;overflow-y:auto}
+.detail.open{display:flex}
+.detail-card{background:var(--paper);border:2px solid var(--ink);max-width:860px;width:100%;margin:auto;position:relative}
+.detail-card .d-top{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--ink);padding:12px 18px}
+.detail-close{background:var(--ink);color:var(--paper);border:0;font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;cursor:pointer}
+.detail-close:hover{background:var(--red)}
+.detail-body{display:grid;grid-template-columns:1fr 1fr}
+.detail-art{border-right:2px solid var(--ink);background:var(--steel-2);display:flex;align-items:flex-end;justify-content:center;min-height:340px}
+.detail-art svg{width:100%;height:100%}
+.detail-info{padding:26px 26px 30px}
+.detail-info h3{font-family:var(--disp);font-size:30px;line-height:1;text-transform:uppercase;margin-bottom:6px}
+.detail-info .d-price{font-family:var(--disp);font-size:22px;color:var(--red);margin:12px 0}
+.detail-info p{font-size:15px;color:var(--ink-2);margin-bottom:14px}
+.detail-info ul{list-style:none;margin-bottom:20px}
+.detail-info li{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:9px 0;border-top:1px solid var(--steel-3)}
+.detail-info li:first-child{border-top:0}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:14px 22px;border:0;cursor:pointer}
+.btn:hover{background:var(--red)}
+.btn.red{background:var(--red)}
+.btn.red:hover{background:var(--ink)}
+
+/* ---- price index ---- */
+.price-table{border:2px solid var(--ink)}
+.price-row{display:grid;grid-template-columns:52px 1fr auto auto;gap:14px;align-items:baseline;padding:18px 20px;border-bottom:2px solid var(--ink);background:var(--steel)}
+.price-row:last-child{border-bottom:0}
+.price-row:nth-child(even){background:var(--paper)}
+.price-row .n{font-family:var(--mono);font-size:13px;color:var(--red);font-weight:700}
+.price-row h3{font-family:var(--disp);font-size:clamp(18px,3vw,26px);text-transform:uppercase;line-height:1.05}
+.price-row .d{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.price-row .p{font-family:var(--disp);font-size:clamp(18px,3vw,26px);white-space:nowrap}
+.price-row .p small{font-size:12px;font-family:var(--mono);letter-spacing:.06em;color:var(--ink-2)}
+
+/* ---- about / YEG strip ---- */
+.about{display:grid;grid-template-columns:1.2fr .8fr;border:2px solid var(--ink)}
+.about-l{padding:30px;border-right:2px solid var(--ink);background:var(--ink);color:var(--paper)}
+.about-l h3{font-family:var(--disp);font-size:clamp(26px,4vw,40px);line-height:1;text-transform:uppercase}
+.about-l h3 em{font-style:normal;color:var(--red)}
+.about-l p{margin-top:14px;color:#C9C9C4;font-size:15px;max-width:520px}
+.about-l p b{color:var(--paper)}
+.about-r{background:var(--paper)}
+.about-r div{padding:16px 20px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.about-r div:last-child{border-bottom:0}
+.about-r b{font-family:var(--disp);font-size:20px;text-transform:uppercase}
+.about-r span{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+
+/* ---- policies ---- */
+.policies{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);background:var(--ink);gap:2px}
+.policy{background:var(--steel);padding:24px 22px}
+.policy .no{font-family:var(--disp);font-size:40px;color:var(--red);line-height:1}
+.policy h3{font-family:var(--disp);font-size:19px;text-transform:uppercase;margin:12px 0 8px}
+.policy p{font-size:14px;color:var(--ink-2)}
+
+/* ---- book ---- */
+.book-grid{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid var(--ink);background:var(--ink);gap:2px}
+.book-cell{background:var(--paper);padding:22px 20px;text-decoration:none;display:block}
+.book-cell:hover{background:var(--red);color:#fff}
+.book-cell:hover span{color:#fff}
+.book-cell b{font-family:var(--disp);font-size:19px;text-transform:uppercase;display:block}
+.book-cell span{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.book-cell .arr{font-family:var(--disp);font-size:22px;display:block;margin-top:14px}
+.square-line{margin-top:16px;border:2px solid var(--ink);padding:16px 20px;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;background:var(--steel)}
+.square-line p{font-size:15px}
+.square-line p b{font-family:var(--disp);text-transform:uppercase}
+.square-line a{font-family:var(--mono);font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--red);font-weight:700}
+
+/* ---- footer ---- */
+footer{padding:56px 0 34px}
+.foot-big{font-family:var(--disp);font-size:clamp(52px,12.5vw,168px);line-height:.88;text-transform:uppercase;letter-spacing:-.02em;white-space:nowrap;overflow:hidden}
+.foot-big em{font-style:normal;color:var(--red)}
+.foot-row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-top:26px;border-top:2px solid var(--ink);padding-top:18px}
+.foot-row p{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.foot-row a{color:var(--red)}
+
+@media(max-width:900px){
+  .work-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-meta{grid-template-columns:repeat(2,1fr)}
+  .hero-meta div:nth-child(2){border-right:0}
+  .hero-meta div:nth-child(1),.hero-meta div:nth-child(2){border-bottom:2px solid var(--ink)}
+  .detail-body{grid-template-columns:1fr}
+  .detail-art{border-right:0;border-bottom:2px solid var(--ink);min-height:260px}
+  .policies{grid-template-columns:1fr}
+  .book-grid{grid-template-columns:repeat(2,1fr)}
+  .about{grid-template-columns:1fr}
+  .about-l{border-right:0;border-bottom:2px solid var(--ink)}
+  .top-cta{display:none}
+}
+@media(max-width:560px){
+  .work-grid{grid-template-columns:1fr}
+  .price-row{grid-template-columns:36px 1fr auto;gap:10px}
+  .price-row .d{display:none}
+  .sec{padding:48px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- TOP STRIP -->
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top">CLAWED<em>×</em>MK</a>
+    <nav class="topnav">
+      <a href="#work">Work</a>
+      <a href="#prices">Prices</a>
+      <a href="#about">About</a>
+      <a href="#policies">Policies</a>
+    </nav>
+    <a class="top-cta" href="#book">Book by message →</a>
+  </div>
+</header>
+
+<!-- HERO : PAINT TO REVEAL -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-kicker">
+      <span><span class="dot">●</span>&nbsp; Acrylic / Gel-X Tech</span>
+      <span>Southeast YEG — Edmonton, AB</span>
+      <span>IG @clawedxmk · TikTok @clawedxmk</span>
+    </div>
+    <div class="paint-zone" id="paintZone" aria-label="Clawed x MK">
+      <div class="paint-base">CLAWED</div>
+      <div class="paint-fill" id="paintFill">CLAWED</div>
+      <div class="paint-sub">× MK — <em>nails as objects.</em></div>
+    </div>
+    <div class="paint-hint">
+      <span class="brush"></span>
+      <p>Drag across the word — paint it red, like fresh polish. On phones it paints itself.</p>
+    </div>
+    <div class="hero-meta">
+      <div><b>Acrylic</b><span>Full sets &amp; fills</span></div>
+      <div><b>Gel-X</b><span>Light, seamless length</span></div>
+      <div><b>Freestyle</b><span>Tech's choice sets</span></div>
+      <div><b>Press-ons</b><span>Custom, made to order</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="idx">01 — The work</p>
+        <h2>Sets, not<br>salon <em>fluff.</em></h2>
+      </div>
+      <p>Every set is built by hand and photographed as an object. Tap any set to see what is in it — then book it by message. Artwork here is illustrative; her real work lives on <a href="https://www.instagram.com/clawedxmk/" target="_blank" rel="noopener">@clawedxmk</a>.</p>
+    </div>
+
+    <div class="work-grid" id="workGrid">
+      <button class="work-cell" data-set="acrylic-medium">
+        <span class="work-art">
+          <svg viewBox="0 0 400 340" role="img" aria-label="Illustrative acrylic set artwork">
+            <rect width="400" height="340" fill="#D8D8D3"/>
+            <g><path d="M150 300 L150 120 Q150 60 180 60 Q210 60 210 120 L210 300 Z" fill="#111110"/><path d="M150 300 L150 120 Q150 60 180 60 Q210 60 210 120 L210 300 Z" fill="none" stroke="#E3002B" stroke-width="3"/><path d="M165 260 Q180 200 195 260 L195 300 L165 300 Z" fill="#E3002B"/><circle cx="180" cy="100" r="10" fill="#E3002B"/></g>
+            <g><path d="M235 300 L235 140 Q235 80 262 80 Q289 80 289 140 L289 300 Z" fill="#F2F2EE" stroke="#111110" stroke-width="3"/><path d="M250 240 L262 180 L274 240 L274 300 L250 300 Z" fill="#111110"/></g>
+          </svg>
+        </span>
+        <span class="work-info"><span><span class="no">001</span><h3>Acrylic Full Set</h3><span class="tag">Medium · one colour</span></span><span class="work-price">$45</span></span>
+      </button>
+
+      <button class="work-cell" data-set="gelx">
+        <span class="work-art">
+          <svg viewBox="0 0 400 340" role="img" aria-label="Illustrative Gel-X set artwork">
+            <rect width="400" height="340" fill="#E4E4E0"/>
+            <g><path d="M120 300 L120 150 Q120 90 150 90 Q180 90 180 150 L180 300 Z" fill="url(#gx1)"/><path d="M220 300 L220 130 Q220 70 250 70 Q280 70 280 130 L280 300 Z" fill="#111110"/><path d="M235 250 Q250 190 265 250 L265 300 L235 300 Z" fill="#E3002B"/></g>
+            <defs><linearGradient id="gx1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2F2EE"/><stop offset="1" stop-color="#CFCFC9"/></linearGradient></defs>
+          </svg>
+        </span>
+        <span class="work-info"><span><span class="no">002</span><h3>Gel-X Full Set</h3><span class="tag">Light · seamless</span></span><span class="work-price">On request</span></span>
+      </button>
+
+      <button class="work-cell" data-set="freestyle">
+        <span class="work-art">
+          <svg viewBox="0 0 400 340" role="img" aria-label="Illustrative freestyle set artwork">
+            <rect width="400" height="340" fill="#111110"/>
+            <g><path d="M130 300 L130 140 Q130 80 160 80 Q190 80 190 140 L190 300 Z" fill="#E3002B"/><circle cx="160" cy="120" r="12" fill="#F2F2EE"/><path d="M230 300 L230 120 Q230 60 260 60 Q290 60 290 120 L290 300 Z" fill="#F2F2EE"/><path d="M245 260 Q260 200 275 260 L275 300 L245 300 Z" fill="#E3002B"/><path d="M160 200 L160 300 M260 160 L260 300" stroke="#111110" stroke-width="2"/></g>
+          </svg>
+        </span>
+        <span class="work-info"><span><span class="no">003</span><h3>Freestyle Set</h3><span class="tag">Tech's choice · bold</span></span><span class="work-price">On request</span></span>
+      </button>
+
+      <button class="work-cell" data-set="acrylic-short">
+        <span class="work-art">
+          <svg viewBox="0 0 400 340" role="img" aria-label="Illustrative short acrylic set artwork">
+            <rect width="400" height="340" fill="#CFCFC9"/>
+            <g><path d="M140 300 L140 180 Q140 130 170 130 Q200 130 200 180 L200 300 Z" fill="#F2F2EE" stroke="#111110" stroke-width="3"/><path d="M155 250 Q170 200 185 250 L185 300 L155 300 Z" fill="#111110"/><path d="M230 300 L230 180 Q230 130 260 130 Q290 130 290 180 L290 300 Z" fill="#E3002B"/><circle cx="260" cy="170" r="9" fill="#F2F2EE"/></g>
+          </svg>
+        </span>
+        <span class="work-info"><span><span class="no">004</span><h3>Acrylic — Short</h3><span class="tag">Clean · everyday</span></span><span class="work-price">On request</span></span>
+      </button>
+
+      <button class="work-cell" data-set="acrylic-long">
+        <span class="work-art">
+          <svg viewBox="0 0 400 340" role="img" aria-label="Illustrative long acrylic set artwork">
+            <rect width="400" height="340" fill="#D8D8D3"/>
+            <g><path d="M120 300 L120 110 Q120 50 150 50 Q180 50 180 110 L180 300 Z" fill="#111110"/><path d="M135 240 Q150 170 165 240 L165 300 L135 300 Z" fill="#E3002B"/><path d="M225 300 L225 90 Q225 30 255 30 Q285 30 285 90 L285 300 Z" fill="#F2F2EE" stroke="#111110" stroke-width="3"/><path d="M240 220 Q255 150 270 220 L270 300 L240 300 Z" fill="#111110"/></g>
+          </svg>
+        </span>
+        <span class="work-info"><span><span class="no">005</span><h3>Acrylic — Long</h3><span class="tag">Statement length</span></span><span class="work-price">On request</span></span>
+      </button>
+
+      <button class="work-cell" data-set="pressons">
+        <span class="work-art">
+          <svg viewBox="0 0 400 340" role="img" aria-label="Illustrative press-on set artwork">
+            <rect width="400" height="340" fill="#E4E4E0"/>
+            <g>
+              <rect x="110" y="120" width="52" height="150" rx="26" fill="#F2F2EE" stroke="#111110" stroke-width="3"/>
+              <rect x="180" y="100" width="52" height="170" rx="26" fill="#E3002B"/>
+              <rect x="250" y="120" width="52" height="150" rx="26" fill="#111110"/>
+              <circle cx="206" cy="150" r="10" fill="#F2F2EE"/>
+              <circle cx="136" cy="180" r="8" fill="#E3002B"/>
+            </g>
+          </svg>
+        </span>
+        <span class="work-info"><span><span class="no">006</span><h3>Press-Ons</h3><span class="tag">Custom · made to order</span></span><span class="work-price">On request</span></span>
+      </button>
+    </div>
+    <p class="work-note">All artwork on this page is illustrative — the real sets are on her Instagram &amp; TikTok.</p>
+  </div>
+</section>
+
+<!-- DETAIL VIEW -->
+<div class="detail" id="detail" role="dialog" aria-modal="true">
+  <div class="detail-card">
+    <div class="d-top">
+      <span class="mono" id="dNo">001 — Work detail</span>
+      <button class="detail-close" id="detailClose">Close ×</button>
+    </div>
+    <div class="detail-body">
+      <div class="detail-art" id="dArt"></div>
+      <div class="detail-info">
+        <h3 id="dTitle">Acrylic Full Set</h3>
+        <p class="mono" id="dTag">Medium · one colour</p>
+        <p class="d-price" id="dPrice">$45</p>
+        <p id="dDesc"></p>
+        <ul id="dList"></ul>
+        <a class="btn red" href="#book" id="dBook">Book this set →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PRICES -->
+<section class="sec" id="prices">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="idx">02 — Price index</p>
+        <h2>The <em>menu.</em></h2>
+      </div>
+      <p>One price is published — the Medium acrylic full set. Everything else is priced on request, because it depends on length and design. Message MK with your inspo and she will quote it.</p>
+    </div>
+    <div class="price-table">
+      <div class="price-row"><span class="n">01</span><h3>Acrylic Full Set — Medium</h3><span class="d">One colour · tips</span><span class="p">$45</span></div>
+      <div class="price-row"><span class="n">02</span><h3>Acrylic Full Set — Short</h3><span class="d">Clean everyday length</span><span class="p"><small>On request</small></span></div>
+      <div class="price-row"><span class="n">03</span><h3>Acrylic Full Set — Long</h3><span class="d">Statement length</span><span class="p"><small>On request</small></span></div>
+      <div class="price-row"><span class="n">04</span><h3>Gel-X Full Set</h3><span class="d">Light, seamless extensions</span><span class="p"><small>On request</small></span></div>
+      <div class="price-row"><span class="n">05</span><h3>Freestyle Set</h3><span class="d">Tech's choice — design &amp; colour</span><span class="p"><small>On request</small></span></div>
+      <div class="price-row"><span class="n">06</span><h3>Press-Ons</h3><span class="d">Custom, made to order</span><span class="p"><small>On request</small></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="idx">03 — The tech</p>
+        <h2>MK, <em>Southeast YEG.</em></h2>
+      </div>
+    </div>
+    <div class="about">
+      <div class="about-l">
+        <h3>Not a salon.<br>One tech, <em>one chair,</em><br>her own hands.</h3>
+        <p><b>Clawed x MK</b> is MK's own nail work out of Southeast Edmonton. Acrylic and Gel-X, built set by set — the kind of nails you film, not just wear. Her TikTok is where the work lives: process clips, fresh sets, and the chair itself.</p>
+        <p style="margin-top:12px">No walk-ins, no front desk. You message her, you pick a set, you sit in her chair.</p>
+      </div>
+      <div class="about-r">
+        <div><b>194</b><span>TikTok videos</span></div>
+        <div><b>20.7K</b><span>TikTok likes</span></div>
+        <div><b>1.3K</b><span>Instagram followers</span></div>
+        <div><b>YEG</b><span>Southeast Edmonton</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POLICIES -->
+<section class="sec" id="policies">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="idx">04 — House rules</p>
+        <h2>Read before<br>you <em>book.</em></h2>
+      </div>
+    </div>
+    <div class="policies">
+      <div class="policy">
+        <div class="no">01</div>
+        <h3>$10 deposit</h3>
+        <p>A $10 non-refundable deposit secures your appointment. No deposit, no chair.</p>
+      </div>
+      <div class="policy">
+        <div class="no">02</div>
+        <h3>48-hour reschedule</h3>
+        <p>Need to move your appointment? Give 48 hours' notice so the slot can go to someone else.</p>
+      </div>
+      <div class="policy">
+        <div class="no">03</div>
+        <h3>Message first</h3>
+        <p>Not sure what to book? DM your inspo photo first — MK will tell you the set, the price and the time it needs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="sec" id="book">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="idx">05 — Book</p>
+        <h2>DM. Text.<br><em>Get clawed.</em></h2>
+      </div>
+      <p>Pick a channel — she answers on all of them. Send your inspo, your length and your date.</p>
+    </div>
+    <div class="book-grid">
+      <a class="book-cell" href="https://www.instagram.com/clawedxmk/" target="_blank" rel="noopener"><b>Instagram DM</b><span>@clawedxmk</span><span class="arr">↗</span></a>
+      <a class="book-cell" href="https://www.tiktok.com/@clawedxmk" target="_blank" rel="noopener"><b>TikTok</b><span>@clawedxmk</span><span class="arr">↗</span></a>
+      <a class="book-cell" href="sms:+17809644991"><b>Text</b><span>(780) 964-4991</span><span class="arr">↗</span></a>
+      <a class="book-cell" href="mailto:clawedxmk.yeg@gmail.com"><b>Email</b><span>clawedxmk.yeg@gmail.com</span><span class="arr">↗</span></a>
+    </div>
+    <div class="square-line">
+      <p><b>Prefer to book online?</b> Her booking page is here:</p>
+      <a href="https://clawedxmk.square.site/" target="_blank" rel="noopener">clawedxmk.square.site ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- MESSAGE FORM -->
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="idx">06 — Message MK</p>
+        <h2>Build your <em>booking message.</em></h2>
+      </div>
+      <p>Pick what you want and it writes the message for you — then send it on Instagram, TikTok or text.</p>
+    </div>
+    <form id="msgForm" style="border:2px solid var(--ink);background:var(--paper);padding:26px">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px" id="msgGrid">
+        <div>
+          <label class="mono" for="mSet" style="display:block;margin-bottom:8px">Set</label>
+          <select id="mSet" style="width:100%;padding:13px;border:2px solid var(--ink);background:#fff;font:inherit">
+            <option>Acrylic Full Set — Medium ($45)</option>
+            <option>Acrylic Full Set — Short</option>
+            <option>Acrylic Full Set — Long</option>
+            <option>Gel-X Full Set</option>
+            <option>Freestyle Set</option>
+            <option>Press-Ons</option>
+            <option>Not sure yet — need advice</option>
+          </select>
+        </div>
+        <div>
+          <label class="mono" for="mDate" style="display:block;margin-bottom:8px">Preferred date</label>
+          <input id="mDate" type="text" placeholder="e.g. Sat afternoon" style="width:100%;padding:13px;border:2px solid var(--ink);background:#fff;font:inherit">
+        </div>
+      </div>
+      <div style="margin-top:18px">
+        <label class="mono" for="mNote" style="display:block;margin-bottom:8px">Inspo / notes</label>
+        <input id="mNote" type="text" placeholder="e.g. red french, almond, long" style="width:100%;padding:13px;border:2px solid var(--ink);background:#fff;font:inherit">
+      </div>
+      <div style="margin-top:18px;background:var(--steel);border:2px solid var(--ink);padding:16px 18px">
+        <p class="mono" style="margin-bottom:8px">Your message</p>
+        <p id="msgOut" style="font-size:16px">Hi MK! I'd like to book an Acrylic Full Set — Medium ($45). My preferred date is —. </p>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:18px">
+        <button type="button" class="btn" id="copyMsg">Copy message</button>
+        <a class="btn red" href="https://www.instagram.com/clawedxmk/" target="_blank" rel="noopener">Open Instagram DM ↗</a>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-big">CLAWED<em>×</em>MK</div>
+    <div class="foot-row">
+      <p>Acrylic &amp; Gel-X — Southeast Edmonton, AB</p>
+      <p>IG @clawedxmk · TikTok @clawedxmk · (780) 964-4991</p>
+      <p>Demo concept by <a href="https://ratanportal6-rgb.github.io/" target="_blank" rel="noopener">Ratan Barmon</a> — a demo, not the studio's official site.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ---- paint-to-reveal hero (like the Nails As Objects template) ----
+(function(){
+  var zone=document.getElementById('paintZone');
+  var fill=document.getElementById('paintFill');
+  var painted=0, auto=true, raf=null;
+  function setPaint(p){ painted=Math.max(0,Math.min(100,p)); fill.style.setProperty('--paint',painted+'%'); }
+  // auto brush on load / touch devices
+  var t0=null;
+  function autoStep(ts){
+    if(!auto) return;
+    if(!t0) t0=ts;
+    var k=Math.min(1,(ts-t0)/2400);
+    setPaint(k*100);
+    if(k<1){ raf=requestAnimationFrame(autoStep); }
+  }
+  raf=requestAnimationFrame(autoStep);
+  function fromEvent(e){
+    var r=zone.getBoundingClientRect();
+    var x=(e.touches?e.touches[0].clientX:e.clientX)-r.left;
+    return (x/r.width)*100;
+  }
+  zone.addEventListener('pointermove',function(e){
+    auto=false; if(raf) cancelAnimationFrame(raf);
+    setPaint(fromEvent(e));
+  });
+  zone.addEventListener('pointerdown',function(e){ auto=false; if(raf) cancelAnimationFrame(raf); setPaint(fromEvent(e)); });
+})();
+
+// ---- work detail view ----
+var SETS={
+  'acrylic-medium':{no:'001',title:'Acrylic Full Set — Medium',tag:'Medium · one colour',price:'$45',desc:'The signature set. A full acrylic set at medium length with one gel colour — clean, sharp, built to last.',list:['Medium length, tips included','One gel colour of your choice','Gloss or matte top coat','Price confirmed at booking for designs & add-ons']},
+  'gelx':{no:'002',title:'Gel-X Full Set',tag:'Light · seamless',price:'Price on request',desc:'Full-cover soft gel extensions — lighter than acrylic, seamless at the cuticle, and they soak off like gel polish.',list:['Lightweight, natural feel','Any shape — almond, square, coffin, stiletto','One gel colour included','Message MK for a quote with your inspo']},
+  'freestyle':{no:'003',title:'Freestyle Set',tag:"Tech's choice · bold",price:'Price on request',desc:'Hand the creative control to MK. You give a vibe or a colour family — she designs the set.',list:['Design, colours and art chosen by MK','Perfect if you trust the process','Send a general theme, not a copy of another set','Quoted after you share your inspo']},
+  'acrylic-short':{no:'004',title:'Acrylic — Short',tag:'Clean · everyday',price:'Price on request',desc:'A short acrylic set for everyday wear — neat, strong and low-maintenance, with your colour of choice.',list:['Short, practical length','One gel colour included','Great first set if you are new to acrylic','Quoted on request']},
+  'acrylic-long':{no:'005',title:'Acrylic — Long',tag:'Statement length',price:'Price on request',desc:'Long acrylics for a statement. Built strong, shaped sharp, finished with your colour.',list:['Long length, tips included','One gel colour included','Designs and art quoted separately','Message MK with your inspo first']},
+  'pressons':{no:'006',title:'Press-Ons',tag:'Custom · made to order',price:'Price on request',desc:'Custom press-on sets made to your size and your design — wear them for the night, or keep them to reuse.',list:['Made to your nail measurements','Your design, your colours','Made to order — allow prep time','DM to order with your inspo']}
+};
+var detail=document.getElementById('detail');
+document.querySelectorAll('.work-cell').forEach(function(cell){
+  cell.addEventListener('click',function(){
+    var s=SETS[cell.dataset.set]; if(!s) return;
+    document.getElementById('dNo').textContent=s.no+' — Work detail';
+    document.getElementById('dTitle').textContent=s.title;
+    document.getElementById('dTag').textContent=s.tag;
+    document.getElementById('dPrice').textContent=s.price;
+    document.getElementById('dDesc').textContent=s.desc;
+    document.getElementById('dList').innerHTML=s.list.map(function(x){return '<li>— '+x+'</li>';}).join('');
+    document.getElementById('dArt').innerHTML=cell.querySelector('.work-art').innerHTML;
+    detail.classList.add('open');
+    document.body.style.overflow='hidden';
+  });
+});
+function closeDetail(){ detail.classList.remove('open'); document.body.style.overflow=''; }
+document.getElementById('detailClose').addEventListener('click',closeDetail);
+detail.addEventListener('click',function(e){ if(e.target===detail) closeDetail(); });
+document.getElementById('dBook').addEventListener('click',closeDetail);
+document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeDetail(); });
+
+// ---- message builder ----
+var mSet=document.getElementById('mSet'),mDate=document.getElementById('mDate'),mNote=document.getElementById('mNote'),msgOut=document.getElementById('msgOut');
+function buildMsg(){
+  var d=mDate.value.trim()||'—';
+  var n=mNote.value.trim();
+  msgOut.textContent="Hi MK! I'd like to book "+mSet.value+". My preferred date is "+d+"."+(n?" Inspo / notes: "+n:"");
+}
+[mSet,mDate,mNote].forEach(function(el){ el.addEventListener('input',buildMsg); el.addEventListener('change',buildMsg); });
+buildMsg();
+document.getElementById('copyMsg').addEventListener('click',function(){
+  var t=msgOut.textContent;
+  if(navigator.clipboard){ navigator.clipboard.writeText(t).then(function(){ document.getElementById('copyMsg').textContent='Copied ✓'; setTimeout(function(){document.getElementById('copyMsg').textContent='Copy message';},2000); }); }
+  else { var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta); document.getElementById('copyMsg').textContent='Copied ✓'; }
+});
+</script>
+</body>
+</html>
