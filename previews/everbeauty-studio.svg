@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#150E26"/>
+  <rect x="0" y="0" width="1200" height="14" fill="#FF7AD9"/>
+  <circle cx="150" cy="120" r="3" fill="#FFFFFF" opacity=".8"/>
+  <circle cx="320" cy="70" r="2" fill="#FFD6F2" opacity=".8"/>
+  <circle cx="1050" cy="110" r="3" fill="#C9A7FF" opacity=".8"/>
+  <circle cx="900" cy="60" r="2" fill="#FFFFFF" opacity=".7"/>
+  <circle cx="60" cy="300" r="2" fill="#C9A7FF" opacity=".7"/>
+  <path d="M180 330 C 420 260, 760 250, 1020 310" stroke="#FF7AD9" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M1020 310 L 960 340 L 990 290 Z" fill="#FF7AD9"/>
+  <text x="600" y="180" font-family="Georgia, serif" font-size="88" fill="#EFE9FB" text-anchor="middle">Wake up</text>
+  <text x="600" y="275" font-family="Georgia, serif" font-size="88" font-style="italic" fill="#FF7AD9" text-anchor="middle">fluttering.</text>
+  <text x="600" y="420" font-family="Arial, sans-serif" font-size="22" fill="#B9AED6" text-anchor="middle" letter-spacing="5">VANCOUVER · BURNABY, BC</text>
+  <g font-family="Georgia, serif" font-size="34" fill="#EFE9FB" text-anchor="middle">
+    <text x="250" y="540">Classic $50</text>
+    <text x="600" y="540">Wispy $75</text>
+    <text x="950" y="540">Volume $75</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="21" font-weight="bold">
+    <rect x="330" y="600" width="180" height="50" rx="25" fill="#FF7AD9"/><text x="420" y="633" fill="#2B0A22" text-anchor="middle">WAS $85</text>
+    <rect x="540" y="600" width="180" height="50" rx="25" fill="#C9A7FF"/><text x="630" y="633" fill="#150E26" text-anchor="middle">WAS $120</text>
+    <rect x="750" y="600" width="180" height="50" rx="25" fill="#221540" stroke="#C9A7FF" stroke-width="3"/><text x="840" y="633" fill="#EFE9FB" text-anchor="middle">HYBRID $65</text>
+  </g>
+  <text x="600" y="730" font-family="Arial, sans-serif" font-size="20" fill="#B9AED6" text-anchor="middle" letter-spacing="3">EVERBEAUTY STUDIO · LASH EXTENSIONS</text>
+</svg>
