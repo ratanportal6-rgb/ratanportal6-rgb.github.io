@@ -12,7 +12,7 @@
 :root{
   --steel:#E4E4E0; --steel-2:#D8D8D3; --steel-3:#CFCFC9;
   --ink:#111110; --ink-2:#3A3A36; --line:#111110;
-  --red:#E3002B; --paper:#F2F2EE;
+  --red:#E91E63; --paper:#F2F2EE;
   --mono:'Space Mono',ui-monospace,monospace;
   --disp:'Archivo Black','Archivo',sans-serif;
   --body:'Archivo',sans-serif;
@@ -73,6 +73,9 @@ img,svg{display:block;max-width:100%}
 .work-cell:hover .work-art{transform:scale(1.04)}
 .work-art{aspect-ratio:4/3.4;overflow:hidden;border-bottom:2px solid var(--ink);display:flex;align-items:flex-end;justify-content:center;background:var(--steel-2);transition:transform .35s ease}
 .work-art svg{width:100%;height:100%}
+.work-art img{width:100%;height:100%;object-fit:cover}
+.work-art{position:relative}
+.photo-tag{position:absolute;top:10px;left:10px;background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;z-index:2}
 .work-info{display:flex;justify-content:space-between;gap:10px;padding:14px 16px 16px}
 .work-info h3{font-family:var(--disp);font-size:19px;line-height:1.05;text-transform:uppercase}
 .work-info .no{font-family:var(--mono);font-size:12px;color:var(--red);font-weight:700}
@@ -90,6 +93,7 @@ img,svg{display:block;max-width:100%}
 .detail-body{display:grid;grid-template-columns:1fr 1fr}
 .detail-art{border-right:2px solid var(--ink);background:var(--steel-2);display:flex;align-items:flex-end;justify-content:center;min-height:340px}
 .detail-art svg{width:100%;height:100%}
+.detail-art img{width:100%;height:100%;object-fit:cover}
 .detail-info{padding:26px 26px 30px}
 .detail-info h3{font-family:var(--disp);font-size:30px;line-height:1;text-transform:uppercase;margin-bottom:6px}
 .detail-info .d-price{font-family:var(--disp);font-size:22px;color:var(--red);margin:12px 0}
@@ -206,7 +210,7 @@ footer{padding:56px 0 34px}
     </div>
     <div class="paint-hint">
       <span class="brush"></span>
-      <p>Drag across the word — paint it red, like fresh polish. On phones it paints itself.</p>
+      <p>Drag across the word — paint it pink, like fresh polish. On phones it paints itself.</p>
     </div>
     <div class="hero-meta">
       <div><b>Acrylic</b><span>Full sets &amp; fills</span></div>
@@ -225,79 +229,59 @@ footer{padding:56px 0 34px}
         <p class="idx">01 — The work</p>
         <h2>Sets, not<br>salon <em>fluff.</em></h2>
       </div>
-      <p>Every set is built by hand and photographed as an object. Tap any set to see what is in it — then book it by message. Artwork here is illustrative; her real work lives on <a href="https://www.instagram.com/clawedxmk/" target="_blank" rel="noopener">@clawedxmk</a>.</p>
+      <p>Every set is built by hand. The photos below show the kind of sets MK does — tap any set to see what is in it, then book it by message. These photos are style examples, not MK's own sets — her real work lives on <a href="https://www.instagram.com/clawedxmk/" target="_blank" rel="noopener">@clawedxmk</a> and <a href="https://www.tiktok.com/@clawedxmk" target="_blank" rel="noopener">@clawedxmk on TikTok</a>.</p>
     </div>
 
     <div class="work-grid" id="workGrid">
       <button class="work-cell" data-set="acrylic-medium">
         <span class="work-art">
-          <svg viewBox="0 0 400 340" role="img" aria-label="Illustrative acrylic set artwork">
-            <rect width="400" height="340" fill="#D8D8D3"/>
-            <g><path d="M150 300 L150 120 Q150 60 180 60 Q210 60 210 120 L210 300 Z" fill="#111110"/><path d="M150 300 L150 120 Q150 60 180 60 Q210 60 210 120 L210 300 Z" fill="none" stroke="#E3002B" stroke-width="3"/><path d="M165 260 Q180 200 195 260 L195 300 L165 300 Z" fill="#E3002B"/><circle cx="180" cy="100" r="10" fill="#E3002B"/></g>
-            <g><path d="M235 300 L235 140 Q235 80 262 80 Q289 80 289 140 L289 300 Z" fill="#F2F2EE" stroke="#111110" stroke-width="3"/><path d="M250 240 L262 180 L274 240 L274 300 L250 300 Z" fill="#111110"/></g>
-          </svg>
+          <span class="photo-tag">Style example</span>
+          <img src="https://storage.anywhereworks.com/files/img/fqs5SBawI7nD/758311ae-5d25-4fa4-ac06-ef6ccb659112.jpeg?crop=1920;1920;0;320" alt="Long glossy red stiletto acrylic nails — style example" loading="lazy">
         </span>
         <span class="work-info"><span><span class="no">001</span><h3>Acrylic Full Set</h3><span class="tag">Medium · one colour</span></span><span class="work-price">$45</span></span>
       </button>
 
       <button class="work-cell" data-set="gelx">
         <span class="work-art">
-          <svg viewBox="0 0 400 340" role="img" aria-label="Illustrative Gel-X set artwork">
-            <rect width="400" height="340" fill="#E4E4E0"/>
-            <g><path d="M120 300 L120 150 Q120 90 150 90 Q180 90 180 150 L180 300 Z" fill="url(#gx1)"/><path d="M220 300 L220 130 Q220 70 250 70 Q280 70 280 130 L280 300 Z" fill="#111110"/><path d="M235 250 Q250 190 265 250 L265 300 L235 300 Z" fill="#E3002B"/></g>
-            <defs><linearGradient id="gx1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2F2EE"/><stop offset="1" stop-color="#CFCFC9"/></linearGradient></defs>
-          </svg>
+          <span class="photo-tag">Style example</span>
+          <img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1403373/service_photos/8919ba694af3400aaeea1a369edea368.jpeg" alt="French tip almond Gel-X nails — style example" loading="lazy">
         </span>
         <span class="work-info"><span><span class="no">002</span><h3>Gel-X Full Set</h3><span class="tag">Light · seamless</span></span><span class="work-price">On request</span></span>
       </button>
 
       <button class="work-cell" data-set="freestyle">
         <span class="work-art">
-          <svg viewBox="0 0 400 340" role="img" aria-label="Illustrative freestyle set artwork">
-            <rect width="400" height="340" fill="#111110"/>
-            <g><path d="M130 300 L130 140 Q130 80 160 80 Q190 80 190 140 L190 300 Z" fill="#E3002B"/><circle cx="160" cy="120" r="12" fill="#F2F2EE"/><path d="M230 300 L230 120 Q230 60 260 60 Q290 60 290 120 L290 300 Z" fill="#F2F2EE"/><path d="M245 260 Q260 200 275 260 L275 300 L245 300 Z" fill="#E3002B"/><path d="M160 200 L160 300 M260 160 L260 300" stroke="#111110" stroke-width="2"/></g>
-          </svg>
+          <span class="photo-tag">Style example</span>
+          <img src="https://i.pinimg.com/originals/98/93/fa/9893fa8c2821a872a50478845f72bf9a.jpg" alt="Neon 3D freestyle nail art — style example" loading="lazy">
         </span>
         <span class="work-info"><span><span class="no">003</span><h3>Freestyle Set</h3><span class="tag">Tech's choice · bold</span></span><span class="work-price">On request</span></span>
       </button>
 
       <button class="work-cell" data-set="acrylic-short">
         <span class="work-art">
-          <svg viewBox="0 0 400 340" role="img" aria-label="Illustrative short acrylic set artwork">
-            <rect width="400" height="340" fill="#CFCFC9"/>
-            <g><path d="M140 300 L140 180 Q140 130 170 130 Q200 130 200 180 L200 300 Z" fill="#F2F2EE" stroke="#111110" stroke-width="3"/><path d="M155 250 Q170 200 185 250 L185 300 L155 300 Z" fill="#111110"/><path d="M230 300 L230 180 Q230 130 260 130 Q290 130 290 180 L290 300 Z" fill="#E3002B"/><circle cx="260" cy="170" r="9" fill="#F2F2EE"/></g>
-          </svg>
+          <span class="photo-tag">Style example</span>
+          <img src="https://i.pinimg.com/originals/83/14/46/831446d8d0f4f92fbbc932ab40459849.jpg" alt="Classic French tip nails — style example" loading="lazy">
         </span>
         <span class="work-info"><span><span class="no">004</span><h3>Acrylic — Short</h3><span class="tag">Clean · everyday</span></span><span class="work-price">On request</span></span>
       </button>
 
       <button class="work-cell" data-set="acrylic-long">
         <span class="work-art">
-          <svg viewBox="0 0 400 340" role="img" aria-label="Illustrative long acrylic set artwork">
-            <rect width="400" height="340" fill="#D8D8D3"/>
-            <g><path d="M120 300 L120 110 Q120 50 150 50 Q180 50 180 110 L180 300 Z" fill="#111110"/><path d="M135 240 Q150 170 165 240 L165 300 L135 300 Z" fill="#E3002B"/><path d="M225 300 L225 90 Q225 30 255 30 Q285 30 285 90 L285 300 Z" fill="#F2F2EE" stroke="#111110" stroke-width="3"/><path d="M240 220 Q255 150 270 220 L270 300 L240 300 Z" fill="#111110"/></g>
-          </svg>
+          <span class="photo-tag">Style example</span>
+          <img src="https://i5.walmartimages.ca/asr/f441572e-44b9-4551-94de-af1944edc827.8484114df1d4e75418bc82380b5c17fb.jpeg" alt="Long glossy black stiletto acrylic nails — style example" loading="lazy">
         </span>
         <span class="work-info"><span><span class="no">005</span><h3>Acrylic — Long</h3><span class="tag">Statement length</span></span><span class="work-price">On request</span></span>
       </button>
 
       <button class="work-cell" data-set="pressons">
         <span class="work-art">
-          <svg viewBox="0 0 400 340" role="img" aria-label="Illustrative press-on set artwork">
-            <rect width="400" height="340" fill="#E4E4E0"/>
-            <g>
-              <rect x="110" y="120" width="52" height="150" rx="26" fill="#F2F2EE" stroke="#111110" stroke-width="3"/>
-              <rect x="180" y="100" width="52" height="170" rx="26" fill="#E3002B"/>
-              <rect x="250" y="120" width="52" height="150" rx="26" fill="#111110"/>
-              <circle cx="206" cy="150" r="10" fill="#F2F2EE"/>
-              <circle cx="136" cy="180" r="8" fill="#E3002B"/>
-            </g>
-          </svg>
+          <span class="photo-tag">Style example</span>
+          <img src="https://alexie.co/wp-content/uploads/2023/07/Metallic-Red-Nails-768x960.jpg" alt="Glossy metallic red stiletto nails — style example" loading="lazy">
         </span>
         <span class="work-info"><span><span class="no">006</span><h3>Press-Ons</h3><span class="tag">Custom · made to order</span></span><span class="work-price">On request</span></span>
       </button>
     </div>
-    <p class="work-note">All artwork on this page is illustrative — the real sets are on her Instagram &amp; TikTok.</p>
+    <p class="work-note">Photos on this page are style examples, not MK's own sets — see her real work on Instagram @clawedxmk and TikTok @clawedxmk.</p>
   </div>
 </section>
 
