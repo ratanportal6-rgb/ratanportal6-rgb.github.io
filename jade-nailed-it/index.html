@@ -168,7 +168,69 @@ footer.site .demo-note{font-size:13px;color:var(--muted);margin-top:18px;border-
 @media(max-width:820px){.stickybar{display:flex}}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
+
+/* animation layer: jade-nailed-it */
+/* Jade Nailed It motion: slow spa breathing and blur-to-sharp reveals */
+.reveal{opacity:1;transform:none}
+html.jade-anim .reveal{opacity:0;transform:translateY(16px);transition:opacity 1.15s ease,transform 1.15s cubic-bezier(.22,.61,.21,1)}
+html.jade-anim .reveal.in{opacity:1;transform:none}
+html.jade-anim .hero .eyebrow{animation:jade-breathe-in 1.25s ease both}
+html.jade-anim .hero h1{animation:jade-soft-rise 1.45s cubic-bezier(.22,.61,.21,1) .12s both}
+html.jade-anim .hero .lead{animation:jade-breathe-in 1.35s ease .34s both}
+html.jade-anim .hero-cta{animation:jade-breathe-in 1.25s ease .52s both}
+html.jade-anim .hero-note span{animation:jade-breathe-in 1.2s ease both}
+html.jade-anim .hero-note span:nth-child(1){animation-delay:.66s}
+html.jade-anim .hero-note span:nth-child(2){animation-delay:.78s}
+html.jade-anim .hero-note span:nth-child(3){animation-delay:.9s}
+html.jade-anim .hero-img{animation:jade-image-in 1.7s cubic-bezier(.22,.61,.21,1) .22s both}
+html.jade-anim .hero-img img{animation:jade-kenburns 18s ease-in-out 1.8s infinite alternate;will-change:transform,filter}
+html.jade-anim .hero-img .frame{animation:jade-frame-breathe 7s ease-in-out 1.5s infinite alternate}
+html.jade-anim .hero-img .badge{animation:jade-badge-float 6.5s ease-in-out 1.4s infinite alternate}
+html.jade-anim .hero-img .side{animation:jade-side-in 1.4s ease .8s both}
+@keyframes jade-breathe-in{from{opacity:0;filter:blur(7px);transform:translateY(12px)}to{opacity:1;filter:blur(0);transform:none}}
+@keyframes jade-soft-rise{from{opacity:0;filter:blur(10px);transform:translateY(24px)}to{opacity:1;filter:blur(0);transform:none}}
+@keyframes jade-image-in{from{opacity:0;filter:blur(14px) saturate(.82);transform:translateY(20px) scale(.985)}to{opacity:1;filter:blur(0) saturate(1);transform:none}}
+@keyframes jade-kenburns{from{transform:scale(1.015)}to{transform:scale(1.065) translateY(-8px)}}
+@keyframes jade-frame-breathe{from{transform:translate(0,0)}to{transform:translate(5px,-5px)}}
+@keyframes jade-badge-float{from{transform:translateY(0)}to{transform:translateY(-7px)}}
+@keyframes jade-side-in{from{opacity:0;transform:translateY(-42%) rotate(90deg)}to{opacity:1;transform:translateY(-50%) rotate(90deg)}}
+html.jade-anim .marquee-track{animation-duration:34s}
+html.jade-anim .jade-prep{opacity:0;filter:blur(9px);transform:translateY(18px)}
+html.jade-anim .jade-in{opacity:1;filter:blur(0);transform:none;transition:opacity 1.05s ease var(--jade-d,0ms),filter 1.05s ease var(--jade-d,0ms),transform 1.05s cubic-bezier(.22,.61,.21,1) var(--jade-d,0ms)}
+html.jade-anim .pillar,html.jade-anim .quote{transition:opacity 1.05s ease var(--jade-d,0ms),filter 1.05s ease var(--jade-d,0ms),transform .65s cubic-bezier(.22,.61,.21,1),box-shadow .65s ease,border-color .65s ease}
+html.jade-anim .treat{transition:opacity 1s ease var(--jade-d,0ms),filter 1s ease var(--jade-d,0ms),transform 1s cubic-bezier(.22,.61,.21,1) var(--jade-d,0ms),background .5s ease,padding-left .5s ease}
+html.jade-anim .treat .price{transition:background .45s ease,color .45s ease,transform .45s ease}
+html.jade-anim .gal img{transition:opacity 1.15s ease var(--jade-d,0ms),filter 1.15s ease var(--jade-d,0ms),transform .9s cubic-bezier(.22,.61,.21,1),box-shadow .9s ease}
+html.jade-anim .about-grid>img{transition:filter 1.2s ease,transform 1.2s cubic-bezier(.22,.61,.21,1)}
+html.jade-anim .chip{transition:background .35s ease,color .35s ease,border-color .35s ease,transform .35s ease}
+html.jade-anim .chip:active{transform:scale(.97)}
+html.jade-anim .acc-item.open .acc-body{animation:jade-breathe-in .55s ease both}
+html.jade-anim .btn{transition:background .4s ease,color .4s ease,border-color .4s ease,transform .4s ease,box-shadow .4s ease}
+@media(hover:hover) and (pointer:fine){
+  html.jade-anim .marquee:hover .marquee-track{animation-play-state:paused}
+  html.jade-anim .pillar:hover,html.jade-anim .quote:hover{transform:translateY(-5px);border-color:var(--slate);box-shadow:0 18px 38px rgba(76,91,92,.11)}
+  html.jade-anim .treat:hover{background:rgba(255,253,248,.62);padding-left:12px}
+  html.jade-anim .treat:hover .price{background:var(--slate-deep);color:#fff;transform:translateY(-2px)}
+  html.jade-anim .gal img:hover{transform:translateY(-4px) scale(1.012);filter:saturate(1.05);box-shadow:0 18px 36px rgba(76,91,92,.16)}
+  html.jade-anim .about-grid>img:hover{transform:scale(1.012);filter:saturate(1.04)}
+  html.jade-anim .chip:hover{transform:translateY(-2px);border-color:var(--slate-deep)}
+  html.jade-anim .btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(76,91,92,.16)}
+}
+@media(max-width:640px){
+  html.jade-anim .hero-img .frame{animation:none}
+  html.jade-anim .hero-img img{animation-duration:22s}
+  html.jade-anim .jade-prep{filter:blur(6px);transform:translateY(13px)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.jade-anim *,html.jade-anim *::before,html.jade-anim *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html.jade-anim .marquee-track{animation:none!important;transform:none!important}
+  html.jade-anim .reveal,html.jade-anim .jade-prep{opacity:1!important;filter:none!important;transform:none!important}
+  html.jade-anim .hero-img img,html.jade-anim .hero-img .frame,html.jade-anim .hero-img .badge{animation:none!important;transform:none!important}
+}
+
 </style>
+<script>document.documentElement.classList.add('jade-anim');</script>
 </head>
 <body>
 
@@ -474,6 +536,52 @@ var io=new IntersectionObserver(function(entries){
   entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
 },{threshold:.08});
 document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+</script>
+<script>
+(function(){
+  var root=document.documentElement;
+  if(!root.classList.contains('jade-anim'))return;
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var sections=Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  var items=Array.prototype.slice.call(document.querySelectorAll('.pillar,.treat,.gal img,.quote,.acc-item,.visit-grid > div,.about-grid > div'));
+  function showSection(el){el.classList.add('in');}
+  function reveal(el){el.classList.remove('jade-prep');el.classList.add('jade-in');}
+  if(reduced){sections.forEach(showSection);items.forEach(reveal);return;}
+  items.forEach(function(el,i){
+    el.style.setProperty('--jade-d',(Math.min(i%4,3)*110)+'ms');
+    var r=el.getBoundingClientRect();
+    if(r.bottom>0&&r.top<window.innerHeight*.96)reveal(el);else el.classList.add('jade-prep');
+  });
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(!entry.isIntersecting)return;
+        if(entry.target.classList.contains('reveal'))showSection(entry.target);else reveal(entry.target);
+        io.unobserve(entry.target);
+      });
+    },{threshold:.08,rootMargin:'0px 0px -5% 0px'});
+    sections.forEach(function(el){io.observe(el);});
+    items.forEach(function(el){if(el.classList.contains('jade-prep'))io.observe(el);});
+    var guard=setInterval(function(){
+      var waiting=false;
+      sections.forEach(function(el){
+        if(el.classList.contains('in'))return;
+        waiting=true;
+        var r=el.getBoundingClientRect();
+        if(r.bottom>0&&r.top<window.innerHeight)showSection(el);
+      });
+      items.forEach(function(el){
+        if(!el.classList.contains('jade-prep'))return;
+        waiting=true;
+        var r=el.getBoundingClientRect();
+        if(r.bottom>0&&r.top<window.innerHeight)reveal(el);
+      });
+      if(!waiting)clearInterval(guard);
+    },1600);
+  }else{
+    sections.forEach(showSection);items.forEach(reveal);
+  }
+})();
 </script>
 </body>
 </html>
