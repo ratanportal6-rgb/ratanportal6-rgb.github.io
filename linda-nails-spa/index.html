@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linda Nails &amp; Spa Leipzig — Nägel, Thai-Massage &amp; Kosmetik im Zentrum</title>
+<meta name="description" content="Linda Nails & Spa, Brühl 63 in Leipzig Zentrum: Nagelpflege & Nageldesign, Spa-Pediküre, traditionelle Thai-Massage, Wimpernlifting und Augenbrauen. Termin per WhatsApp oder Telefon: 0162 6868869.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sage:#5c7261; --sage-deep:#31473a; --sage-soft:#e7ede4; --cream:#faf7f1;
+  --sand:#efe6d8; --clay:#b98a63; --ink:#2c332e; --muted:#6b756c; --line:#ddd5c6;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:'Jost',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;font-weight:300;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.12}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.72rem;font-weight:500;color:var(--clay)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--sage-deep);color:#fff;padding:.95rem 1.9rem;border-radius:999px;font-size:.92rem;letter-spacing:.08em;text-transform:uppercase;font-weight:500;transition:transform .35s ease,background .35s ease;border:1px solid var(--sage-deep);cursor:pointer}
+.btn:hover{background:var(--sage);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--sage-deep)}
+.btn.ghost:hover{background:var(--sage-soft)}
+/* floating pill nav (Mindfull-style calm header, no sticky bar) */
+.nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:60;width:min(1180px,94%);display:flex;align-items:center;justify-content:space-between;gap:1rem;background:rgba(250,247,241,.86);backdrop-filter:blur(14px);border:1px solid rgba(221,213,198,.8);border-radius:999px;padding:.55rem .65rem .55rem 1.5rem;box-shadow:0 12px 34px rgba(49,71,58,.10)}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.logo em{font-style:italic;color:var(--sage)}
+.logo small{display:block;font-family:'Jost',sans-serif;font-size:.58rem;letter-spacing:.42em;text-transform:uppercase;color:var(--muted);margin-top:-4px}
+.nav nav{display:flex;gap:1.7rem;font-size:.86rem;letter-spacing:.12em;text-transform:uppercase}
+.nav nav a{position:relative;padding:.2rem 0}
+.nav nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--clay);transition:width .35s ease}
+.nav nav a:hover::after{width:100%}
+.nav .btn{padding:.65rem 1.4rem;font-size:.8rem}
+/* hero */
+.hero{position:relative;padding:9.5rem 0 5.5rem;overflow:hidden}
+.blob{position:absolute;width:640px;height:640px;right:-140px;top:-160px;background:radial-gradient(circle at 35% 35%,#dfe8d8,#c3d2bd 60%,#aec3a8);opacity:.55;animation:breathe 11s ease-in-out infinite;z-index:0}
+.blob.b2{width:420px;height:420px;left:-180px;top:auto;bottom:-220px;background:radial-gradient(circle at 40% 40%,#f3e7d3,#e6d3b4);animation-duration:14s}
+@keyframes breathe{0%,100%{border-radius:58% 42% 55% 45%/52% 58% 42% 48%;transform:scale(1) rotate(0deg)}50%{border-radius:45% 55% 42% 58%/58% 44% 56% 42%;transform:scale(1.07) rotate(4deg)}}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:4rem;align-items:center}
+.hero h1{font-size:clamp(3rem,6.4vw,5.4rem);margin:1.1rem 0 1.3rem}
+.hero h1 em{font-style:italic;color:var(--sage)}
+.hero p.lead{font-size:1.14rem;color:var(--muted);max-width:32rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.4rem 2rem;margin-top:2.8rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.hero-meta b{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:600;display:block;line-height:1}
+.hero-meta span{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.arch-wrap{position:relative;justify-self:center;width:min(440px,100%)}
+.arch{border-radius:999px 999px 26px 26px;overflow:hidden;aspect-ratio:4/5.1;box-shadow:0 34px 70px rgba(49,71,58,.22);background:linear-gradient(160deg,#c3d2bd,#8fa58c)}
+.arch img{width:100%;height:100%;object-fit:cover;animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1.02) translateY(0)}to{transform:scale(1.13) translateY(-14px)}}
+.arch-ring{position:absolute;inset:-18px;border:1px solid var(--clay);border-radius:999px 999px 34px 34px;opacity:.45;pointer-events:none}
+.side-label{position:absolute;left:-3.4rem;top:50%;transform:rotate(-90deg) translateX(50%);transform-origin:left;letter-spacing:.5em;text-transform:uppercase;font-size:.68rem;color:var(--muted);white-space:nowrap}
+.badge-rot{position:absolute;right:-34px;bottom:38px;width:128px;height:128px}
+.badge-rot svg{width:100%;height:100%;animation:spin 22s linear infinite}
+.badge-rot text{font-size:10.5px;letter-spacing:3.2px;text-transform:uppercase;fill:var(--sage-deep);font-family:'Jost',sans-serif}
+.badge-rot .core{position:absolute;inset:0;display:grid;place-items:center;font-size:1.5rem;color:var(--clay)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.figcap{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center;margin-top:1rem}
+/* marquee */
+.marquee{background:var(--sage-deep);color:#e9efe6;overflow:hidden;padding:.95rem 0}
+.marquee-track{display:flex;gap:3.5rem;width:max-content;animation:slide 36s linear infinite;font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-style:italic;white-space:nowrap}
+.marquee-track span::after{content:"✿";margin-left:3.5rem;font-style:normal;color:var(--clay);font-size:.9rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:6.5rem 0}
+.sec-head{max-width:44rem;margin:0 auto 3.6rem;text-align:center}
+.sec-head h2{font-size:clamp(2.3rem,4.4vw,3.4rem);margin:.9rem 0 1rem}
+.sec-head h2 em{font-style:italic;color:var(--sage)}
+.sec-head p{color:var(--muted)}
+.leaf{width:54px;height:1px;background:var(--clay);margin:1.4rem auto 0;position:relative}
+.leaf::before{content:"❧";position:absolute;left:50%;top:-13px;transform:translateX(-50%);background:var(--cream);padding:0 .6rem;color:var(--clay);animation:sway 5s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:translateX(-50%) rotate(-5deg)}50%{transform:translateX(-50%) rotate(5deg)}}
+/* about / ritual */
+.about-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:4.5rem;align-items:center}
+.about-imgs{position:relative}
+.about-imgs .main{border-radius:26px;aspect-ratio:4/4.6;object-fit:cover;width:82%;box-shadow:0 26px 54px rgba(49,71,58,.18);background:linear-gradient(150deg,#e7ede4,#c3d2bd)}
+.about-imgs .small{position:absolute;right:0;bottom:-34px;width:52%;aspect-ratio:1/1.15;object-fit:cover;border-radius:999px 999px 20px 20px;border:8px solid var(--cream);box-shadow:0 22px 44px rgba(49,71,58,.2);background:linear-gradient(150deg,#efe6d8,#d9c3a5)}
+.about-copy h2{font-size:clamp(2.2rem,4vw,3.2rem);margin:.9rem 0 1.2rem}
+.about-copy h2 em{font-style:italic;color:var(--sage)}
+.about-copy p{color:var(--muted);margin-bottom:1.1rem}
+.ritual-list{list-style:none;margin-top:1.8rem;display:grid;gap:1rem}
+.ritual-list li{display:flex;gap:1rem;align-items:flex-start}
+.ritual-list .n{flex:0 0 42px;height:42px;border:1px solid var(--clay);border-radius:50%;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--clay);font-size:1.05rem}
+.ritual-list b{font-weight:500;display:block}
+.ritual-list span{color:var(--muted);font-size:.95rem}
+/* treatment worlds */
+.worlds{background:linear-gradient(180deg,var(--cream),var(--sage-soft) 18%,var(--sage-soft) 82%,var(--cream))}
+.world{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;padding:3.2rem 0;border-bottom:1px solid rgba(92,114,97,.22)}
+.world:last-child{border-bottom:none}
+.world:nth-child(even) .world-img{order:2}
+.world-img{position:relative;border-radius:999px 999px 24px 24px;overflow:hidden;aspect-ratio:4/3.4;box-shadow:0 26px 54px rgba(49,71,58,.18);background:linear-gradient(150deg,#c3d2bd,#8fa58c)}
+.world:nth-child(even) .world-img{border-radius:24px 24px 999px 999px}
+.world-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.world:hover .world-img img{transform:scale(1.07)}
+.world-img figcaption{position:absolute;left:14px;bottom:12px;background:rgba(250,247,241,.88);padding:.25rem .8rem;border-radius:999px;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage-deep)}
+.world .num{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.3rem;color:var(--clay)}
+.world h3{font-size:clamp(2rem,3.6vw,2.9rem);margin:.5rem 0 1rem}
+.world p{color:var(--muted);max-width:30rem}
+.world ul{list-style:none;margin:1.4rem 0 1.8rem;display:grid;gap:.55rem}
+.world li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dotted #b9c4b4;padding-bottom:.45rem;font-size:.98rem}
+.world li b{font-weight:500;color:var(--sage-deep);white-space:nowrap}
+.link-arrow{letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;font-weight:500;color:var(--sage-deep);border-bottom:1px solid var(--clay);padding-bottom:.25rem}
+.link-arrow:hover{color:var(--clay)}
+/* price menu */
+.menu-panel{background:var(--sage-deep);color:#eef2ea;border-radius:36px;padding:4.2rem clamp(1.6rem,5vw,4.5rem);position:relative;overflow:hidden}
+.menu-panel::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;border:1px solid rgba(233,239,230,.16);right:-180px;top:-220px}
+.menu-panel::after{content:"";position:absolute;width:340px;height:340px;border-radius:50%;border:1px solid rgba(233,239,230,.12);right:-90px;top:-130px}
+.menu-panel .sec-head h2{color:#fff}
+.menu-panel .sec-head h2 em{color:#cfdcC6}
+.menu-panel .sec-head p{color:#bcc9b8}
+.menu-panel .leaf::before{background:var(--sage-deep)}
+.menu-grid{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:3rem}
+.menu-col h3{font-size:1.75rem;font-style:italic;margin-bottom:1.5rem;color:#e4d9c4}
+.menu-col ul{list-style:none;display:grid;gap:1.05rem}
+.menu-col li{display:flex;align-items:baseline;gap:.6rem}
+.menu-col .dots{flex:1;border-bottom:1px dotted rgba(233,239,230,.4);transform:translateY(-4px)}
+.menu-col .price{font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:600;white-space:nowrap}
+.menu-col small{display:block;color:#a9bba4;font-size:.82rem}
+.menu-note{position:relative;z-index:1;text-align:center;margin-top:3rem;color:#bcc9b8;font-size:.92rem}
+/* booking ritual */
+.book-card{position:relative;max-width:860px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:32px;padding:3.4rem clamp(1.6rem,5vw,4rem);box-shadow:0 30px 70px rgba(49,71,58,.12);overflow:hidden}
+.ripple{position:absolute;border:1px solid rgba(185,138,99,.5);border-radius:50%;pointer-events:none;animation:ripple 6s ease-out infinite}
+.ripple.r1{width:120px;height:120px;right:-40px;top:-40px}
+.ripple.r2{width:120px;height:120px;right:-40px;top:-40px;animation-delay:2s}
+.ripple.r3{width:120px;height:120px;right:-40px;top:-40px;animation-delay:4s}
+@keyframes ripple{0%{transform:scale(.4);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+.book-card h2{font-size:clamp(2.1rem,4vw,3rem);text-align:center}
+.book-card h2 em{font-style:italic;color:var(--sage)}
+.book-card>p{text-align:center;color:var(--muted);max-width:34rem;margin:1rem auto 2.4rem}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.field{display:grid;gap:.45rem}
+.field.full{grid-column:1/-1}
+.field label{font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.field select,.field input,.field textarea{font-family:'Jost',sans-serif;font-size:1rem;font-weight:300;padding:.9rem 1.1rem;border:1px solid var(--line);border-radius:16px;background:var(--cream);color:var(--ink);width:100%}
+.field select:focus,.field input:focus,.field textarea:focus{outline:2px solid var(--sage);outline-offset:1px}
+.book-actions{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:2.2rem}
+.book-alt{text-align:center;margin-top:1.4rem;color:var(--muted);font-size:.95rem}
+.book-alt a{color:var(--sage-deep);font-weight:500;border-bottom:1px solid var(--clay)}
+/* testimonials */
+.testi{text-align:center;max-width:820px;margin:0 auto}
+.testi .stars{color:var(--clay);letter-spacing:.4em;font-size:1.05rem}
+.quote-box{position:relative;min-height:230px;display:grid;place-items:center;padding:1rem 0}
+.quote{position:absolute;inset:0;display:grid;place-content:center;opacity:0;transform:translateY(14px);transition:opacity .9s ease,transform .9s ease;pointer-events:none}
+.quote.active{opacity:1;transform:none;pointer-events:auto;position:relative}
+.quote p{font-family:'Cormorant Garamond',serif;font-size:clamp(1.55rem,3.2vw,2.2rem);font-style:italic;line-height:1.35}
+.quote cite{display:block;margin-top:1.3rem;font-style:normal;font-family:'Jost',sans-serif;font-size:.82rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.dots-nav{display:flex;gap:.6rem;justify-content:center;margin-top:1.6rem}
+.dots-nav button{width:10px;height:10px;border-radius:50%;border:1px solid var(--sage);background:transparent;cursor:pointer;padding:0;transition:background .3s,transform .3s}
+.dots-nav button.active{background:var(--sage);transform:scale(1.25)}
+/* faq */
+.faq{max-width:820px;margin:0 auto;display:grid;gap:.9rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.3rem 1.7rem}
+.faq summary{cursor:pointer;font-family:'Cormorant Garamond',serif;font-size:1.35rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--clay);font-size:1.5rem;transition:transform .35s ease}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--muted);margin-top:.8rem}
+/* visit / footer */
+.visit{background:var(--sand);border-radius:36px;padding:4rem clamp(1.6rem,5vw,4.5rem);display:grid;grid-template-columns:1.1fr .9fr;gap:3.5rem;align-items:center}
+.visit h2{font-size:clamp(2.2rem,4vw,3.2rem);margin:.8rem 0 1rem}
+.visit h2 em{font-style:italic;color:var(--sage)}
+.visit p{color:var(--muted)}
+.visit .addr{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:600;margin:1.4rem 0 .3rem}
+.hours-badge{justify-self:center;width:min(320px,100%);aspect-ratio:1;border:1px solid var(--clay);border-radius:50%;display:grid;place-content:center;text-align:center;padding:2rem;background:rgba(250,247,241,.65);position:relative}
+.hours-badge::before{content:"";position:absolute;inset:12px;border:1px dashed rgba(185,138,99,.55);border-radius:50%;animation:spin 46s linear infinite}
+.hours-badge h3{font-size:1.6rem;font-style:italic;margin-bottom:.8rem}
+.hours-badge p{font-size:.98rem;color:var(--ink)}
+.hours-badge small{color:var(--muted);display:block;margin-top:.7rem;font-size:.8rem}
+footer{padding:3.2rem 0 7.5rem;text-align:center;color:var(--muted);font-size:.92rem}
+footer .logo{color:var(--ink)}
+footer nav{display:flex;gap:1.8rem;justify-content:center;margin:1.4rem 0;flex-wrap:wrap;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.demo-note{max-width:620px;margin:1.6rem auto 0;font-size:.82rem;border:1px dashed var(--line);border-radius:16px;padding:1rem 1.3rem;background:#fff}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;display:inline-flex;align-items:center;gap:.6rem;background:#25d366;color:#fff;font-weight:500;padding:.9rem 1.5rem;border-radius:999px;box-shadow:0 16px 36px rgba(37,211,102,.4);transition:transform .3s ease}
+.wa-float:hover{transform:translateY(-3px)}
+/* reveal: visible by default, enhanced when JS adds .js */
+.js .reveal{opacity:0;transform:translateY(26px);filter:blur(6px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1),filter 1s ease}
+.js .reveal.in{opacity:1;transform:none;filter:none}
+@media(max-width:900px){
+  .nav nav{display:none}
+  .hero{padding-top:8rem}
+  .hero-grid,.about-grid,.world,.visit{grid-template-columns:1fr;gap:3rem}
+  .world:nth-child(even) .world-img{order:0}
+  .menu-grid{grid-template-columns:1fr;gap:2.6rem}
+  .form-grid{grid-template-columns:1fr}
+  .side-label{display:none}
+  .badge-rot{right:2px;width:104px;height:104px}
+  section{padding:4.5rem 0}
+  .about-imgs .small{bottom:-20px}
+  .quote-box{min-height:280px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;filter:none}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#start">Linda <em>Nails &amp; Spa</em><small>Leipzig · Zentrum</small></a>
+  <nav>
+    <a href="#salon">Salon</a><a href="#behandlungen">Behandlungen</a><a href="#preise">Preise</a><a href="#stimmen">Stimmen</a><a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="btn" href="#termin">Termin</a>
+</header>
+
+<main id="start">
+<!-- HERO -->
+<div class="hero">
+  <div class="blob"></div><div class="blob b2"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Nägel · Spa · Thai-Massage — Brühl 63, Leipzig</p>
+      <h1>Ruhe für die Hände.<br><em>Leichtigkeit</em> für den ganzen Körper.</h1>
+      <p class="lead">Mitten im Leipziger Zentrum verbindet Linda Nails &amp; Spa präzise Nagelpflege und Nageldesign mit wohltuender Thai-Massage, Kosmetik und Wimpernlifting — ein kleiner Ort zum Durchatmen, nur wenige Schritte von der Haltestelle Goethestraße.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#termin">Termin anfragen</a>
+        <a class="btn ghost" href="#behandlungen">Behandlungen entdecken</a>
+      </div>
+      <div class="hero-meta">
+        <div><b>4,6 ★</b><span>109 Kundenbewertungen</span></div>
+        <div><b>8+ Jahre</b><span>Berufserfahrung</span></div>
+        <div><b>Mo–Sa</b><span>geöffnet · auch ohne Termin</span></div>
+      </div>
+    </div>
+    <div class="arch-wrap">
+      <span class="side-label">Linda Nails &amp; Spa — Leipzig Zentrum</span>
+      <div class="arch-ring"></div>
+      <figure class="arch">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=1000&auto=format&fit=crop" alt="Stilbeispiel: gepflegte Nägel bei der Maniküre" loading="eager">
+      </figure>
+      <div class="badge-rot" aria-hidden="true">
+        <svg viewBox="0 0 128 128"><defs><path id="circ" d="M64,64 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs>
+        <text><textPath href="#circ">Linda Nails &amp; Spa · Leipzig · Brühl 63 · </textPath></text></svg>
+        <span class="core">✿</span>
+      </div>
+      <p class="figcap">Stilbeispiel — echte Fotos folgen</p>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee">
+  <span>Maniküre &amp; Shellac</span><span>Spa-Pediküre</span><span>Traditionelle Thai-Massage</span><span>Wimpernlifting</span><span>Nageldesign</span><span>Augenbrauen färben &amp; zupfen</span><span>Thai-Öl Massage</span><span>UV-Gel Modellage</span>
+</div></div>
+
+<!-- ABOUT -->
+<section id="salon">
+  <div class="wrap about-grid">
+    <div class="about-imgs reveal">
+      <img class="main" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=1000&auto=format&fit=crop" alt="Stilbeispiel: ruhige Spa-Atmosphäre mit Massage" loading="lazy">
+      <img class="small" src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?q=80&w=700&auto=format&fit=crop" alt="Stilbeispiel: Nageldesign in zarten Farben" loading="lazy">
+      <p class="figcap" style="text-align:left;margin-top:3rem;max-width:46%">Stilbeispiele — echte Salonfotos folgen</p>
+    </div>
+    <div class="about-copy reveal">
+      <p class="eyebrow">Willkommen bei Linda</p>
+      <h2>Ein Salon, <em>vier kleine Auszeiten</em> — an einem Ort.</h2>
+      <p>Ob gepflegte Nägel für den Alltag, eine Spa-Pediküre mit Fußmassage oder eine traditionelle Thai-Massage nach einem langen Tag: Bei uns im Zentrum von Leipzig finden Sie alles unter einem Dach. Unser Team bringt über acht Jahre Erfahrung in Nagelpflege, Nageldesign und Kosmetik mit.</p>
+      <p>Sie sind auch ohne Termin herzlich willkommen — noch schneller geht es mit einer kurzen Nachricht per WhatsApp oder einem Anruf.</p>
+      <ul class="ritual-list">
+        <li><span class="n">1</span><div><b>Ankommen &amp; beraten lassen</b><span>Wir schauen uns Ihre Nägel in Ruhe an und empfehlen, was wirklich zu Ihnen passt.</span></div></li>
+        <li><span class="n">2</span><div><b>Behandlung genießen</b><span>Von der UV-Gel Modellage mit Design bis zur Thai-Massage — sorgfältig und ohne Hektik.</span></div></li>
+        <li><span class="n">3</span><div><b>Entspannt weitergehen</b><span>Gepflegte Hände, leichte Füße, klarer Kopf — mitten in der Stadt, in wenigen Minuten überall.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- TREATMENT WORLDS -->
+<section class="worlds" id="behandlungen">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Behandlungen</p>
+      <h2>Vier Wege, <em>sich gut zu fühlen</em></h2>
+      <p>Von der Nagelmodellage bis zur Thai-Massage — wählen Sie, wonach Ihnen heute ist. Alle Preise finden Sie weiter unten in unserer Preisliste.</p>
+      <div class="leaf"></div>
+    </div>
+
+    <article class="world reveal">
+      <figure class="world-img"><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?q=80&w=1000&auto=format&fit=crop" alt="Stilbeispiel: Maniküre mit zartem Nageldesign" loading="lazy"><figcaption>Stilbeispiel</figcaption></figure>
+      <div>
+        <span class="num">— I</span>
+        <h3>Nägel &amp; Design</h3>
+        <p>UV-Gel Modellage mit Design ist unsere Spezialität: neues Set, Auffüllen oder Maniküre mit Shellac — dazu Nageldesign nach Ihren Wünschen, vom dezenten French bis zum feinen Detail.</p>
+        <ul>
+          <li>Maniküre mit Shellac · 40 Min. <b>ab 32 €</b></li>
+          <li>Nagelmodellage, neues Set mit Gel <b>ab 45 €</b></li>
+          <li>Auffüllen mit Gel · ca. 1 Std. <b>ab 40 €</b></li>
+          <li>Nagel Design <b>ab 0,50 €</b></li>
+        </ul>
+        <a class="link-arrow" href="#termin" data-service="Maniküre mit Shellac">Termin für Nägel →</a>
+      </div>
+    </article>
+
+    <article class="world reveal">
+      <figure class="world-img"><img src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?q=80&w=1000&auto=format&fit=crop" alt="Stilbeispiel: Spa-Pediküre und Fußpflege" loading="lazy"><figcaption>Stilbeispiel</figcaption></figure>
+      <div>
+        <span class="num">— II</span>
+        <h3>Spa-Pediküre &amp; Fußpflege</h3>
+        <p>Gepflegte Füße und ein Moment Ruhe: Unsere Pediküre — auf Wunsch mit Shellac und Fußmassage — wird von Kundinnen als „pure Entspannung“ beschrieben.</p>
+        <ul>
+          <li>Pediküre · 30 Min. bis 1 Std. <b>ab 25 €</b></li>
+          <li>Pediküre mit Shellac · 1 Std. <b>ab 45 €</b></li>
+          <li>Shellac entfernen <b>ab 6 €</b></li>
+        </ul>
+        <a class="link-arrow" href="#termin" data-service="Pediküre mit Shellac">Termin für Pediküre →</a>
+      </div>
+    </article>
+
+    <article class="world reveal">
+      <figure class="world-img"><img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?q=80&w=1000&auto=format&fit=crop" alt="Stilbeispiel: wohltuende Thai-Massage" loading="lazy"><figcaption>Stilbeispiel</figcaption></figure>
+      <div>
+        <span class="num">— III</span>
+        <h3>Thai-Massage</h3>
+        <p>Traditionelle Thai-Massage, Thai-Öl Massage oder gezielt für Rücken und Füße: Lösen Sie Verspannungen und tanken Sie neue Energie — mitten in der Leipziger Innenstadt.</p>
+        <ul>
+          <li>Traditionelle Thai Massage · 1–1,5 Std. <b>ab 60 €</b></li>
+          <li>Thai-Öl Massage · 1–1,5 Std. <b>ab 60 €</b></li>
+          <li>Thai Rückenmassage · 30 Min.–1 Std. <b>ab 35 €</b></li>
+          <li>Thai Fußreflexzonenmassage <b>ab 40 €</b></li>
+        </ul>
+        <a class="link-arrow" href="#termin" data-service="Traditionelle Thai Massage">Termin für Massage →</a>
+      </div>
+    </article>
+
+    <article class="world reveal">
+      <figure class="world-img"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?q=80&w=1000&auto=format&fit=crop" alt="Stilbeispiel: Wimpern- und Augenbrauenbehandlung" loading="lazy"><figcaption>Stilbeispiel</figcaption></figure>
+      <div>
+        <span class="num">— IV</span>
+        <h3>Wimpern, Brauen &amp; Kosmetik</h3>
+        <p>Ein wacher Blick ohne viel Aufwand: Wimpernlifting (Wimpernwelle), Wimpern färben und Augenbrauen färben &amp; zupfen — dazu Kosmetikbehandlungen für Ihr Gesicht.</p>
+        <ul>
+          <li>Wimpernlifting · 1 Std. <b>40 €</b></li>
+          <li>Augenbrauen färben &amp; zupfen · 20 Min. <b>20 €</b></li>
+          <li>Augenbrauen färben · 15 Min. <b>15 €</b></li>
+          <li>Wimpern färben · 15 Min. <b>15 €</b></li>
+        </ul>
+        <a class="link-arrow" href="#termin" data-service="Wimpernlifting">Termin für Wimpern &amp; Brauen →</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- PRICE MENU -->
+<section id="preise" style="padding-top:2rem">
+  <div class="wrap">
+    <div class="menu-panel reveal">
+      <div class="sec-head">
+        <p class="eyebrow" style="color:#d8c3a5">Preisliste</p>
+        <h2>Unsere <em>kleine Speisekarte</em> der Ruhe</h2>
+        <p>Transparente Preise, keine Überraschungen. „Ab“-Preise richten sich nach Aufwand und Design — wir sagen Ihnen vorher ehrlich, was es kostet.</p>
+        <div class="leaf"></div>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-col">
+          <h3>Nägel &amp; Füße</h3>
+          <ul>
+            <li><span>Maniküre mit Shellac<small>40 Minuten</small></span><span class="dots"></span><span class="price">ab 32 €</span></li>
+            <li><span>Nagelmodellage — neues Set mit Gel</span><span class="dots"></span><span class="price">ab 45 €</span></li>
+            <li><span>Nagelmodellage — Auffüllen mit Gel<small>ca. 1 Stunde</small></span><span class="dots"></span><span class="price">ab 40 €</span></li>
+            <li><span>Pediküre<small>30 Minuten bis 1 Stunde</small></span><span class="dots"></span><span class="price">ab 25 €</span></li>
+            <li><span>Pediküre mit Shellac<small>1 Stunde</small></span><span class="dots"></span><span class="price">ab 45 €</span></li>
+            <li><span>Nagel Design</span><span class="dots"></span><span class="price">ab 0,50 €</span></li>
+            <li><span>Shellac entfernen</span><span class="dots"></span><span class="price">ab 6 €</span></li>
+          </ul>
+        </div>
+        <div class="menu-col">
+          <h3>Thai-Massage</h3>
+          <ul>
+            <li><span>Traditionelle Thai Massage<small>1 bis 1,5 Stunden</small></span><span class="dots"></span><span class="price">ab 60 €</span></li>
+            <li><span>Thai-Öl Massage<small>1 bis 1,5 Stunden</small></span><span class="dots"></span><span class="price">ab 60 €</span></li>
+            <li><span>Thai Rückenmassage<small>30 Minuten bis 1 Stunde</small></span><span class="dots"></span><span class="price">ab 35 €</span></li>
+            <li><span>Thai Fußreflexzonenmassage<small>30 Minuten bis 1 Stunde</small></span><span class="dots"></span><span class="price">ab 40 €</span></li>
+            <li><span>Fußreflexmassage<small>25 bis 45 Minuten</small></span><span class="dots"></span><span class="price">ab 25 €</span></li>
+          </ul>
+        </div>
+        <div class="menu-col">
+          <h3>Wimpern &amp; Brauen</h3>
+          <ul>
+            <li><span>Wimpernlifting / Wimpernwelle<small>1 Stunde</small></span><span class="dots"></span><span class="price">40 €</span></li>
+            <li><span>Augenbrauen färben &amp; zupfen<small>20 Minuten</small></span><span class="dots"></span><span class="price">20 €</span></li>
+            <li><span>Augenbrauen färben<small>15 Minuten</small></span><span class="dots"></span><span class="price">15 €</span></li>
+            <li><span>Wimpern färben<small>15 Minuten</small></span><span class="dots"></span><span class="price">15 €</span></li>
+            <li><span>Kosmetik &amp; Gesicht<small>nach Beratung</small></span><span class="dots"></span><span class="price">auf Anfrage</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="menu-note">Auch für Herren: Maniküre und Pediküre sind bei uns selbstverständlich möglich. Fragen Sie einfach kurz nach.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="termin" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="book-card reveal">
+      <span class="ripple r1"></span><span class="ripple r2"></span><span class="ripple r3"></span>
+      <p class="eyebrow" style="text-align:center">Termin anfragen</p>
+      <h2>Ihre Auszeit beginnt <em>mit einer Nachricht</em></h2>
+      <p>Wählen Sie Behandlung und Wunschzeit — wir öffnen WhatsApp mit einer vorbereiteten Nachricht. Sie müssen nur noch auf Senden tippen. Wir melden uns mit einer Bestätigung.</p>
+      <form id="bookForm">
+        <div class="form-grid">
+          <div class="field full">
+            <label for="service">Behandlung</label>
+            <select id="service" required>
+              <option>Maniküre mit Shellac</option>
+              <option>Pediküre</option>
+              <option>Pediküre mit Shellac</option>
+              <option>Nagelmodellage — neues Set mit Gel</option>
+              <option>Nagelmodellage — Auffüllen mit Gel</option>
+              <option>Traditionelle Thai Massage</option>
+              <option>Thai-Öl Massage</option>
+              <option>Thai Rückenmassage</option>
+              <option>Thai Fußreflexzonenmassage</option>
+              <option>Wimpernlifting</option>
+              <option>Augenbrauen färben &amp; zupfen</option>
+              <option>Augenbrauen färben</option>
+              <option>Wimpern färben</option>
+              <option>Kosmetik / Gesicht</option>
+              <option>Etwas anderes / Beratung</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="day">Wunschtag</label>
+            <input type="date" id="day">
+          </div>
+          <div class="field">
+            <label for="time">Wunschzeit</label>
+            <select id="time">
+              <option>vormittags</option><option>mittags</option><option>nachmittags</option><option>abends</option>
+              <option>09:00 Uhr</option><option>10:00 Uhr</option><option>11:00 Uhr</option><option>12:00 Uhr</option>
+              <option>13:00 Uhr</option><option>14:00 Uhr</option><option>15:00 Uhr</option><option>16:00 Uhr</option><option>17:00 Uhr</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="name">Ihr Name (optional)</label>
+            <input type="text" id="name" placeholder="z. B. Anna M." autocomplete="name">
+          </div>
+          <div class="field full">
+            <label for="note">Nachricht (optional)</label>
+            <textarea id="note" rows="2" placeholder="z. B. Design-Wunsch, Shellac entfernen, zu zweit kommen …"></textarea>
+          </div>
+        </div>
+        <div class="book-actions">
+          <button type="submit" class="btn">Per WhatsApp anfragen</button>
+          <a class="btn ghost" href="tel:+491626868869">Anrufen: 0162 6868869</a>
+        </div>
+      </form>
+      <p class="book-alt">Lieber per E-Mail? <a href="mailto:truonglinda727@gmail.com">truonglinda727@gmail.com</a> · Auch ohne Termin sind Sie herzlich willkommen.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="stimmen" style="padding-top:1rem">
+  <div class="wrap testi reveal">
+    <p class="eyebrow">Kundenstimmen</p>
+    <div class="sec-head" style="margin-bottom:1rem">
+      <h2>4,6 von 5 Sternen — <em>aus 109 Bewertungen</em></h2>
+      <div class="leaf"></div>
+    </div>
+    <p class="stars" aria-label="4,6 von 5 Sternen">★★★★★</p>
+    <div class="quote-box" id="quoteBox">
+      <blockquote class="quote active"><p>„Die Nagelmodellage ist wunderschön geworden und die Spa-Pediküre mit Fußmassage war pure Entspannung. Ich konnte vollkommen abschalten.“</p><cite>Sarah · Nägel auffüllen &amp; Spa-Pediküre</cite></blockquote>
+      <blockquote class="quote"><p>„Zwei sehr nette Damen. Die Nägel sind genau nach meinem Geschmack und halten auch sehr gut.“</p><cite>Sarah · Nägel auffüllen</cite></blockquote>
+      <blockquote class="quote"><p>„Tolle Atmosphäre, sauber &amp; nettes Personal.“</p><cite>Doreen · Thai-Massage</cite></blockquote>
+      <blockquote class="quote"><p>„Ich komme immer gern zu Linda. Die Massage ist effizient und sehr wohltuend — ich kann mich da gut entspannen.“</p><cite>Kundin · Schulter-, Rücken- &amp; Nackenmassage</cite></blockquote>
+    </div>
+    <div class="dots-nav" id="dotsNav" role="tablist" aria-label="Bewertungen wechseln"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding-top:1rem">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Gut zu wissen</p>
+      <h2>Häufige <em>Fragen</em></h2>
+      <div class="leaf"></div>
+    </div>
+    <div class="faq reveal">
+      <details><summary>Kann ich auch ohne Termin kommen?</summary><p>Ja, Sie sind auch ohne Termin herzlich willkommen. Wenn es zu einer bestimmten Zeit sein soll, schreiben Sie uns am besten kurz per WhatsApp oder rufen Sie an — dann halten wir Ihren Platz frei.</p></details>
+      <details><summary>Wie finde ich den Salon?</summary><p>Wir sind im Zentrum von Leipzig: Brühl 63, 04109 Leipzig. Die Bushaltestelle Goethestraße ist nur wenige Schritte entfernt — von dort sind es etwa fünf Gehminuten zu uns.</p></details>
+      <details><summary>Was kostet ein Nageldesign?</summary><p>Einfache Designs beginnen bei 0,50 €. Der genaue Preis hängt vom Aufwand ab — zeigen Sie uns gern ein Foto von Ihrer Idee, wir sagen Ihnen vorher ehrlich, was es kostet.</p></details>
+      <details><summary>Bieten Sie auch Behandlungen für Herren an?</summary><p>Ja, Maniküre und Pediküre für Herren gehören fest zu unserem Angebot. Auch eine Massage ist für alle da, die sich eine Pause gönnen möchten.</p></details>
+      <details><summary>Wie lange dauert ein Wimpernlifting?</summary><p>Das Wimpernlifting (Wimpernwelle) dauert etwa eine Stunde und kostet 40 €. Danach wirken Ihre eigenen Wimpern schön geschwungen — ganz ohne Mascara.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section id="kontakt" style="padding-top:1rem">
+  <div class="wrap">
+    <div class="visit reveal">
+      <div>
+        <p class="eyebrow">Besuchen Sie uns</p>
+        <h2>Mitten in Leipzig, <em>nah bei Ihnen</em></h2>
+        <p class="addr">Linda Nails &amp; Spa<br>Brühl 63 · 04109 Leipzig (Zentrum)</p>
+        <p>Wenige Schritte von der Bushaltestelle Goethestraße. Schreiben Sie uns per WhatsApp, rufen Sie an oder kommen Sie einfach vorbei — wir freuen uns auf Sie.</p>
+        <div class="hero-cta">
+          <a class="btn" href="https://wa.me/491626868869?text=Hallo%20Linda%20Nails%20%26%20Spa%2C%20ich%20m%C3%B6chte%20gern%20einen%20Termin%20anfragen." target="_blank" rel="noopener">WhatsApp schreiben</a>
+          <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Linda+Nails+%26+Spa+Br%C3%BChl+63+04109+Leipzig" target="_blank" rel="noopener">Route planen</a>
+        </div>
+        <p style="margin-top:1.4rem">Telefon / WhatsApp: <a href="tel:+491626868869" style="font-weight:500;color:var(--sage-deep)">0162 6868869</a><br>
+        E-Mail: <a href="mailto:truonglinda727@gmail.com" style="font-weight:500;color:var(--sage-deep)">truonglinda727@gmail.com</a></p>
+      </div>
+      <div class="hours-badge">
+        <h3>Öffnungszeiten</h3>
+        <p>Montag bis Samstag<br><strong>9:00 – 18:00 Uhr</strong></p>
+        <p style="margin-top:.5rem">Sonntag geschlossen</p>
+        <small>Zeiten können abweichen —<br>bitte kurz per WhatsApp bestätigen.</small>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#start">Linda <em>Nails &amp; Spa</em></a>
+    <nav><a href="#salon">Salon</a><a href="#behandlungen">Behandlungen</a><a href="#preise">Preise</a><a href="#termin">Termin</a><a href="#kontakt">Kontakt</a></nav>
+    <p>Brühl 63 · 04109 Leipzig · <a href="tel:+491626868869">0162 6868869</a> · <a href="mailto:truonglinda727@gmail.com">truonglinda727@gmail.com</a></p>
+    <p class="demo-note">Dies ist eine unverbindliche Website-Demo, erstellt von Ratan Barmon (Webdesigner), um zu zeigen, wie die eigene Website von Linda Nails &amp; Spa aussehen könnte. Fotos sind als Stilbeispiele gekennzeichnet; Preise und Angaben stammen aus öffentlich zugänglichen Einträgen (Stand Dezember 2026) und können abweichen.</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/491626868869?text=Hallo%20Linda%20Nails%20%26%20Spa%2C%20ich%20m%C3%B6chte%20gern%20einen%20Termin%20anfragen." target="_blank" rel="noopener" aria-label="Per WhatsApp Termin anfragen">✆ WhatsApp · Termin</a>
+
+<script>
+document.documentElement.classList.add('js');
+// marquee duplicate for seamless loop
+var mq=document.getElementById('marquee'); mq.innerHTML+=mq.innerHTML;
+// scroll reveal (content visible without JS)
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+// service preselect from treatment links
+document.querySelectorAll('[data-service]').forEach(function(a){
+  a.addEventListener('click',function(){
+    var sel=document.getElementById('service');
+    for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===a.dataset.service){sel.selectedIndex=i;break;}}
+  });
+});
+// booking -> WhatsApp
+document.getElementById('bookForm').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var service=document.getElementById('service').value;
+  var day=document.getElementById('day').value;
+  var time=document.getElementById('time').value;
+  var name=document.getElementById('name').value.trim();
+  var note=document.getElementById('note').value.trim();
+  var dayText='';
+  if(day){var d=new Date(day+'T12:00:00');dayText=' am '+d.toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long',year:'numeric'});}
+  var msg='Hallo Linda Nails & Spa, ich möchte gern einen Termin anfragen: '+service+dayText+', '+time+'.';
+  if(name)msg+=' Mein Name ist '+name+'.';
+  if(note)msg+=' '+note;
+  msg+=' Ist das möglich? Vielen Dank!';
+  window.open('https://wa.me/491626868869?text='+encodeURIComponent(msg),'_blank');
+});
+// testimonials carousel
+var quotes=document.querySelectorAll('.quote'),dotsBox=document.getElementById('dotsNav'),cur=0,timer;
+quotes.forEach(function(_,i){
+  var b=document.createElement('button');
+  b.setAttribute('aria-label','Bewertung '+(i+1)+' anzeigen');
+  if(i===0)b.classList.add('active');
+  b.addEventListener('click',function(){show(i);restart();});
+  dotsBox.appendChild(b);
+});
+var dots=dotsBox.children;
+function show(i){
+  quotes[cur].classList.remove('active');dots[cur].classList.remove('active');
+  cur=i;quotes[cur].classList.add('active');dots[cur].classList.add('active');
+}
+function restart(){clearInterval(timer);timer=setInterval(function(){show((cur+1)%quotes.length);},5200);}
+restart();
+</script>
+</body>
+</html>
