@@ -189,7 +189,84 @@ footer p{margin-top:8px}
   .gallery-grid{grid-template-columns:1fr}
   .hero{padding-top:36px}
 }
+
+/* animation layer: beauty-by-basak */
+/* Beauty by Basak motion: warm side entrances, soft lifts and a gentle heartbeat */
+html.basak-anim body{overflow-x:clip}
+html.basak-anim .leaf{transform-origin:50% 88%;animation:basak-leaf-sway 5.5s ease-in-out infinite alternate}
+html.basak-anim .wordmark{animation:basak-welcome .95s cubic-bezier(.22,.75,.25,1) both}
+html.basak-anim .tagline{animation:basak-welcome .95s ease .14s both}
+html.basak-anim .hero .eyebrow{animation:basak-from-left .9s cubic-bezier(.22,.75,.25,1) .12s both}
+html.basak-anim .hero h1{animation:basak-from-left 1.05s cubic-bezier(.22,.75,.25,1) .22s both}
+html.basak-anim .hero .lead{animation:basak-from-left 1s ease .38s both}
+html.basak-anim .letter{animation:basak-letter-in 1.05s cubic-bezier(.22,.75,.25,1) .52s both,basak-letter-breathe 7s ease-in-out 1.8s infinite alternate}
+html.basak-anim .rating-row{animation:basak-from-left .9s ease .68s both}
+html.basak-anim .rating-row .stars{display:inline-block;animation:basak-star-glow 3.2s ease-in-out 1.2s infinite alternate}
+html.basak-anim .hero-cta{animation:basak-from-left .9s ease .8s both}
+html.basak-anim .badge-card{animation:basak-from-left .95s cubic-bezier(.22,.75,.25,1) .94s both}
+html.basak-anim .hero .arch{animation:basak-photo-in 1.25s cubic-bezier(.22,.75,.25,1) .3s both,basak-photo-breathe 16s ease-in-out 1.8s infinite alternate;will-change:transform}
+html.basak-anim .hero-photo-note{animation:basak-welcome .9s ease .9s both}
+@keyframes basak-leaf-sway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes basak-welcome{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes basak-from-left{from{opacity:0;transform:translateX(-30px)}to{opacity:1;transform:none}}
+@keyframes basak-letter-in{from{opacity:0;transform:translateY(20px) rotate(-1.2deg)}to{opacity:1;transform:rotate(-.35deg)}}
+@keyframes basak-letter-breathe{from{transform:rotate(-.35deg) translateY(0)}to{transform:rotate(.25deg) translateY(-4px)}}
+@keyframes basak-star-glow{from{transform:scale(1);text-shadow:0 0 0 rgba(169,128,62,0)}to{transform:scale(1.045);text-shadow:0 0 13px rgba(169,128,62,.48)}}
+@keyframes basak-photo-in{from{opacity:0;transform:translateX(34px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes basak-photo-breathe{from{transform:scale(1.008)}to{transform:scale(1.045) translateY(-6px)}}
+html.basak-anim .hero-cta .btn:first-child,html.basak-anim .sticky-bar .msg{animation:basak-heartbeat 3.4s ease-in-out 1.6s infinite;transform-origin:center}
+@keyframes basak-heartbeat{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(192,122,82,.28)}7%{transform:scale(1.035);box-shadow:0 0 0 7px rgba(192,122,82,.12)}14%{transform:scale(1)}21%{transform:scale(1.022);box-shadow:0 0 0 10px rgba(192,122,82,0)}32%{transform:scale(1)}}
+html.basak-anim .basak-prep{opacity:0}
+html.basak-anim .basak-prep.basak-left{transform:translateX(-34px)}
+html.basak-anim .basak-prep.basak-right{transform:translateX(34px)}
+html.basak-anim .basak-prep.basak-up{transform:translateY(26px)}
+html.basak-anim .basak-in{opacity:1;transform:none;transition:opacity .9s ease var(--basak-d,0ms),transform .95s cubic-bezier(.22,.75,.25,1) var(--basak-d,0ms),box-shadow .55s ease,border-color .55s ease}
+html.basak-anim .rule{transform:scaleX(0);transform-origin:center;transition:transform 1s cubic-bezier(.22,.75,.25,1) .15s}
+html.basak-anim .basak-in .rule,html.basak-anim .center.basak-in .rule{transform:scaleX(1)}
+html.basak-anim .lrow{border-radius:10px;transition:opacity .8s ease var(--basak-d,0ms),transform .85s cubic-bezier(.22,.75,.25,1) var(--basak-d,0ms),background .4s ease,padding-left .4s ease,padding-right .4s ease}
+html.basak-anim .gallery-grid figure{transition:opacity .9s ease var(--basak-d,0ms),transform .95s cubic-bezier(.22,.75,.25,1) var(--basak-d,0ms),box-shadow .6s ease}
+html.basak-anim .gallery-grid img{transition:transform .9s cubic-bezier(.22,.75,.25,1),filter .9s ease}
+html.basak-anim .gallery-grid figcaption{transition:transform .55s ease,opacity .55s ease}
+html.basak-anim .rev,html.basak-anim .finder,html.basak-anim .book-card,html.basak-anim .ledger{transition:opacity .9s ease var(--basak-d,0ms),transform .95s cubic-bezier(.22,.75,.25,1) var(--basak-d,0ms),box-shadow .6s ease,border-color .6s ease}
+html.basak-anim .tab,html.basak-anim .opt,html.basak-anim .ch{transition:background .32s ease,color .32s ease,border-color .32s ease,transform .38s cubic-bezier(.22,.9,.3,1.25),box-shadow .38s ease}
+html.basak-anim .tab.active,html.basak-anim .opt.sel,html.basak-anim .ch.sel{animation:basak-soft-pop .5s cubic-bezier(.22,.9,.3,1.3)}
+@keyframes basak-soft-pop{0%{transform:scale(.96)}55%{transform:scale(1.045)}100%{transform:scale(1)}}
+html.basak-anim .ledger:not([hidden]){animation:basak-ledger-in .62s cubic-bezier(.22,.75,.25,1) both}
+@keyframes basak-ledger-in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+html.basak-anim .finder-result.show{animation:basak-result-in .68s cubic-bezier(.22,.75,.25,1) both}
+@keyframes basak-result-in{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:none}}
+html.basak-anim .btn{transition:background .35s ease,color .35s ease,border-color .35s ease,transform .4s cubic-bezier(.22,.75,.25,1),box-shadow .4s ease}
+html.basak-anim .faq details{transition:opacity .85s ease var(--basak-d,0ms),transform .9s cubic-bezier(.22,.75,.25,1) var(--basak-d,0ms),border-color .45s ease,box-shadow .45s ease}
+html.basak-anim .faq details[open] p{animation:basak-welcome .5s ease both}
+@media(hover:hover) and (pointer:fine){
+  html.basak-anim .letter:hover{box-shadow:0 18px 42px rgba(47,59,42,.13)}
+  html.basak-anim .badge-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(47,59,42,.11)}
+  html.basak-anim .lrow:hover{background:var(--blush);padding-left:12px;padding-right:12px}
+  html.basak-anim .gallery-grid figure:hover{transform:translateY(-6px);box-shadow:0 20px 42px rgba(47,59,42,.18)}
+  html.basak-anim .gallery-grid figure:hover img{transform:scale(1.055);filter:saturate(1.06)}
+  html.basak-anim .gallery-grid figure:hover figcaption{transform:translateY(-3px)}
+  html.basak-anim .rev:hover{transform:translateY(-6px) rotate(-.25deg);border-color:var(--clay-soft);box-shadow:0 20px 42px rgba(47,59,42,.13)}
+  html.basak-anim .finder:hover,html.basak-anim .book-card:hover{transform:translateY(-4px);box-shadow:0 22px 48px rgba(47,59,42,.13)}
+  html.basak-anim .tab:hover,html.basak-anim .opt:hover,html.basak-anim .ch:hover{transform:translateY(-3px);box-shadow:0 9px 20px rgba(47,59,42,.11)}
+  html.basak-anim .btn:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(47,59,42,.18)}
+  html.basak-anim .faq details:hover{border-color:var(--clay-soft);box-shadow:0 12px 28px rgba(47,59,42,.08)}
+}
+@media(max-width:640px){
+  html.basak-anim .basak-prep.basak-left{transform:translateX(-20px)}
+  html.basak-anim .basak-prep.basak-right{transform:translateX(20px)}
+  html.basak-anim .hero .arch{animation-duration:1.05s,20s}
+  html.basak-anim .letter{animation-duration:.9s,8s}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.basak-anim *,html.basak-anim *::before,html.basak-anim *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html.basak-anim .basak-prep{opacity:1!important;transform:none!important}
+  html.basak-anim .rule{transform:none!important}
+  html.basak-anim .leaf,html.basak-anim .letter,html.basak-anim .hero .arch,html.basak-anim .hero-cta .btn:first-child,html.basak-anim .sticky-bar .msg{animation:none!important;transform:none!important}
+}
+
 </style>
+<script>document.documentElement.classList.add('basak-anim');</script>
 </head>
 <body>
 
@@ -605,6 +682,38 @@ document.getElementById('send-btn').addEventListener('click',function(){
   else { window.location.href='mailto:beautybybasak@gmail.com?subject='+encodeURIComponent('Appointment enquiry — Beauty by Basak')+'&body='+encodeURIComponent(msg); }
 });
 updatePreview();
+</script>
+<script>
+(function(){
+  var root=document.documentElement;
+  if(!root.classList.contains('basak-anim'))return;
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items=Array.prototype.slice.call(document.querySelectorAll('.center,.lrow,.finder,.gallery-grid figure,.rev,.rev-score,#about .wrap,.visit-grid > div,.book-card,.faq details'));
+  function reveal(el){el.classList.remove('basak-prep','basak-left','basak-right','basak-up');el.classList.add('basak-in');}
+  items.forEach(function(el,i){
+    el.style.setProperty('--basak-d',(Math.min(i%5,4)*85)+'ms');
+    var direction=el.matches('.lrow,.rev,.visit-grid > div')?(i%2?'basak-right':'basak-left'):'basak-up';
+    var r=el.getBoundingClientRect();
+    if(reduced||(r.bottom>0&&r.top<window.innerHeight*.95))reveal(el);
+    else{el.classList.add('basak-prep',direction);}
+  });
+  if(!reduced&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){if(entry.isIntersecting){reveal(entry.target);io.unobserve(entry.target);}});
+    },{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+    items.forEach(function(el){if(el.classList.contains('basak-prep'))io.observe(el);});
+    var guard=setInterval(function(){
+      var waiting=false;
+      items.forEach(function(el){
+        if(!el.classList.contains('basak-prep'))return;
+        waiting=true;
+        var r=el.getBoundingClientRect();
+        if(r.bottom>0&&r.top<window.innerHeight)reveal(el);
+      });
+      if(!waiting)clearInterval(guard);
+    },1500);
+  }else{items.forEach(reveal);}
+})();
 </script>
 </body>
 </html>
