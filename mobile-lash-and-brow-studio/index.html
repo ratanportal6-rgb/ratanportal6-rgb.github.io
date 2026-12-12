@@ -1,0 +1,135 @@
+<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Mobile Lash and Brow Studio — Lashes &amp; Brows, Delivered to You | Sydney &amp; Wollongong</title>
+<meta name="description" content="Demo website for The Mobile Lash and Brow Studio: Maz brings keratin Lash Botox lifts, hybrid dye brows and brow lamination to your driveway across Sydney and Wollongong.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,900;1,9..144,600&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#221419;--pink:#f27ba7;--hot:#e84e8a;--blush:#ffe9f2;--cream:#fff8f5;--road:#2b1b22}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Outfit,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+a{color:inherit}img{max-width:100%;display:block}
+.demo{background:var(--ink);color:#ffd7e6;text-align:center;padding:.45rem 1rem;font-size:.85rem}
+header{position:sticky;top:0;z-index:20;background:rgba(255,248,245,.92);backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:.7rem 5vw;border-bottom:2px dashed #f3b8cf}
+.logo{font-family:Fraunces,serif;font-weight:900;font-size:1.05rem;line-height:1.1}.logo span{color:var(--hot)}
+.btn{display:inline-block;margin:.25rem .35rem .25rem 0;background:var(--hot);color:#fff;text-decoration:none;font-weight:800;padding:.75rem 1.3rem;border-radius:999px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);transition:transform .2s}
+.btn:hover{transform:translate(-1px,-1px)} .btn.ghost{background:#fff;color:var(--ink)}
+.hero{padding:3.5rem 5vw 0;overflow:hidden;background:radial-gradient(600px 300px at 85% 10%,#ffd7e6,transparent),var(--cream)}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--hot);font-size:.8rem}
+h1{font-family:Fraunces,serif;font-size:clamp(2.6rem,7vw,5.2rem);line-height:.98;margin:.4rem 0 1rem}
+h1 em{color:var(--hot)} .lead{font-size:1.15rem;max-width:38rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.2rem 0}.chip{background:#fff;border:1.5px solid var(--ink);border-radius:999px;padding:.35rem .8rem;font-weight:700;font-size:.9rem}
+.roadwrap{margin-top:2.5rem;position:relative}
+.road{height:74px;background:var(--road);border-radius:18px 18px 0 0;position:relative;overflow:hidden}
+.road:before{content:"";position:absolute;left:0;right:0;top:50%;border-top:5px dashed #ffd7e6;animation:dash 1.2s linear infinite}
+@keyframes dash{to{transform:translateX(40px)}}
+.van{position:absolute;bottom:14px;left:2%;font-size:2.6rem;animation:drive 9s ease-in-out infinite alternate;filter:drop-shadow(0 4px 0 rgba(0,0,0,.35))}
+@keyframes drive{to{left:calc(94% - 3rem)}}
+.stops{display:flex;justify-content:space-between;background:var(--ink);color:#ffd7e6;padding:.6rem 4vw;font-weight:700;font-size:.9rem;flex-wrap:wrap;gap:.4rem}
+section{padding:3.5rem 5vw;max-width:1200px;margin:auto}
+.route{position:relative;padding-left:2.2rem}.route:before{content:"";position:absolute;left:.55rem;top:0;bottom:0;border-left:4px dashed var(--pink)}
+.stop{position:relative;margin-bottom:3.5rem}.pin{position:absolute;left:-2.35rem;top:.2rem;width:1.5rem;height:1.5rem;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--hot);border:2px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.js .pin{opacity:0}.js .stop.in .pin{animation:drop .55s cubic-bezier(.2,1.6,.4,1) forwards}
+@keyframes drop{from{opacity:0;translate:0 -26px}to{opacity:1;translate:0 0}}
+h2{font-family:Fraunces,serif;font-size:clamp(1.9rem,4.5vw,3rem);margin:.2rem 0 .8rem;line-height:1.05}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.card{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:1.2rem;box-shadow:5px 5px 0 #f3b8cf}
+.card h3{margin:.2rem 0}.price{font-family:Fraunces,serif;font-size:1.7rem;color:var(--hot);font-weight:900}
+figure{margin:0;border-radius:18px;overflow:hidden;border:2px solid var(--ink);background:#fff}figure img{height:260px;width:100%;object-fit:cover}
+figcaption{padding:.6rem .9rem;font-size:.85rem;color:#6b4a57}
+label{display:block;font-weight:700;margin:.7rem 0 .3rem}input,select,textarea{width:100%;padding:.75rem;border:2px solid var(--ink);border-radius:12px;font:inherit;background:#fff}
+.svc{display:flex;gap:.6rem;align-items:center;background:#fff;border:1.5px solid #eec3d3;border-radius:12px;padding:.6rem .8rem;margin:.45rem 0;font-weight:600}
+.svc input{width:auto}.svc b{margin-left:auto;color:var(--hot);white-space:nowrap}
+.total{font-family:Fraunces,serif;font-size:1.6rem;margin:1rem 0}
+.note{font-size:.9rem;color:#6b4a57}.stars{color:var(--hot);letter-spacing:.15em}
+footer{background:var(--ink);color:#ffe9f2;padding:2.5rem 5vw;text-align:center}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.js .pin{opacity:1}}
+.herogrid{display:grid;grid-template-columns:1.25fr .75fr;gap:2rem;align-items:center}.herofig{transform:rotate(2deg);box-shadow:8px 8px 0 #f3b8cf}.herofig img{height:420px}@media(max-width:760px){.herogrid{grid-template-columns:1fr}.herofig img{height:240px}}</style></head><body>
+<div class="demo">Demo website concept for The Mobile Lash and Brow Studio — not the official site.</div>
+<header><div class="logo">THE MOBILE<br><span>Lash &amp; Brow Studio</span></div><a class="btn" href="#book">Book the van</a></header>
+
+<div class="hero"><div class="herogrid"><div>
+<p class="eyebrow">Sydney · Wollongong · your driveway</p>
+<h1>Lashes &amp; brows,<br><em>delivered to you.</em></h1>
+<p class="lead">No driving, no parking, no stress. Maz — a qualified lash and brow artist — brings her fully fitted mobile beauty van straight to your doorstep, with a professional lash bed inside. Just relax in your driveway while she takes care of the rest.</p>
+<div class="chips"><span class="chip">★ 5.0 · 152 reviews</span><span class="chip">Keratin Lash Botox specialist</span><span class="chip">Kid-friendly</span><span class="chip">Mon–Fri</span></div>
+<a class="btn" href="#book">Book the van to my driveway</a> <a class="btn ghost" href="#menu">See prices</a>
+</div><figure class="herofig"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=70" alt="Close-up beauty look with defined lashes and brows (style example)"><figcaption>Style example — Maz's pink van interior is on her Instagram.</figcaption></figure></div><div class="roadwrap"><div class="road"><div class="van" aria-hidden="true">🚐</div></div>
+<div class="stops"><span>📍 Engadine</span><span>📍 Helensburgh</span><span>📍 Campbelltown</span><span>📍 Blacktown</span><span>📍 Wollongong</span><span>📍 Your place</span></div></div>
+</div>
+
+<section><div class="route">
+
+<div class="stop" id="menu"><span class="pin"></span><p class="eyebrow">Stop 1 · The menu</p>
+<h2>Pick your treatment</h2>
+<div class="grid">
+<div class="card"><h3>Keratin Lash Lift / Lash Botox</h3><p class="price">A$110</p><p>1 hr 15 min. Maz's specialty — a gentle keratin-based lift (Bomb Lamination, caffeine &amp; keratin infused) for lifted, glossy natural lashes. No extensions, no mascara needed.</p></div>
+<div class="card"><h3>Brow Deluxe Package</h3><p class="price">A$125</p><p>Brow mapping, lamination, Bronsun hybrid dye and precision wax — the ultimate brow transformation, tailored just for you.</p></div>
+<div class="card"><h3>Hybrid Brow Dye &amp; Wax</h3><p class="price">A$60</p><p>45 min. Defined, fuller-looking brows with hybrid dye and a clean wax finish.</p></div>
+<div class="card"><h3>Brow Lamination</h3><p class="price">A$90</p><p>Brushed-up, sculpted brows with that clean, fluffy finish.</p></div>
+<div class="card"><h3>Lash + Brow Package</h3><p class="price">A$230</p><p>3 hrs 15 min. Keratin/Botox lift, brow lamination &amp; hybrid dye brows — the full glow-up in one driveway visit.</p></div>
+<div class="card"><h3>Extras</h3><p class="price">from A$20</p><p>Brow Shape A$20 · Lash Booster Treatment &amp; Dye A$30 · Lash Reversal A$20 · Mobile fee A$10.</p></div>
+</div><p class="note">Prices as published by the studio. $60 minimum spend for mobile services; a deposit secures your booking (see terms when you message).</p></div>
+
+<div class="stop"><span class="pin"></span><p class="eyebrow">Stop 2 · Inside the van</p>
+<h2>A salon that parks outside</h2>
+<p>The van is a clean, comfortable workspace on wheels — professional lash bed, soft music, and no need for Maz to enter your home. Perfect if you have no licence, little ones at home, or the salon is simply too far to drive.</p>
+<div class="grid">
+<figure><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=900&q=70" alt="Close-up of lifted lashes and groomed brows (style example)"><figcaption>Style example — see Maz's real results on <a href="https://www.instagram.com/themobilelashandbrowstudio/">Instagram</a>.</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=70" alt="Beauty treatment close-up (style example)"><figcaption>Style example — real before &amp; afters live on her Instagram &amp; TikTok.</figcaption></figure>
+<figure><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=900&q=70" alt="Relaxing beauty appointment (style example)"><figcaption>Style example — the van's pink interior is all over her feed.</figcaption></figure>
+</div></div>
+
+<div class="stop"><span class="pin"></span><p class="eyebrow">Stop 3 · The route</p>
+<h2>Does the van come to you?</h2>
+<p>Maz services Sydney, Wollongong and surrounding areas (including the Northern Beaches). Check your suburb:</p>
+<label for="suburb">Your suburb</label><input id="suburb" placeholder="e.g. Engadine, Campbelltown, Wollongong…">
+<p id="areaOut" class="total" aria-live="polite"></p>
+<p class="note">Regular stops include Engadine, Helensburgh, Campbelltown, Rosemeadow, Mount Annan, Blacktown and Roselands. Not listed? Message Maz — routes change week to week.</p>
+<p><b>Hours:</b> Mon–Wed 9am–5pm · Thu 9am–7pm · Fri 9am–5pm · Sat &amp; Sun closed.</p></div>
+
+<div class="stop"><span class="pin"></span><p class="eyebrow">Stop 4 · Happy passengers</p>
+<h2>5.0 stars, 152 reviews</h2>
+<div class="grid">
+<div class="card"><p class="stars">★★★★★</p><p>“The best of the best, Maz is the most vibrant bubbly girl…”</p><p class="note">— Bailey W.</p></div>
+<div class="card"><p class="stars">★★★★★</p><p>“Absolutely love getting my brows done by Maz! She always does such an amazing job…”</p><p class="note">— Ava D.</p></div>
+<div class="card"><p class="stars">★★★★★</p><p>“Her mobile service fits my mum lifestyle. Thank you again Maz.”</p><p class="note">— Waing L.</p></div>
+</div></div>
+
+<div class="stop" id="book"><span class="pin"></span><p class="eyebrow">Final stop · Your driveway</p>
+<h2>Book the van</h2>
+<p>Build your visit, see the total, then send it straight to Maz by text, call, DM or email.</p>
+<div id="svcs"></div>
+<p class="total" id="total">Total: A$10 <span class="note">(mobile fee included)</span></p>
+<label for="name">Your name</label><input id="name" placeholder="Name">
+<label for="where">Suburb / driveway</label><input id="where" placeholder="Suburb">
+<label for="when">Preferred day &amp; time</label><input id="when" placeholder="e.g. Thursday afternoon">
+<p style="margin-top:1.2rem"><a class="btn" id="smsBtn" href="sms:+61484111929">Text Maz · 0484 111 929</a>
+<a class="btn ghost" href="tel:+61484111929">Call</a>
+<a class="btn ghost" href="https://www.instagram.com/themobilelashandbrowstudio/">Instagram DM</a>
+<a class="btn ghost" id="mailBtn" href="mailto:themobilelabstudio@gmail.com">Email</a></p>
+<p class="note">Bookings are confirmed by Maz personally. Deposit required at least 48 hours ahead; $60 minimum spend for mobile services.</p>
+</div>
+
+</div></section>
+<footer><p><b>The Mobile Lash and Brow Studio</b> · Lashes &amp; brows — delivered to you</p>
+<p>0484 111 929 · themobilelabstudio@gmail.com · @themobilelashandbrowstudio</p>
+<p class="note" style="color:#d9a7bd">Demo concept site. Photos are style examples; real work on Instagram.</p></footer>
+<script>
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.15});
+document.querySelectorAll('.stop').forEach(s=>io.observe(s));
+const MENU=[["Keratin Lash Lift / Lash Botox",110],["Brow Deluxe Package",125],["Hybrid Brow Dye & Wax",60],["Brow Lamination",90],["Lash + Brow Package",230],["Brow Shape",20],["Lash Booster Treatment & Dye",30],["Lash Reversal",20]];
+const box=document.getElementById('svcs');
+MENU.forEach(([n,p],i)=>{box.innerHTML+=`<label class="svc"><input type="checkbox" data-n="${n}" data-p="${p}"> ${n} <b>A$${p}</b></label>`});
+function update(){
+ const sel=[...box.querySelectorAll('input:checked')];
+ const sum=sel.reduce((a,c)=>a+ +c.dataset.p,10);
+ document.getElementById('total').innerHTML=`Total: A$${sum} <span class="note">(incl. A$10 mobile fee${sum-10<60&&sel.length?' · under the $60 mobile minimum — add a little extra':''})</span>`;
+ const msg=`Hi Maz! I'd love to book the van. ${sel.length?'Treatment: '+sel.map(c=>c.dataset.n).join(', ')+` (est. A$${sum} incl. mobile fee). `:''}${name.value?'Name: '+name.value+'. ':''}${where.value?'Suburb: '+where.value+'. ':''}${when.value?'Preferred: '+when.value+'.':''}`;
+ smsBtn.href='sms:+61484111929?&body='+encodeURIComponent(msg);
+ mailBtn.href='mailto:themobilelabstudio@gmail.com?subject='+encodeURIComponent('Booking the van')+'&body='+encodeURIComponent(msg);
+}
+const name=document.getElementById('name'),where=document.getElementById('where'),when=document.getElementById('when'),smsBtn=document.getElementById('smsBtn'),mailBtn=document.getElementById('mailBtn');
+document.addEventListener('input',update);update();
+const AREAS=['engadine','helensburgh','campbelltown','rosemeadow','mount annan','blacktown','roselands','wollongong','sydney','northern beaches','sutherland','cronulla','menai','loftus','heathcote','waterfall','thirroul','austinmer','dapto','shellharbour'];
+suburb.addEventListener('input',()=>{const v=suburb.value.trim().toLowerCase();const out=document.getElementById('areaOut');
+ out.textContent=!v?'':AREAS.some(a=>v.includes(a)||a.includes(v))?'🚐 Yes — that\'s on Maz\'s route! Pick a treatment below.':'📍 Not a regular stop — text Maz on 0484 111 929 to ask about your suburb.'});
+</script></body></html>
