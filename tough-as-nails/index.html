@@ -174,7 +174,81 @@ footer.site small{color:var(--ink2);font-size:13px}
   .strip figure{flex-basis:260px}
   .strip img{width:260px;height:347px}
 }
+
+/* animation layer: tough-as-nails */
+/* Tough As Nails motion: restrained editorial line-work */
+html.tan-anim body{overflow-x:clip}
+html.tan-anim .mast .eyebrow{animation:tan-track 1.15s cubic-bezier(.2,.7,.2,1) both}
+html.tan-anim .mast h1{animation:tan-masthead 1.25s cubic-bezier(.16,.84,.24,1) .08s both}
+html.tan-anim .mast .tag{animation:tan-fade .9s ease .42s both}
+html.tan-anim nav.mastnav{position:relative}
+html.tan-anim nav.mastnav::before{content:"";position:absolute;top:-1px;left:50%;width:min(760px,92%);height:1px;background:var(--clay);transform:translateX(-50%) scaleX(0);transform-origin:center;animation:tan-rule 1.1s cubic-bezier(.2,.7,.2,1) .35s forwards}
+html.tan-anim nav.mastnav a{position:relative;transition:color .25s ease}
+html.tan-anim nav.mastnav a::after{content:"";position:absolute;left:14px;right:14px;bottom:5px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:center;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+html.tan-anim .hero .kicker{animation:tan-track 1s cubic-bezier(.2,.7,.2,1) .18s both}
+html.tan-anim .hero h2{animation:tan-headline 1.15s cubic-bezier(.16,.84,.24,1) .28s both}
+html.tan-anim .hero .lede{animation:tan-fade 1s ease .58s both}
+html.tan-anim .arch{animation:tan-arch 1.25s cubic-bezier(.16,.84,.24,1) .48s both}
+html.tan-anim .arch img{transform:scale(1.07) translateY(var(--tan-parallax,0px));transition:transform 1.4s cubic-bezier(.16,.84,.24,1);will-change:transform}
+html.tan-anim .arch.tan-settled img{transform:scale(1.025) translateY(var(--tan-parallax,0px))}
+html.tan-anim .atglance div{animation:tan-fade .8s ease both}
+html.tan-anim .atglance div:nth-child(1){animation-delay:.72s}
+html.tan-anim .atglance div:nth-child(2){animation-delay:.84s}
+html.tan-anim .atglance div:nth-child(3){animation-delay:.96s}
+@keyframes tan-track{from{opacity:0;letter-spacing:.52em;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes tan-masthead{from{opacity:0;letter-spacing:.09em;clip-path:inset(0 48% 0 48%);transform:translateY(14px)}to{opacity:1;letter-spacing:.01em;clip-path:inset(0 0 0 0);transform:none}}
+@keyframes tan-headline{from{opacity:0;clip-path:inset(0 0 100% 0);transform:translateY(24px)}to{opacity:1;clip-path:inset(0 0 0 0);transform:none}}
+@keyframes tan-fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes tan-arch{from{opacity:0;clip-path:inset(12% 7% 0 7% round 430px 430px 6px 6px);transform:translateY(26px)}to{opacity:1;clip-path:inset(0 0 0 0 round 430px 430px 6px 6px);transform:none}}
+@keyframes tan-rule{to{transform:translateX(-50%) scaleX(1)}}
+html.tan-anim .tan-prep{opacity:0;transform:translateY(22px)}
+html.tan-anim .tan-in{opacity:1;transform:none;transition:opacity .85s ease var(--tan-d,0ms),transform .85s cubic-bezier(.16,.84,.24,1) var(--tan-d,0ms)}
+html.tan-anim .sec-head .rule{transform:scaleX(0);transform-origin:center;transition:transform .9s cubic-bezier(.2,.7,.2,1) .18s}
+html.tan-anim .sec-head.tan-in .rule{transform:scaleX(1)}
+html.tan-anim .sec-head .no{transition:letter-spacing .8s ease}
+html.tan-anim .sec-head.tan-prep .no{letter-spacing:.48em}
+html.tan-anim .mrow.tan-prep{transform:translateX(-18px)}
+html.tan-anim .mrow .dots{transform-origin:left center;transition:transform .95s cubic-bezier(.2,.7,.2,1) calc(var(--tan-d,0ms) + 120ms),border-color .3s ease}
+html.tan-anim .mrow.tan-prep .dots{transform:translateY(-4px) scaleX(0)}
+html.tan-anim .mrow.tan-in .dots{transform:translateY(-4px) scaleX(1)}
+html.tan-anim .mrow .name,html.tan-anim .mrow .price{transition:color .3s ease,transform .45s cubic-bezier(.2,.7,.2,1)}
+html.tan-anim .mrow.tan-prep .price{transform:translateX(10px)}
+html.tan-anim .strip figure{transition:opacity .8s ease var(--tan-d,0ms),transform .8s cubic-bezier(.16,.84,.24,1) var(--tan-d,0ms)}
+html.tan-anim .strip figure.tan-prep{transform:translateY(28px) rotate(.7deg)}
+html.tan-anim .strip img{transition:transform .7s cubic-bezier(.16,.84,.24,1),filter .7s ease}
+html.tan-anim .opts button{transition:background .25s ease,color .25s ease,border-color .25s ease,transform .25s ease}
+html.tan-anim .opts button:active{transform:scale(.97)}
+html.tan-anim .btn{position:relative;overflow:hidden;transition:background .3s ease,color .3s ease,border-color .3s ease,transform .3s ease}
+html.tan-anim .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.28) 50%,transparent 65%);transform:translateX(-120%);transition:transform .65s ease;pointer-events:none}
+html.tan-anim details.faq summary{transition:color .25s ease,padding-left .3s ease}
+html.tan-anim details.faq[open] p{animation:tan-fade .45s ease both}
+@media(hover:hover) and (pointer:fine){
+  html.tan-anim nav.mastnav a:hover::after,html.tan-anim nav.mastnav a:focus-visible::after{transform:scaleX(1)}
+  html.tan-anim .arch:hover img{transform:scale(1.045) translateY(var(--tan-parallax,0px))}
+  html.tan-anim .mrow:hover .name{color:var(--clay)}
+  html.tan-anim .mrow:hover .dots{border-bottom-color:var(--clay)}
+  html.tan-anim .mrow:hover .price{transform:translateX(-3px)}
+  html.tan-anim .strip figure:hover img{transform:translateY(-5px) scale(1.018);filter:saturate(1.06)}
+  html.tan-anim .opts button:hover{transform:translateY(-2px)}
+  html.tan-anim .btn:hover{transform:translateY(-2px)}
+  html.tan-anim .btn:hover::after{transform:translateX(120%)}
+  html.tan-anim details.faq summary:hover{color:var(--clay);padding-left:6px}
+}
+@media(max-width:640px){
+  html.tan-anim .arch img{transform:scale(1.035)}
+  html.tan-anim .arch.tan-settled img{transform:scale(1.012)}
+  html.tan-anim .mrow.tan-prep{transform:translateX(-10px)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.tan-anim *,html.tan-anim *::before,html.tan-anim *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html.tan-anim .tan-prep{opacity:1!important;transform:none!important}
+  html.tan-anim .mrow .dots,html.tan-anim .sec-head .rule{transform:none!important}
+  html.tan-anim .arch img{transform:none!important}
+}
+
 </style>
+<script>document.documentElement.classList.add('tan-anim');</script>
 </head>
 <body>
 <div class="notice">✦ Demo website — a preview of what a real website for <b>Tough As Nails</b> could look like. Not the studio's official site.</div>
@@ -459,6 +533,52 @@ document.getElementById('btnIG').addEventListener('click',function(){
   if(navigator.clipboard){navigator.clipboard.writeText(m).catch(function(){});}
 });
 compose();
+</script>
+<script>
+(function(){
+  var root=document.documentElement;
+  if(!root.classList.contains('tan-anim'))return;
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items=Array.prototype.slice.call(document.querySelectorAll('.sec-head,.mrow,.finder .q,.strip figure,blockquote.pull,.voices blockquote,.visit-card,details.faq'));
+  function reveal(el){el.classList.remove('tan-prep');el.classList.add('tan-in');}
+  items.forEach(function(el,i){
+    el.style.setProperty('--tan-d',(Math.min(i%6,5)*65)+'ms');
+    var r=el.getBoundingClientRect();
+    if(reduced||(r.bottom>0&&r.top<window.innerHeight*.94))reveal(el);else el.classList.add('tan-prep');
+  });
+  if(!reduced&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){if(entry.isIntersecting){reveal(entry.target);io.unobserve(entry.target);}});
+    },{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+    items.forEach(function(el){if(el.classList.contains('tan-prep'))io.observe(el);});
+    var guard=setInterval(function(){
+      var waiting=false;
+      items.forEach(function(el){
+        if(!el.classList.contains('tan-prep'))return;
+        waiting=true;
+        var r=el.getBoundingClientRect();
+        if(r.bottom>0&&r.top<window.innerHeight)reveal(el);
+      });
+      if(!waiting)clearInterval(guard);
+    },1400);
+  }else{items.forEach(reveal);}
+  var arch=document.querySelector('.arch');
+  if(arch){
+    setTimeout(function(){arch.classList.add('tan-settled');},reduced?0:1500);
+    if(!reduced&&window.matchMedia('(min-width: 760px)').matches){
+      var ticking=false;
+      function parallax(){
+        ticking=false;
+        var r=arch.getBoundingClientRect();
+        if(r.bottom<0||r.top>window.innerHeight)return;
+        var progress=(window.innerHeight-r.top)/(window.innerHeight+r.height);
+        arch.style.setProperty('--tan-parallax',((progress-.5)*-18).toFixed(1)+'px');
+      }
+      window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(parallax);}},{passive:true});
+      parallax();
+    }
+  }
+})();
 </script>
 </body>
 </html>
