@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Define Beauty Studio — Brows, Lashes, Skin &amp; PMU in Ottawa</title>
+<meta name="description" content="Define Beauty Studio in Ottawa, ON — brows, lashes, skin and permanent makeup. Natural, polished beauty — done with care. Now booking PMU consultations. Book by Instagram DM or email.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Karla:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+:root{
+  --ivory:#FAF6EF; --cream:#F3E9DC; --sand:#EADCCB; --taupe:#A68B74; --clay:#B07D62;
+  --rose:#B76E79; --rose-soft:#E7C8C6; --espresso:#2B211C; --espresso-2:#3A2C24;
+  --ink:#3D2F28; --muted:#7A6A5E; --line:#E2D3C2; --white:#FFFDF9;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Karla',system-ui,-apple-system,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--ivory);color:var(--ink);line-height:1.65;font-size:16.5px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--rose);font-weight:700}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.12;color:var(--espresso)}
+h2{font-size:clamp(34px,5vw,52px);margin:14px 0 16px}
+h2 em,h1 em{font-style:italic;color:var(--rose)}
+.lead{color:var(--muted);max-width:620px;font-size:17.5px}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1px solid var(--espresso);transition:transform .3s ease,background .3s ease,color .3s ease;cursor:pointer;font-family:var(--sans)}
+.btn:hover{transform:translateY(-2px)}
+.btn-dark{background:var(--espresso);color:var(--ivory)}
+.btn-dark:hover{background:var(--rose);border-color:var(--rose)}
+.btn-ghost{background:transparent;color:var(--espresso)}
+.btn-ghost:hover{background:var(--cream)}
+.btn-rose{background:var(--rose);border-color:var(--rose);color:#fff}
+.btn-rose:hover{background:var(--espresso);border-color:var(--espresso)}
+
+/* top bar + nav */
+.topbar{background:var(--espresso);color:var(--sand);text-align:center;font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;padding:10px 16px}
+.topbar b{color:var(--rose-soft);font-weight:700}
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,239,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 24px;max-width:1180px;margin:0 auto}
+.wordmark{text-decoration:none;line-height:1.05}
+.wordmark .wm-name{font-family:var(--serif);font-size:27px;font-weight:600;letter-spacing:.04em;color:var(--espresso);display:block}
+.wordmark .wm-sub{font-size:10.5px;letter-spacing:.42em;text-transform:uppercase;color:var(--taupe);font-weight:700}
+.nav-links{display:flex;gap:34px;list-style:none}
+.nav-links a{text-decoration:none;font-size:14.5px;font-weight:600;letter-spacing:.06em;position:relative;padding:4px 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--rose);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.nav-links a:hover::after{transform:scaleX(1)}
+.nav-cta{padding:12px 24px;font-size:14px}
+
+/* hero */
+.hero{position:relative;padding:74px 0 84px;overflow:hidden;background:linear-gradient(160deg,var(--ivory) 55%,var(--cream))}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(46px,6.4vw,78px);margin:18px 0 20px}
+.hero .sub{font-size:19px;color:var(--muted);max-width:520px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.hero-note{margin-top:22px;font-size:14px;color:var(--taupe);display:flex;align-items:center;gap:10px}
+.hero-note::before{content:"";width:34px;height:1px;background:var(--rose)}
+.arch-wrap{position:relative;justify-self:center;width:min(430px,100%)}
+.arch{border-radius:999px 999px 26px 26px;overflow:hidden;aspect-ratio:4/5.1;border:1px solid var(--line);box-shadow:0 34px 70px -30px rgba(59,42,32,.45);position:relative;background:var(--sand)}
+.arch img{width:100%;height:112%;object-fit:cover;will-change:transform}
+.arch-ring{position:absolute;inset:-16px;border:1px solid var(--rose-soft);border-radius:999px 999px 34px 34px;pointer-events:none}
+.badge{position:absolute;left:-26px;bottom:38px;background:var(--white);border:1px solid var(--line);border-radius:18px;padding:16px 20px;box-shadow:0 22px 44px -20px rgba(59,42,32,.4);max-width:250px}
+.badge .b-top{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--rose);font-weight:700}
+.badge .b-main{font-family:var(--serif);font-size:21px;color:var(--espresso);line-height:1.2;margin-top:4px}
+.badge .b-sub{font-size:13px;color:var(--muted);margin-top:3px}
+.photo-tag{position:absolute;top:52px;right:20px;background:rgba(43,33,28,.72);color:var(--ivory);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;padding:6px 12px;border-radius:999px;z-index:3}
+.petal{position:absolute;z-index:1;opacity:.55;pointer-events:none}
+.floral{color:var(--rose-soft)}
+
+/* trust strip */
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust-item{padding:26px 22px;text-align:center;border-left:1px solid var(--line)}
+.trust-item:first-child{border-left:none}
+.trust-item .t-main{font-family:var(--serif);font-size:23px;color:var(--espresso)}
+.trust-item .t-sub{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--taupe);font-weight:700;margin-top:3px}
+
+/* sections */
+section{padding:92px 0}
+.sec-head{max-width:680px;margin-bottom:52px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head.center .lead{margin:0 auto}
+
+/* welcome */
+.welcome-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:70px;align-items:center}
+.welcome .arch{aspect-ratio:4/4.7}
+.welcome p{color:var(--muted);margin-bottom:18px;max-width:560px}
+.welcome p strong{color:var(--ink)}
+.cred{display:flex;gap:16px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:22px 24px;margin-top:28px;max-width:560px}
+.cred .seal{flex:0 0 52px;width:52px;height:52px;border-radius:50%;background:var(--cream);display:grid;place-items:center;color:var(--rose)}
+.cred h3{font-size:22px;margin-bottom:3px}
+.cred p{margin:0;font-size:15px}
+
+/* services */
+#services{background:linear-gradient(180deg,var(--cream),var(--ivory))}
+.svc-group{margin-bottom:54px}
+.svc-group-head{display:flex;align-items:baseline;gap:18px;margin-bottom:8px}
+.svc-group-head h3{font-size:32px}
+.svc-group-head .g-count{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--rose);font-weight:700}
+.svc-group-head::after{content:"";flex:1;height:1px;background:var(--line)}
+.svc-row{border-bottom:1px solid var(--line)}
+.svc-row summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:64px 1fr auto 40px;align-items:center;gap:18px;padding:24px 6px}
+.svc-row summary::-webkit-details-marker{display:none}
+.svc-num{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--taupe)}
+.svc-name{font-family:var(--serif);font-size:clamp(24px,3.4vw,32px);color:var(--espresso);line-height:1.15}
+.svc-price{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--rose);white-space:nowrap}
+.svc-plus{width:36px;height:36px;border:1px solid var(--taupe);border-radius:50%;display:grid;place-items:center;font-size:20px;color:var(--clay);transition:transform .4s ease,background .4s ease,color .4s ease;justify-self:end}
+.svc-row[open] .svc-plus{transform:rotate(45deg);background:var(--rose);border-color:var(--rose);color:#fff}
+.svc-detail{padding:2px 6px 28px 82px;max-width:760px;color:var(--muted)}
+.svc-detail p{margin-bottom:14px}
+.svc-detail .ask{font-weight:700;color:var(--rose);text-decoration:none;border-bottom:1px solid var(--rose-soft)}
+.svc-detail .ask:hover{color:var(--espresso)}
+.price-note{text-align:center;color:var(--muted);font-size:15px;margin-top:8px}
+
+/* journey */
+.journey-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.step{background:var(--white);border:1px solid var(--line);border-radius:26px;padding:38px 32px;position:relative;overflow:hidden}
+.step::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--rose-soft),var(--rose),var(--clay))}
+.step .s-num{font-family:var(--serif);font-style:italic;font-size:54px;color:var(--rose-soft);line-height:1}
+.step h3{font-size:29px;margin:14px 0 10px}
+.step p{color:var(--muted);font-size:15.5px}
+.step .s-tag{display:inline-block;margin-top:18px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--clay);background:var(--cream);padding:7px 14px;border-radius:999px}
+
+/* marquee banner */
+.banner{background:var(--espresso);color:var(--sand);padding:44px 0;overflow:hidden}
+.banner .b-label{text-align:center;font-size:11.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--rose-soft);font-weight:700;margin-bottom:18px;padding:0 20px}
+.marquee{display:flex;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee-track{display:flex;flex:0 0 auto;align-items:center;gap:0;white-space:nowrap;animation:marquee 34s linear infinite}
+.marquee span{font-family:var(--serif);font-size:clamp(26px,4vw,40px);padding:0 26px;color:var(--ivory)}
+.marquee span.it{font-style:italic;color:var(--rose-soft)}
+.marquee i{color:var(--rose);font-style:normal;font-size:15px}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.g-card{position:relative;border-radius:210px 210px 22px 22px;overflow:hidden;aspect-ratio:4/4.6;background:var(--sand);border:1px solid var(--line)}
+.g-card img{width:100%;height:112%;object-fit:cover;will-change:transform;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.g-card:hover img{transform:scale(1.05)}
+.g-card .photo-tag{top:66px;right:32px}
+.g-cap{position:absolute;left:0;right:0;bottom:0;padding:44px 22px 18px;background:linear-gradient(transparent,rgba(43,33,28,.78));color:var(--ivory);z-index:2}
+.g-cap .g-name{font-family:var(--serif);font-size:24px;line-height:1.15}
+.g-cap .g-sub{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-soft);font-weight:700}
+.gallery-note{text-align:center;color:var(--muted);margin-top:34px;max-width:640px;margin-left:auto;margin-right:auto}
+.gallery-note a{color:var(--rose);font-weight:700}
+
+/* policies */
+#policies{background:var(--cream)}
+.policy-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.policy{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:30px 26px}
+.policy .p-icon{width:48px;height:48px;border-radius:50%;background:var(--cream);display:grid;place-items:center;color:var(--rose);margin-bottom:16px}
+.policy h3{font-size:23px;margin-bottom:8px}
+.policy p{color:var(--muted);font-size:15px}
+.policy p b{color:var(--espresso)}
+
+/* faq */
+.faq-list{max-width:820px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 4px;font-family:var(--serif);font-size:clamp(21px,3vw,26px);color:var(--espresso)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item .f-plus{flex:0 0 34px;width:34px;height:34px;border:1px solid var(--taupe);border-radius:50%;display:grid;place-items:center;font-size:19px;color:var(--clay);transition:transform .4s ease,background .4s ease,color .4s ease;font-family:var(--sans)}
+.faq-item[open] .f-plus{transform:rotate(45deg);background:var(--rose);border-color:var(--rose);color:#fff}
+.faq-a{padding:0 4px 26px;color:var(--muted);max-width:700px}
+.faq-a a{color:var(--rose);font-weight:700}
+
+/* book */
+#book{background:linear-gradient(165deg,var(--espresso),var(--espresso-2));color:var(--sand)}
+#book h2{color:var(--ivory)}
+#book .lead{color:#CBBBA9}
+.book-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.book-ways{display:grid;gap:16px;margin-top:36px}
+.way{display:flex;gap:18px;align-items:center;background:rgba(250,246,239,.06);border:1px solid rgba(234,220,203,.22);border-radius:20px;padding:22px 24px;text-decoration:none;transition:background .3s ease,transform .3s ease}
+.way:hover{background:rgba(250,246,239,.12);transform:translateY(-2px)}
+.way .w-icon{flex:0 0 50px;width:50px;height:50px;border-radius:50%;background:var(--rose);display:grid;place-items:center;color:#fff}
+.way .w-main{font-family:var(--serif);font-size:23px;color:var(--ivory);line-height:1.2;word-break:break-all}
+.way .w-sub{font-size:13.5px;color:#CBBBA9}
+.book-form{background:var(--ivory);color:var(--ink);border-radius:28px;padding:38px 34px}
+.book-form h3{font-size:30px;margin-bottom:6px}
+.book-form .bf-sub{color:var(--muted);font-size:15px;margin-bottom:24px}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--taupe);margin-bottom:8px}
+.field input,.field select,.field textarea{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--white);font-family:var(--sans);font-size:16px;color:var(--ink)}
+.field textarea{min-height:104px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--rose-soft);border-color:var(--rose)}
+.bf-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.bf-actions .btn{flex:1;justify-content:center;padding:15px 18px}
+.copy-row{display:flex;align-items:center;gap:12px;margin-top:20px;flex-wrap:wrap;font-size:14.5px;color:var(--muted)}
+.copy-btn{background:none;border:1px solid var(--taupe);color:var(--espresso);border-radius:999px;padding:8px 18px;font-family:var(--sans);font-weight:700;font-size:13.5px;cursor:pointer;transition:background .3s ease,color .3s ease}
+.copy-btn:hover{background:var(--espresso);color:var(--ivory)}
+
+/* footer */
+footer{background:var(--espresso);color:#B7A48F;padding:64px 0 110px;border-top:1px solid rgba(234,220,203,.16)}
+.foot-grid{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.foot-brand .wm-name{font-family:var(--serif);font-size:32px;color:var(--ivory);display:block;line-height:1.1}
+.foot-brand p{max-width:340px;font-size:14.5px;margin-top:10px}
+.foot-links{display:flex;gap:70px;flex-wrap:wrap}
+.foot-links h4{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--rose-soft);margin-bottom:16px}
+.foot-links ul{list-style:none;display:grid;gap:10px;font-size:15px}
+.foot-links a{text-decoration:none}
+.foot-links a:hover{color:var(--ivory)}
+.concept{margin-top:52px;padding-top:24px;border-top:1px solid rgba(234,220,203,.16);font-size:13px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+/* mobile sticky bar */
+.sticky-bar{display:none}
+
+/* animations (JS-gated: content is fully visible without JS) */
+.js .reveal{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.js .reveal.in{opacity:1;transform:none}
+.js .arch-reveal{clip-path:inset(100% 0 0 0 round 999px 999px 26px 26px);transition:clip-path 1.25s cubic-bezier(.22,1,.36,1)}
+.js .hero-arch{animation:archUnveil 1.3s cubic-bezier(.22,1,.36,1) .15s both}
+@keyframes archUnveil{from{clip-path:inset(100% 0 0 0 round 999px 999px 26px 26px)}to{clip-path:inset(0 0 0 0 round 999px 999px 26px 26px)}}
+.js .arch-reveal.in{clip-path:inset(0 0 0 0 round 999px 999px 26px 26px)}
+.js .word{display:inline-block;opacity:0;transform:translateY(.55em) rotate(2deg);animation:wordRise .95s cubic-bezier(.22,1,.36,1) forwards}
+@keyframes wordRise{to{opacity:1;transform:none}}
+.js .petal{animation:petalDrift 11s ease-in-out infinite alternate}
+@keyframes petalDrift{from{transform:translate(0,0) rotate(0deg)}to{transform:translate(-26px,44px) rotate(38deg)}}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  .js .reveal,.js .word{opacity:1;transform:none}
+  .js .arch-reveal{clip-path:none}
+  .marquee-track{animation:none}
+}
+@media (max-width:960px){
+  .nav-links{display:none}
+  .hero{padding:52px 0 64px}
+  .hero-grid,.welcome-grid,.book-grid{grid-template-columns:1fr;gap:48px}
+  .arch-wrap{width:min(380px,92%)}
+  .badge{left:-6px}
+  .trust-grid{grid-template-columns:repeat(2,1fr)}
+  .trust-item{border-top:1px solid var(--line)}
+  .trust-item:nth-child(-n+2){border-top:none}
+  .trust-item:nth-child(3){border-left:none}
+  .journey-grid{grid-template-columns:1fr}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .policy-grid{grid-template-columns:repeat(2,1fr)}
+  section{padding:68px 0}
+}
+@media (max-width:600px){
+  body{padding-bottom:74px}
+  .wrap{padding:0 18px}
+  .nav{padding:14px 18px}
+  .wordmark .wm-name{font-size:23px}
+  .nav-cta{display:none}
+  .hero h1{font-size:44px}
+  .hero-ctas .btn{flex:1;justify-content:center;padding:15px 8px;font-size:14px;text-align:center}
+  .badge{position:static;margin-top:18px;max-width:none}
+  .arch-ring{display:none}
+  .svc-row summary{grid-template-columns:40px 1fr 36px;gap:12px}
+  .svc-price{display:none}
+  .svc-detail{padding-left:52px}
+  .gallery-grid{grid-template-columns:1fr 1fr;gap:14px}
+  .g-card{border-radius:130px 130px 18px 18px}
+  .g-cap{padding:36px 14px 12px}
+  .g-cap .g-name{font-size:18px}
+  .photo-tag{top:34px;right:12px;font-size:9px;padding:5px 9px}
+  .g-card .photo-tag{top:46px;right:20px}
+  .policy-grid{grid-template-columns:1fr}
+  .book-form{padding:30px 22px}
+  .sticky-bar{display:grid;grid-template-columns:1fr 1fr 1.2fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(43,33,28,.97);backdrop-filter:blur(8px);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px}
+  .sticky-bar a{text-align:center;text-decoration:none;font-weight:700;font-size:14.5px;padding:13px 6px;border-radius:999px;color:var(--ivory);border:1px solid rgba(234,220,203,.4)}
+  .sticky-bar a.sb-book{background:var(--rose);border-color:var(--rose);color:#fff}
+  footer{padding-bottom:130px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">Ottawa, Ontario &nbsp;·&nbsp; <b>Now Booking</b> &nbsp;·&nbsp; Permanent Makeup Consultations</div>
+
+<header>
+  <nav class="nav" aria-label="Main">
+    <a class="wordmark" href="#top">
+      <span class="wm-name">Define</span>
+      <span class="wm-sub">Beauty Studio · Ottawa</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#welcome">Welcome</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#journey">Your Visit</a></li>
+      <li><a href="#gallery">Styles</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-dark nav-cta" href="#book">Book a Consultation</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <svg class="petal" style="top:8%;left:4%" width="34" height="44" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 2C28 12 31 26 17 42C3 26 6 12 17 2Z" fill="#E7C8C6"/></svg>
+    <svg class="petal" style="top:16%;right:6%;animation-delay:-4s" width="26" height="34" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 2C28 12 31 26 17 42C3 26 6 12 17 2Z" fill="#D9BBA6"/></svg>
+    <svg class="petal" style="bottom:12%;left:42%;animation-delay:-7s" width="20" height="27" viewBox="0 0 34 44" aria-hidden="true"><path d="M17 2C28 12 31 26 17 42C3 26 6 12 17 2Z" fill="#E7C8C6"/></svg>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Define Beauty Studio · Ottawa</span>
+        <h1 id="heroTitle">Natural, <em>polished</em> beauty — done with care.</h1>
+        <p class="sub">Brows, lashes, skin and permanent makeup in Ottawa — gentle, personalized treatments for softer mornings and glowing skin.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-dark" href="#book">Book a Consultation</a>
+          <a class="btn btn-ghost" href="#services">Explore Services</a>
+        </div>
+        <p class="hero-note">Now booking — message on Instagram or by email to start.</p>
+      </div>
+      <div class="arch-wrap">
+        <div class="arch-ring"></div>
+        <div class="arch hero-arch">
+          <span class="photo-tag">Style example</span>
+          <img class="parallax" src="https://vitanovawell.com/makeup-02.jpg" alt="Soft natural makeup and glowing skin — style example" fetchpriority="high">
+        </div>
+        <div class="badge">
+          <div class="b-top">Now Booking</div>
+          <div class="b-main">PMU Certified · Oct 2026</div>
+          <div class="b-sub">Pure Beauty Clinic and Academy, Ottawa</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRUST STRIP -->
+  <div class="trust">
+    <div class="wrap trust-grid">
+      <div class="trust-item"><div class="t-main">Brows &amp; Lashes</div><div class="t-sub">Lamination · Lifts · Tints</div></div>
+      <div class="trust-item"><div class="t-main">Skin</div><div class="t-sub">Facials · Red Light Therapy</div></div>
+      <div class="trust-item"><div class="t-main">Permanent Makeup</div><div class="t-sub">Consultations Open</div></div>
+      <div class="trust-item"><div class="t-main">Ottawa, ON</div><div class="t-sub">Book by Message</div></div>
+    </div>
+  </div>
+
+  <!-- WELCOME -->
+  <section class="welcome" id="welcome">
+    <div class="wrap welcome-grid">
+      <div class="arch-wrap reveal">
+        <div class="arch-ring"></div>
+        <div class="arch arch-reveal">
+          <span class="photo-tag">Style example</span>
+          <img class="parallax" src="https://cdn.shopify.com/s/files/1/0035/6990/9806/files/image00026_large.jpg?v=1568384217" alt="Brow treatment being applied with care — style example" loading="lazy">
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">Welcome to Define</span>
+        <h2>Softer mornings, <em>glowing</em> skin.</h2>
+        <p>Define Beauty Studio is an Ottawa beauty studio for <strong>brows, lashes, skin and permanent makeup</strong> — built around one simple idea: natural, polished beauty, done with care.</p>
+        <p>The studio is run by a <strong>PMU Artist &amp; Beauty Specialist</strong>, and every treatment is gentle and personalized to you — your features, your skin, your routine — so getting ready feels a little softer, every single morning.</p>
+        <p>Whether it is a brow lamination, a lash lift, a facial, or your first permanent makeup consultation, it starts with a conversation.</p>
+        <div class="cred">
+          <div class="seal" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="9" r="6"/><path d="M8.5 14 7 22l5-3 5 3-1.5-8"/></svg>
+          </div>
+          <div>
+            <h3>PMU Certified — October 2026</h3>
+            <p>Certified in permanent makeup at Pure Beauty Clinic and Academy in Ottawa. Now booking PMU consultations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Services</span>
+        <h2>Eight ways to feel <em>defined</em></h2>
+        <p class="lead">Tap any service to read more. Prices are shared on request — book a consultation and get a recommendation made for you, not a menu made for everyone.</p>
+      </div>
+
+      <div class="svc-group reveal">
+        <div class="svc-group-head"><h3>Brows</h3><span class="g-count">02 Services</span></div>
+        <details class="svc-row">
+          <summary><span class="svc-num">01</span><span class="svc-name">Brow Lamination</span><span class="svc-price">Price on request</span><span class="svc-plus" aria-hidden="true">+</span></summary>
+          <div class="svc-detail">
+            <p>Brow hairs are gently set into a fuller, brushed-up shape that holds its direction — the polished, feathery brow look without filling them in every morning.</p>
+            <a class="ask" href="#book" data-service="Brow Lamination">Ask about Brow Lamination →</a>
+          </div>
+        </details>
+        <details class="svc-row">
+          <summary><span class="svc-num">02</span><span class="svc-name">Brow Staining</span><span class="svc-price">Price on request</span><span class="svc-plus" aria-hidden="true">+</span></summary>
+          <div class="svc-detail">
+            <p>Colour is applied to define the brow shape and add depth, so brows look naturally fuller and more even — a soft definition that suits a no-makeup morning.</p>
+            <a class="ask" href="#book" data-service="Brow Staining">Ask about Brow Staining →</a>
+          </div>
+        </details>
+      </div>
+
+      <div class="svc-group reveal">
+        <div class="svc-group-head"><h3>Lashes</h3><span class="g-count">02 Services</span></div>
+        <details class="svc-row">
+          <summary><span class="svc-num">03</span><span class="svc-name">Lash Lifts</span><span class="svc-price">Price on request</span><span class="svc-plus" aria-hidden="true">+</span></summary>
+          <div class="svc-detail">
+            <p>Your natural lashes are lifted and curled from the root, opening up the eyes — no extensions, no curler, just your own lashes looking longer and awake.</p>
+            <a class="ask" href="#book" data-service="Lash Lifts">Ask about Lash Lifts →</a>
+          </div>
+        </details>
+        <details class="svc-row">
+          <summary><span class="svc-num">04</span><span class="svc-name">Lash Tints</span><span class="svc-price">Price on request</span><span class="svc-plus" aria-hidden="true">+</span></summary>
+          <div class="svc-detail">
+            <p>A deep, even tint through the lashes so they read darker and fuller from root to tip — the mascara look, without the mascara.</p>
+            <a class="ask" href="#book" data-service="Lash Tints">Ask about Lash Tints →</a>
+          </div>
+        </details>
+      </div>
+
+      <div class="svc-group reveal">
+        <div class="svc-group-head"><h3>Skin &amp; Wellness</h3><span class="g-count">03 Services</span></div>
+        <details class="svc-row">
+          <summary><span class="svc-num">05</span><span class="svc-name">Facials</span><span class="svc-price">Price on request</span><span class="svc-plus" aria-hidden="true">+</span></summary>
+          <div class="svc-detail">
+            <p>A gentle, personalized facial treatment for glowing skin — a calm reset for your face, tailored to how your skin feels on the day.</p>
+            <a class="ask" href="#book" data-service="Facials">Ask about Facials →</a>
+          </div>
+        </details>
+        <details class="svc-row">
+          <summary><span class="svc-num">06</span><span class="svc-name">Hair Growth Treatments</span><span class="svc-price">Price on request</span><span class="svc-plus" aria-hidden="true">+</span></summary>
+          <div class="svc-detail">
+            <p>Treatments that support healthier-looking hair growth, discussed one-on-one so the approach fits your hair and your goals.</p>
+            <a class="ask" href="#book" data-service="Hair Growth Treatments">Ask about Hair Growth Treatments →</a>
+          </div>
+        </details>
+        <details class="svc-row">
+          <summary><span class="svc-num">07</span><span class="svc-name">Red Light Therapy</span><span class="svc-price">Price on request</span><span class="svc-plus" aria-hidden="true">+</span></summary>
+          <div class="svc-detail">
+            <p>A relaxing light-based treatment for skin and overall glow — lie back, close your eyes, and let the light do the work.</p>
+            <a class="ask" href="#book" data-service="Red Light Therapy">Ask about Red Light Therapy →</a>
+          </div>
+        </details>
+      </div>
+
+      <div class="svc-group reveal">
+        <div class="svc-group-head"><h3>Permanent Makeup</h3><span class="g-count">01 Service</span></div>
+        <details class="svc-row">
+          <summary><span class="svc-num">08</span><span class="svc-name">PMU Consultations</span><span class="svc-price">Now booking</span><span class="svc-plus" aria-hidden="true">+</span></summary>
+          <div class="svc-detail">
+            <p>Thinking about permanent makeup? Start with a consultation. You will talk through the look you want, what the procedure involves, and whether PMU is right for you — with a PMU artist certified in October 2026 at Pure Beauty Clinic and Academy, Ottawa. No pressure, just honest guidance.</p>
+            <a class="ask" href="#book" data-service="PMU Consultations">Book a PMU Consultation →</a>
+          </div>
+        </details>
+      </div>
+
+      <p class="price-note">No price list is published — every treatment is personalized, so pricing is shared on request. <a href="#book" style="color:var(--rose);font-weight:700">Send a message</a> and ask.</p>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section id="journey">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">Your Visit</span>
+        <h2>From first message to <em>aftercare</em></h2>
+        <p class="lead">A calm, consultation-led process — so you always know what happens next.</p>
+      </div>
+      <div class="journey-grid">
+        <div class="step reveal">
+          <div class="s-num">01</div>
+          <h3>Consult</h3>
+          <p>Message the studio on Instagram or by email. Share the look you are dreaming of, ask anything, and get a personalized recommendation — including pricing on request — before you commit to a treatment.</p>
+          <span class="s-tag">Book by message</span>
+        </div>
+        <div class="step reveal">
+          <div class="s-num">02</div>
+          <h3>Treatment</h3>
+          <p>Settle in and relax. Procedures run about 60–150 minutes with your eyes closed or covered, so plan for a quiet, unhurried appointment — and please arrange childcare, as the studio has a no-kids policy.</p>
+          <span class="s-tag">60–150 minutes</span>
+        </div>
+        <div class="step reveal">
+          <div class="s-num">03</div>
+          <h3>Aftercare</h3>
+          <p>You will leave knowing how to care for your brows, lashes or skin at home. Results are never guaranteed — they depend on things like age, skin and lash health, and lifestyle — and honest guidance is part of the care.</p>
+          <span class="s-tag">Honest guidance</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DARK MARQUEE BANNER -->
+  <div class="banner" aria-label="Services at Define Beauty Studio">
+    <div class="b-label">Define Beauty Studio · Ottawa · Now Booking</div>
+    <div class="marquee">
+      <div class="marquee-track" id="marqueeTrack">
+        <span>Facials</span><i>✿</i><span class="it">Brow Lamination</span><i>✿</i><span>Brow Staining</span><i>✿</i><span class="it">Lash Lifts</span><i>✿</i><span>Lash Tints</span><i>✿</i><span class="it">Hair Growth Treatments</span><i>✿</i><span>Red Light Therapy</span><i>✿</i><span class="it">PMU Consultations</span><i>✿</i>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">Style Gallery</span>
+        <h2>The <em>Define</em> look</h2>
+        <p class="lead">Soft, natural, polished — a feel for the kinds of treatments offered at the studio.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="g-card reveal">
+          <span class="photo-tag">Style example</span>
+          <img class="parallax" src="https://www.beyondskinmedispa.com/wp-content/uploads/2026/10/cat-sourcils-technique.webp" alt="Brow lamination being brushed into shape — style example" loading="lazy">
+          <figcaption class="g-cap"><div class="g-sub">Brows</div><div class="g-name">Brow Lamination</div></figcaption>
+        </figure>
+        <figure class="g-card reveal">
+          <span class="photo-tag">Style example</span>
+          <img class="parallax" src="https://gretakozmetikus.hu/wp-content/uploads/2025/09/szempilla-lifting-velemenyek-visszajelzesek.webp" alt="Naturally curled, darkened lashes after a lash lift — style example" loading="lazy">
+          <figcaption class="g-cap"><div class="g-sub">Lashes</div><div class="g-name">Lash Lift &amp; Tint</div></figcaption>
+        </figure>
+        <figure class="g-card reveal">
+          <span class="photo-tag">Style example</span>
+          <img class="parallax" src="https://skandi.co.nz/wp-content/uploads/2026/06/acne-treatment-maintenance-facial.webp" alt="Relaxing facial treatment at a spa — style example" loading="lazy">
+          <figcaption class="g-cap"><div class="g-sub">Skin</div><div class="g-name">Facials</div></figcaption>
+        </figure>
+        <figure class="g-card reveal">
+          <span class="photo-tag">Style example</span>
+          <img class="parallax" src="https://revika.pl/wp-content/uploads/2025/05/makijaz-permanentny-brwi.jpg" alt="Permanent makeup brow procedure — style example" loading="lazy">
+          <figcaption class="g-cap"><div class="g-sub">Permanent Makeup</div><div class="g-name">PMU Consultations</div></figcaption>
+        </figure>
+        <figure class="g-card reveal">
+          <span class="photo-tag">Style example</span>
+          <img class="parallax" src="https://womanel.com/wp-content/uploads/2025/05/2148845979-e1747728771937-860x641.jpg" alt="Woman relaxing during a brow treatment — style example" loading="lazy">
+          <figcaption class="g-cap"><div class="g-sub">Brows</div><div class="g-name">Brow Staining</div></figcaption>
+        </figure>
+        <figure class="g-card reveal">
+          <span class="photo-tag">Style example</span>
+          <img class="parallax" src="https://free2book.com/storage/1411/facial.jpeg" alt="Gentle facial treatment for glowing skin — style example" loading="lazy">
+          <figcaption class="g-cap"><div class="g-sub">Skin &amp; Wellness</div><div class="g-name">Red Light Therapy</div></figcaption>
+        </figure>
+      </div>
+      <p class="gallery-note">Photos on this page are labelled style examples showing the kinds of treatments offered — they are not the studio's own work. See Define Beauty Studio's real work on Instagram at <a href="https://www.instagram.com/definebeautystudio_/" target="_blank" rel="noopener">@definebeautystudio_</a>.</p>
+    </div>
+  </section>
+
+  <!-- POLICIES -->
+  <section id="policies">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Studio Policies</span>
+        <h2>Good to know <em>before you book</em></h2>
+        <p class="lead">Clear, simple policies — so your appointment is calm for everyone.</p>
+      </div>
+      <div class="policy-grid">
+        <div class="policy reveal">
+          <div class="p-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+          <h3>Cancellations</h3>
+          <p>Life happens — just let the studio know early. <b>No-shows are charged 100%</b> of the service fee, and cancellations <b>within 24 hours are charged 50%</b>.</p>
+        </div>
+        <div class="policy reveal">
+          <div class="p-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M5.5 5.5l13 13"/></svg></div>
+          <h3>No Kids</h3>
+          <p>The studio has a <b>no-kids policy</b>, so treatments stay focused and relaxing. Please arrange childcare before your appointment.</p>
+        </div>
+        <div class="policy reveal">
+          <div class="p-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></div>
+          <h3>Procedure Time</h3>
+          <p>Procedures take about <b>60–150 minutes</b> with your <b>eyes closed or covered</b>. Come ready to rest — it is part of the treatment.</p>
+        </div>
+        <div class="policy reveal">
+          <div class="p-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21C7 17 4 13.5 4 9.8A4.8 4.8 0 0 1 12 6a4.8 4.8 0 0 1 8 3.8C20 13.5 17 17 12 21Z"/></svg></div>
+          <h3>Honest Results</h3>
+          <p>Results are <b>never guaranteed</b> — they depend on age, skin and lash health, and lifestyle. You will always get honest guidance, never a promise.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">Questions</span>
+        <h2>Before you <em>message</em></h2>
+      </div>
+      <div class="faq-list reveal">
+        <details class="faq-item">
+          <summary>Where is Define Beauty Studio?<span class="f-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">The studio is in Ottawa, Ontario. Send a message on Instagram or by email and you will get everything you need to plan your visit.</div>
+        </details>
+        <details class="faq-item">
+          <summary>How do I book?<span class="f-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">Booking starts with a message — DM <a href="https://www.instagram.com/definebeautystudio_/" target="_blank" rel="noopener">@definebeautystudio_</a> on Instagram or email <a href="mailto:tellahassan1@gmail.com">tellahassan1@gmail.com</a>. Tell the studio which service you are interested in, and take it from there.</div>
+        </details>
+        <details class="faq-item">
+          <summary>What services are offered?<span class="f-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">Facials, Brow Lamination, Brow Staining, Lash Lifts, Lash Tints, Hair Growth Treatments, Red Light Therapy, and PMU (permanent makeup) Consultations.</div>
+        </details>
+        <details class="faq-item">
+          <summary>How much does it cost?<span class="f-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">Prices are shared on request, because treatments are personalized. Message the studio with the service you have in mind — or book a consultation — and you will get pricing for exactly what you need.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Are PMU consultations open?<span class="f-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">Yes — the studio is now booking. The PMU artist was certified in permanent makeup in October 2026 at Pure Beauty Clinic and Academy in Ottawa, and consultations are the first step.</div>
+        </details>
+        <details class="faq-item">
+          <summary>How long does a procedure take?<span class="f-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">About 60–150 minutes, with your eyes closed or covered during the procedure. Plan for a quiet, unhurried appointment.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Can I bring my kids?<span class="f-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">The studio has a no-kids policy, so please arrange childcare before your appointment.</div>
+        </details>
+        <details class="faq-item">
+          <summary>What if I need to cancel?<span class="f-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">Let the studio know as early as you can. No-shows are charged 100% of the service fee, and cancellations within 24 hours of the appointment are charged 50%.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Are results guaranteed?<span class="f-plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">No — and any studio that promises that is not being honest with you. Results depend on age, skin and lash health, and lifestyle. What you can expect is gentle, personalized care and honest guidance.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section id="book">
+    <div class="wrap book-grid">
+      <div class="reveal">
+        <span class="eyebrow">Book by Message</span>
+        <h2>Your softer morning <em>starts here</em></h2>
+        <p class="lead">No forms, no phone tag — just send a message. Say hello, name the service you are dreaming of, and the studio will take it from there.</p>
+        <div class="book-ways">
+          <a class="way" href="https://www.instagram.com/definebeautystudio_/" target="_blank" rel="noopener">
+            <span class="w-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span>
+            <span><span class="w-main">@definebeautystudio_</span><br><span class="w-sub">DM on Instagram — see the studio's real work there too</span></span>
+          </a>
+          <a class="way" href="mailto:tellahassan1@gmail.com?subject=Booking%20enquiry%20—%20Define%20Beauty%20Studio">
+            <span class="w-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
+            <span><span class="w-main">tellahassan1@gmail.com</span><br><span class="w-sub">Email the studio to book or ask about pricing</span></span>
+          </a>
+        </div>
+      </div>
+      <form class="book-form reveal" id="bookForm">
+        <h3>Write your message</h3>
+        <p class="bf-sub">Fill this in and send it by email, or copy it into an Instagram DM.</p>
+        <div class="field">
+          <label for="bfName">Your name</label>
+          <input id="bfName" type="text" placeholder="e.g. Sarah" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="bfService">I'm interested in</label>
+          <select id="bfService">
+            <option>PMU Consultations</option>
+            <option>Brow Lamination</option>
+            <option>Brow Staining</option>
+            <option>Lash Lifts</option>
+            <option>Lash Tints</option>
+            <option>Facials</option>
+            <option>Hair Growth Treatments</option>
+            <option>Red Light Therapy</option>
+            <option>Not sure yet — I'd like advice</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="bfMsg">Your message</label>
+          <textarea id="bfMsg" placeholder="Hi! I'd love to book a consultation. Could you share pricing and availability?"></textarea>
+        </div>
+        <div class="bf-actions">
+          <button class="btn btn-rose" type="submit">Send by Email</button>
+          <button class="btn btn-ghost" type="button" id="copyMsg">Copy for Instagram DM</button>
+        </div>
+        <div class="copy-row">
+          <span>Prefer to type the address yourself?</span>
+          <button class="copy-btn" type="button" id="copyEmail">Copy email address</button>
+          <span id="copyFeedback" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="wm-name">Define Beauty Studio</span>
+        <p>Natural, polished beauty — done with care. Brows, lashes, skin and permanent makeup in Ottawa, Ontario.</p>
+      </div>
+      <div class="foot-links">
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#welcome">Welcome</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#journey">Your Visit</a></li>
+            <li><a href="#gallery">Style Gallery</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Book</h4>
+          <ul>
+            <li><a href="https://www.instagram.com/definebeautystudio_/" target="_blank" rel="noopener">Instagram @definebeautystudio_</a></li>
+            <li><a href="mailto:tellahassan1@gmail.com">tellahassan1@gmail.com</a></li>
+            <li><a href="#book">Book a Consultation</a></li>
+            <li><a href="#policies">Studio Policies</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="concept">
+      <span>© Define Beauty Studio · Ottawa, ON</span>
+      <span>Concept website demo — photos are labelled style examples, not the studio's own work.</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="sticky-bar" aria-label="Quick contact">
+  <a href="https://www.instagram.com/definebeautystudio_/" target="_blank" rel="noopener">Instagram DM</a>
+  <a href="mailto:tellahassan1@gmail.com?subject=Booking%20enquiry%20—%20Define%20Beauty%20Studio">Email</a>
+  <a class="sb-book" href="#book">Book Now</a>
+</nav>
+
+<script>
+(function(){
+  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* serif word-rise headline */
+  var title = document.getElementById('heroTitle');
+  if (title && !reduced) {
+    var nodes = Array.prototype.slice.call(title.childNodes);
+    title.innerHTML = '';
+    var delay = 0;
+    nodes.forEach(function(node){
+      var isEm = node.nodeType === 1;
+      var text = node.textContent;
+      text.split(/(\s+)/).forEach(function(part){
+        if (!part) return;
+        if (/^\s+$/.test(part)) { title.appendChild(document.createTextNode(' ')); return; }
+        var span = document.createElement('span');
+        span.className = 'word';
+        span.style.animationDelay = delay + 'ms';
+        delay += 110;
+        if (isEm) { var em = document.createElement('em'); em.textContent = part; span.appendChild(em); }
+        else span.textContent = part;
+        title.appendChild(span);
+      });
+    });
+  }
+
+  /* scroll reveals + arch unveil, with safety net so nothing stays hidden */
+  var revealEls = document.querySelectorAll('.reveal, .arch-reveal');
+  function showAll(){ revealEls.forEach(function(el){ el.classList.add('in'); }); }
+  if (reduced || !('IntersectionObserver' in window)) {
+    showAll();
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    revealEls.forEach(function(el){ io.observe(el); });
+    /* safety: anything still hidden after 4s becomes visible */
+    setTimeout(showAll, 4000);
+  }
+
+  /* parallax inside arch frames */
+  var px = document.querySelectorAll('.parallax');
+  if (!reduced && px.length) {
+    var ticking = false;
+    function update(){
+      ticking = false;
+      var vh = window.innerHeight;
+      px.forEach(function(img){
+        var r = img.parentElement.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > vh) return;
+        var progress = (r.top + r.height / 2 - vh / 2) / vh; /* -0.5..0.5 */
+        img.style.transform = 'translateY(' + (progress * -26) + 'px)';
+      });
+    }
+    window.addEventListener('scroll', function(){
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    update();
+  }
+
+  /* seamless marquee: duplicate the track content */
+  var track = document.getElementById('marqueeTrack');
+  if (track) track.innerHTML += track.innerHTML;
+
+  /* service "ask" links preselect the service in the booking form */
+  var select = document.getElementById('bfService');
+  document.querySelectorAll('[data-service]').forEach(function(link){
+    link.addEventListener('click', function(){
+      var wanted = link.getAttribute('data-service');
+      for (var i = 0; i < select.options.length; i++) {
+        if (select.options[i].text === wanted) { select.selectedIndex = i; break; }
+      }
+    });
+  });
+
+  /* book-by-message */
+  var EMAIL = 'tellahassan1@gmail.com';
+  function buildMessage(){
+    var name = document.getElementById('bfName').value.trim();
+    var service = select.value;
+    var msg = document.getElementById('bfMsg').value.trim();
+    var lines = ['Hi Define Beauty Studio!'];
+    if (name) lines.push("My name is " + name + '.');
+    lines.push("I'm interested in: " + service + '.');
+    if (msg) lines.push(msg);
+    else lines.push('Could you share pricing and availability? Thank you!');
+    return lines.join('\n');
+  }
+  document.getElementById('bookForm').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var subject = 'Booking enquiry — ' + select.value + ' · Define Beauty Studio';
+    window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(buildMessage());
+  });
+
+  var feedback = document.getElementById('copyFeedback');
+  function copyText(text, doneMsg){
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); feedback.textContent = doneMsg; }
+      catch (e) { feedback.textContent = text; }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ feedback.textContent = doneMsg; }, fallback);
+    } else fallback();
+  }
+  document.getElementById('copyMsg').addEventListener('click', function(){
+    copyText(buildMessage(), 'Message copied — paste it into your Instagram DM ✓');
+  });
+  document.getElementById('copyEmail').addEventListener('click', function(){
+    copyText(EMAIL, 'Email copied ✓');
+  });
+})();
+</script>
+</body>
+</html>
