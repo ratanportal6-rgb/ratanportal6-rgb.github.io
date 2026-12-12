@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Sky Nails — Nagelstudio in Frankfurt-Niederrad | Maniküre, Pediküre & Nail Art</title>
+<meta name="description" content="My Sky Nails, Bruchfeldstraße 54, 60528 Frankfurt am Main (Niederrad): Acryl, Dip Powder, Gel-Verlängerung, Maniküre, Pediküre und Nail Art. Termin per Instagram-Nachricht oder Telefon 069 67866365.">
+<script>document.documentElement.classList.add("js");</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sky-50:#f2f9fd; --sky-100:#e3f1fa; --sky-200:#c7e4f4; --sky-300:#9fd0ec;
+  --sky-500:#4a9ecf; --sky-700:#256b96; --ink:#17384d; --ink-soft:#3d6076;
+  --cloud:#ffffff; --blush:#f7e3e0; --gold:#c2a15c;
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:'Jost',system-ui,-apple-system,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--sky-50);line-height:1.65;font-weight:300;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12;color:var(--ink)}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.72rem;font-weight:500;color:var(--sky-700)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.85rem 1.7rem;border-radius:999px;font-family:var(--sans);font-size:.95rem;font-weight:500;letter-spacing:.04em;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .35s,background .35s}
+.btn:hover{transform:translateY(-3px)}
+.btn-sky{background:linear-gradient(135deg,var(--sky-500),var(--sky-700));color:#fff;box-shadow:0 12px 28px -10px rgba(37,107,150,.55)}
+.btn-sky:hover{box-shadow:0 18px 34px -10px rgba(37,107,150,.6)}
+.btn-ghost{background:rgba(255,255,255,.75);color:var(--sky-700);border-color:var(--sky-300);backdrop-filter:blur(6px)}
+.btn-ghost:hover{background:#fff}
+
+/* ---------- header (absolute, transparent — Aqua style) ---------- */
+header{position:absolute;top:0;left:0;right:0;z-index:20;padding:20px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{text-decoration:none;display:flex;align-items:center;gap:.7rem}
+.logo .mark{width:44px;height:44px;border-radius:50%;background:linear-gradient(160deg,#fff,var(--sky-200));display:grid;place-items:center;box-shadow:0 6px 18px -6px rgba(37,107,150,.45);font-family:var(--serif);font-size:1.15rem;font-weight:600;color:var(--sky-700)}
+.logo .name{font-family:var(--serif);font-size:1.45rem;font-weight:600;letter-spacing:.02em;line-height:1}
+.logo .sub{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-soft)}
+nav.main{display:flex;gap:2rem;font-size:.92rem;font-weight:400}
+nav.main a{text-decoration:none;position:relative;padding:.2rem 0}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--sky-500);transition:width .35s}
+nav.main a:hover::after{width:100%}
+.head-cta{display:flex;gap:.6rem;align-items:center}
+.head-cta .btn{padding:.6rem 1.25rem;font-size:.88rem}
+@media(max-width:860px){nav.main{display:none}.head-cta .btn-ghost{display:none}}
+
+/* ---------- hero: open sky ---------- */
+.hero{position:relative;padding:150px 0 0;background:linear-gradient(180deg,#bfe2f5 0%,#dff1fb 45%,var(--sky-50) 100%);overflow:hidden}
+.cloud{position:absolute;background:#fff;border-radius:999px;opacity:.85;filter:blur(2px);animation:drift linear infinite;pointer-events:none}
+.cloud::before,.cloud::after{content:"";position:absolute;background:#fff;border-radius:50%}
+.cloud::before{width:55%;height:180%;left:16%;top:-95%}
+.cloud::after{width:38%;height:130%;right:14%;top:-60%}
+@keyframes drift{from{transform:translateX(-16vw)}to{transform:translateX(116vw)}}
+.bubble{position:absolute;border-radius:50%;background:radial-gradient(circle at 32% 30%,rgba(255,255,255,.95),rgba(255,255,255,.15) 60%);border:1px solid rgba(255,255,255,.7);animation:rise linear infinite;pointer-events:none}
+@keyframes rise{0%{transform:translateY(30px);opacity:0}15%{opacity:.9}100%{transform:translateY(-46vh);opacity:0}}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-bottom:70px}
+.hero h1{font-size:clamp(2.7rem,6vw,4.4rem);margin:.7rem 0 1rem}
+.hero h1 em{font-style:italic;color:var(--sky-700)}
+.hero p.lead{font-size:1.13rem;color:var(--ink-soft);max-width:32rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.9rem}
+.open-pill{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.5rem;background:rgba(255,255,255,.8);border:1px solid var(--sky-200);border-radius:999px;padding:.45rem 1.05rem;font-size:.88rem;font-weight:400;color:var(--ink-soft)}
+.open-pill .dot{width:9px;height:9px;border-radius:50%;background:#9db8c6;flex:none}
+.open-pill.is-open .dot{background:#3fae6a;box-shadow:0 0 0 0 rgba(63,174,106,.5);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(63,174,106,0)}100%{box-shadow:0 0 0 0 rgba(63,174,106,0)}}
+.hero-photo{position:relative;justify-self:center;width:min(420px,88vw)}
+.hero-photo .arch{border-radius:999px 999px 26px 26px;overflow:hidden;border:6px solid rgba(255,255,255,.85);box-shadow:0 34px 60px -24px rgba(37,107,150,.5);aspect-ratio:4/5}
+.hero-photo .arch img{width:100%;height:100%;object-fit:cover;animation:floaty 7s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:scale(1.04) translateY(0)}50%{transform:scale(1.04) translateY(-9px)}}
+.hero-photo figcaption{position:absolute;left:50%;transform:translateX(-50%);bottom:-16px;background:#fff;border-radius:999px;padding:.4rem 1.1rem;font-size:.8rem;letter-spacing:.06em;color:var(--ink-soft);box-shadow:0 10px 24px -10px rgba(23,56,77,.35);white-space:nowrap}
+.hero-photo .ring{position:absolute;inset:-22px;border:1px dashed var(--sky-300);border-radius:999px 999px 34px 34px;animation:spinSlow 46s linear infinite;pointer-events:none}
+@keyframes spinSlow{to{transform:rotate(1.2deg)}}
+.wave{display:block;width:100%;height:70px;margin-bottom:-1px}
+@media(max-width:860px){.hero{padding-top:118px}.hero-grid{grid-template-columns:1fr;text-align:center;padding-bottom:56px}.hero p.lead{margin:0 auto}.hero-ctas,.open-pill{justify-content:center}}
+
+/* ---------- sections ---------- */
+section{padding:84px 0}
+.sec-head{max-width:640px;margin-bottom:44px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head h2{font-size:clamp(2rem,4.4vw,2.9rem);margin:.55rem 0 .7rem}
+.sec-head p{color:var(--ink-soft)}
+.js .reveal{opacity:0;transform:translateY(34px)}
+.js .reveal.in{opacity:1;transform:none;transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}.reveal{opacity:1;transform:none}
+}
+
+/* welcome split */
+.welcome{background:#fff}
+.welcome-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:56px;align-items:center}
+.welcome-photo{position:relative}
+.welcome-photo img{border-radius:26px;aspect-ratio:4/4.6;object-fit:cover;width:100%;box-shadow:0 30px 54px -26px rgba(23,56,77,.45)}
+.welcome-photo .badge{position:absolute;right:-14px;bottom:26px;background:linear-gradient(150deg,var(--sky-500),var(--sky-700));color:#fff;border-radius:20px;padding:1rem 1.25rem;max-width:230px;box-shadow:0 20px 36px -16px rgba(37,107,150,.65)}
+.welcome-photo .badge strong{font-family:var(--serif);font-size:1.25rem;display:block;line-height:1.2}
+.welcome-photo .badge span{font-size:.85rem;opacity:.92}
+.fact-list{list-style:none;margin-top:1.6rem;display:grid;gap:.9rem}
+.fact-list li{display:flex;gap:.85rem;align-items:flex-start;color:var(--ink-soft)}
+.fact-list .ic{flex:none;width:34px;height:34px;border-radius:50%;background:var(--sky-100);display:grid;place-items:center;color:var(--sky-700)}
+.fact-list strong{color:var(--ink);font-weight:500}
+@media(max-width:860px){.welcome-grid{grid-template-columns:1fr}.welcome-photo .badge{right:12px}}
+
+/* treatment menu (Aqua service-menu style) */
+.menu-sec{background:linear-gradient(180deg,var(--sky-50),var(--sky-100))}
+.menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.menu-card{background:rgba(255,255,255,.92);border:1px solid var(--sky-200);border-radius:26px;padding:34px 36px;box-shadow:0 22px 44px -30px rgba(37,107,150,.45);transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s}
+.menu-card:hover{transform:translateY(-6px);box-shadow:0 32px 54px -30px rgba(37,107,150,.55)}
+.menu-card h3{font-size:1.65rem;display:flex;align-items:center;gap:.7rem;margin-bottom:.4rem}
+.menu-card h3 .ic{width:40px;height:40px;border-radius:50%;background:var(--sky-100);display:grid;place-items:center;color:var(--sky-700);flex:none}
+.menu-card>p{color:var(--ink-soft);font-size:.95rem;margin-bottom:1.1rem}
+.menu-card ul{list-style:none}
+.menu-card li{display:flex;align-items:baseline;gap:.7rem;padding:.62rem 0;border-bottom:1px dashed var(--sky-200);font-weight:400}
+.menu-card li:last-child{border-bottom:none}
+.menu-card li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sky-300);flex:none;transform:translateY(-2px)}
+.menu-card li small{margin-left:auto;color:var(--ink-soft);font-size:.82rem;text-align:right}
+.menu-note{margin-top:26px;text-align:center;color:var(--ink-soft);font-size:.95rem}
+.menu-note a{color:var(--sky-700);font-weight:500}
+@media(max-width:860px){.menu-grid{grid-template-columns:1fr}.menu-card{padding:28px 24px}}
+
+/* gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.g-item{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/4.4;cursor:zoom-in;border:none;padding:0;background:var(--sky-100);font-family:inherit}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,1,.36,1)}
+.g-item:hover img,.g-item:focus-visible img{transform:scale(1.08)}
+.g-item .cap{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.88);backdrop-filter:blur(4px);border-radius:999px;padding:.32rem .95rem;font-size:.8rem;font-weight:400;color:var(--ink)}
+.g-item .tag{position:absolute;right:14px;top:14px;background:rgba(23,56,77,.55);color:#fff;border-radius:999px;padding:.22rem .7rem;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
+.gallery-note{margin-top:22px;text-align:center;color:var(--ink-soft);font-size:.95rem}
+.gallery-note a{color:var(--sky-700);font-weight:500}
+@media(max-width:700px){.gallery-grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+
+/* booking */
+.booking{background:linear-gradient(180deg,var(--sky-100),#fff)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:44px}
+.step{background:#fff;border:1px solid var(--sky-200);border-radius:24px;padding:28px;text-align:center}
+.step .num{width:52px;height:52px;margin:0 auto 14px;border-radius:50%;background:linear-gradient(150deg,var(--sky-300),var(--sky-500));color:#fff;font-family:var(--serif);font-size:1.5rem;font-weight:600;display:grid;place-items:center;animation:bob 4.5s ease-in-out infinite}
+.step:nth-child(2) .num{animation-delay:1.2s}.step:nth-child(3) .num{animation-delay:2.4s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.step h3{font-size:1.35rem;margin-bottom:.4rem}
+.step p{color:var(--ink-soft);font-size:.94rem}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.composer{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:start}
+.composer-card{background:#fff;border:1px solid var(--sky-200);border-radius:26px;padding:34px 36px;box-shadow:0 24px 48px -32px rgba(37,107,150,.5)}
+.composer-card h3{font-size:1.6rem;margin-bottom:.3rem}
+.composer-card>p{color:var(--ink-soft);font-size:.95rem;margin-bottom:1.3rem}
+.field{margin-bottom:1.15rem}
+.field label{display:block;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--sky-700);margin-bottom:.45rem}
+.field input[type=text]{width:100%;padding:.8rem 1rem;border:1px solid var(--sky-200);border-radius:14px;font-family:var(--sans);font-size:1rem;color:var(--ink);background:var(--sky-50)}
+.field input[type=text]:focus{outline:2px solid var(--sky-300);outline-offset:1px;background:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid var(--sky-300);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.45rem 1rem;font-family:var(--sans);font-size:.9rem;cursor:pointer;transition:all .3s}
+.chip:hover{border-color:var(--sky-500);color:var(--sky-700)}
+.chip.on{background:linear-gradient(135deg,var(--sky-500),var(--sky-700));color:#fff;border-color:transparent;box-shadow:0 8px 18px -8px rgba(37,107,150,.6)}
+.preview{background:linear-gradient(160deg,var(--sky-700),var(--ink));color:#eaf5fc;border-radius:26px;padding:34px 36px;position:relative;overflow:hidden}
+.preview::after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(159,208,236,.35),transparent 70%);right:-90px;top:-90px}
+.preview h3{color:#fff;font-size:1.6rem;margin-bottom:.3rem;position:relative;z-index:1}
+.preview>p{font-size:.92rem;opacity:.85;margin-bottom:1.2rem;position:relative;z-index:1}
+.preview .msg{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:1.1rem 1.25rem;white-space:pre-line;font-size:.98rem;min-height:150px;position:relative;z-index:1}
+.preview .actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;position:relative;z-index:1}
+.preview .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.preview .btn-ghost:hover{background:rgba(255,255,255,.22)}
+.copied{font-size:.88rem;color:var(--sky-200);align-self:center;opacity:0;transition:opacity .3s}
+.copied.show{opacity:1}
+@media(max-width:860px){.composer{grid-template-columns:1fr}.composer-card,.preview{padding:28px 24px}}
+
+/* location & hours */
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.loc-card{background:#fff;border:1px solid var(--sky-200);border-radius:26px;padding:36px;box-shadow:0 22px 44px -32px rgba(37,107,150,.45)}
+.loc-card h3{font-size:1.6rem;margin-bottom:1rem}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem .8rem;border-radius:12px;font-weight:400}
+.hours li.today{background:var(--sky-100);color:var(--sky-700);font-weight:500}
+.hours li span:last-child{color:var(--ink-soft)}
+.hours li.today span:last-child{color:var(--sky-700)}
+.loc-card address{font-style:normal;color:var(--ink-soft);margin-bottom:1.1rem}
+.loc-card address strong{color:var(--ink);font-family:var(--serif);font-size:1.3rem;font-weight:600;display:block}
+.loc-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+@media(max-width:860px){.loc-grid{grid-template-columns:1fr}.loc-card{padding:28px 24px}}
+
+footer{background:var(--ink);color:#cfe6f3;padding:56px 0 40px;text-align:center}
+footer .fname{font-family:var(--serif);font-size:1.9rem;color:#fff;font-weight:600}
+footer p{font-size:.92rem;opacity:.85;max-width:560px;margin:.6rem auto}
+footer a{color:#fff}
+footer .demo-note{margin-top:1.6rem;font-size:.8rem;opacity:.6;border-top:1px solid rgba(255,255,255,.15);padding-top:1.2rem}
+
+/* lightbox */
+.lightbox{position:fixed;inset:0;background:rgba(15,38,54,.88);backdrop-filter:blur(6px);z-index:60;display:none;place-items:center;padding:24px}
+.lightbox.open{display:grid}
+.lightbox img{max-height:82vh;max-width:min(680px,94vw);border-radius:20px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.lightbox .lb-cap{color:#eaf5fc;text-align:center;margin-top:14px;font-size:.95rem}
+.lightbox button{position:absolute;top:20px;right:22px;width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;font-size:1.3rem;cursor:pointer}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#start" aria-label="My Sky Nails — zur Startseite">
+      <span class="mark">S</span>
+      <span><span class="name">My Sky Nails</span><br><span class="sub">Frankfurt · Niederrad</span></span>
+    </a>
+    <nav class="main" aria-label="Hauptnavigation">
+      <a href="#studio">Studio</a>
+      <a href="#leistungen">Leistungen</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="head-cta">
+      <a class="btn btn-ghost" href="tel:+496967866365">069 67866365</a>
+      <a class="btn btn-sky" href="#termin">Termin anfragen</a>
+    </div>
+  </div>
+</header>
+
+<main id="start">
+<!-- HERO -->
+<div class="hero">
+  <span class="cloud" style="width:150px;height:44px;top:110px;animation-duration:75s"></span>
+  <span class="cloud" style="width:210px;height:56px;top:210px;animation-duration:105s;animation-delay:-40s;opacity:.6"></span>
+  <span class="cloud" style="width:110px;height:34px;top:64px;animation-duration:60s;animation-delay:-22s;opacity:.7"></span>
+  <span class="bubble" style="width:16px;height:16px;left:8%;bottom:60px;animation-duration:11s"></span>
+  <span class="bubble" style="width:10px;height:10px;left:16%;bottom:40px;animation-duration:9s;animation-delay:2.5s"></span>
+  <span class="bubble" style="width:22px;height:22px;right:10%;bottom:80px;animation-duration:13s;animation-delay:1.2s"></span>
+  <span class="bubble" style="width:12px;height:12px;right:20%;bottom:36px;animation-duration:10s;animation-delay:4s"></span>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Nagelstudio · Bruchfeldstraße 54</p>
+      <h1>Schöne Nägel,<br><em>leicht wie der Himmel.</em></h1>
+      <p class="lead">Willkommen bei My Sky Nails in Frankfurt-Niederrad. Acryl, Dip Powder, Gel-Verlängerung, Maniküre, Pediküre und Nail Art — sorgfältig gearbeitet, in ruhiger Atmosphäre, ganz in Ihrer Nähe.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-sky" href="#termin">Termin per Nachricht</a>
+        <a class="btn btn-ghost" href="#leistungen">Leistungen entdecken</a>
+      </div>
+      <p class="open-pill" id="openPill"><span class="dot" aria-hidden="true"></span><span id="openText">Mo–Fr 9:30–19:00 · Sa 9:30–17:00 Uhr</span></p>
+    </div>
+    <figure class="hero-photo">
+      <span class="ring" aria-hidden="true"></span>
+      <div class="arch"><img src="https://peonynaillounge.com/_assets/v11/7d9bf632611d2cfe0b2b9e7eb20dac873f15fecf.png" alt="Stilbeispiel: hellblaue, mandelförmige Nägel" fetchpriority="high"></div>
+      <figcaption>Stilbeispiel · Unsere Arbeiten: @myskynails_ffm</figcaption>
+    </figure>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0,42 C240,78 480,6 720,34 C960,62 1200,10 1440,40 L1440,70 L0,70 Z" fill="#ffffff"/></svg>
+</div>
+
+<!-- STUDIO -->
+<section class="welcome" id="studio">
+  <div class="wrap welcome-grid">
+    <div class="welcome-photo reveal">
+      <img src="https://static.glossgenius.com/public/service/2566fd35adc0ffa354ca965ee209d576976c3f20/image/deac8b15f59f299606aa05b743646478.jpg" alt="Stilbeispiel: pastellblaue Nägel auf weißem Stoff" loading="lazy">
+      <div class="badge"><strong>Mitten in Niederrad</strong><span>Tram Schwarzwaldstraße — nur ca. 1 Minute zu Fuß</span></div>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Ihr Studio</p>
+      <h2 style="font-size:clamp(2rem,4.4vw,2.9rem);margin:.55rem 0 .8rem">Ein ruhiger Ort für<br>gepflegte Hände &amp; Füße</h2>
+      <p style="color:var(--ink-soft)">In der Bruchfeldstraße 54 in Frankfurt-Niederrad nehmen wir uns Zeit für Ihre Nägel: von der klassischen Maniküre über Gel- und Acryl-Modellage bis zu Dip Powder und individuellem Nail Art. Auch Herren sind bei uns herzlich willkommen — mit eigener Maniküre und Pediküre.</p>
+      <ul class="fact-list">
+        <li><span class="ic" aria-hidden="true">✿</span><span><strong>Alles rund um den Nagel</strong> — Modellage, Verlängerung, Farbe und Design an einem Ort.</span></li>
+        <li><span class="ic" aria-hidden="true">☁</span><span><strong>Für Sie und Ihn</strong> — Maniküre &amp; Pediküre auch speziell für Herren.</span></li>
+        <li><span class="ic" aria-hidden="true">✦</span><span><strong>Einfach erreichbar</strong> — Termin per Instagram-Nachricht an <a href="https://www.instagram.com/myskynails_ffm/" target="_blank" rel="noopener" style="color:var(--sky-700);font-weight:500">@myskynails_ffm</a> oder telefonisch unter <a href="tel:+496967866365" style="color:var(--sky-700);font-weight:500">069 67866365</a>.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- LEISTUNGEN -->
+<section class="menu-sec" id="leistungen">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow">Behandlungsmenü</p>
+      <h2>Unsere Leistungen</h2>
+      <p>Stellen Sie sich Ihren Besuch zusammen — gern auch mehrere Behandlungen in einem Termin. Die genauen Preise erfahren Sie bei Ihrer Anfrage oder direkt im Studio.</p>
+    </div>
+    <div class="menu-grid">
+      <article class="menu-card reveal">
+        <h3><span class="ic" aria-hidden="true">✦</span>Modellage &amp; Verlängerung</h3>
+        <p>Für Länge, Form und Haltbarkeit — in der Technik, die zu Ihren Nägeln passt.</p>
+        <ul>
+          <li>Acryl-Nägel <small>Neumodellage</small></li>
+          <li>Gel-Nagelverlängerung <small>natürlich &amp; stabil</small></li>
+          <li>Nagelverlängerung <small>Form nach Wunsch</small></li>
+          <li>Dip-Powder-Nägel <small>ohne UV-Licht</small></li>
+          <li>Gel-Nägel <small>Verstärkung &amp; Farbe</small></li>
+        </ul>
+      </article>
+      <article class="menu-card reveal">
+        <h3><span class="ic" aria-hidden="true">✿</span>Hände &amp; Design</h3>
+        <p>Pflege und Farbe für gepflegte Hände — von dezent bis auffällig.</p>
+        <ul>
+          <li>Maniküre <small>klassisch &amp; sorgfältig</small></li>
+          <li>Nagellack <small>Farbe nach Wahl</small></li>
+          <li>Nail Art <small>Design nach Vorlage</small></li>
+          <li>Maniküre &amp; Pediküre <small>im Kombi-Termin</small></li>
+        </ul>
+      </article>
+      <article class="menu-card reveal">
+        <h3><span class="ic" aria-hidden="true">☁</span>Füße &amp; Pflege</h3>
+        <p>Entspannung und Pflege für Ihre Füße — das ganze Jahr über.</p>
+        <ul>
+          <li>Pediküre <small>Pflege &amp; Form</small></li>
+          <li>Maniküre &amp; Pediküre <small>alles in einem Besuch</small></li>
+          <li>Nagellack für die Füße <small>auf Wunsch</small></li>
+        </ul>
+      </article>
+      <article class="menu-card reveal">
+        <h3><span class="ic" aria-hidden="true">♡</span>Für Herren</h3>
+        <p>Gepflegte Hände und Füße gehören dazu — unkompliziert und diskret.</p>
+        <ul>
+          <li>Herren-Maniküre <small>Form &amp; Pflege</small></li>
+          <li>Herren-Pediküre <small>Pflege &amp; Entspannung</small></li>
+        </ul>
+      </article>
+    </div>
+    <p class="menu-note reveal">Sie sind unsicher, welche Behandlung zu Ihnen passt? Schreiben Sie uns einfach — wir beraten Sie gern: <a href="https://www.instagram.com/myskynails_ffm/" target="_blank" rel="noopener">@myskynails_ffm</a> oder <a href="tel:+496967866365">069 67866365</a>.</p>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section id="galerie">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow">Inspiration</p>
+      <h2>Stilbeispiele für Ihren Look</h2>
+      <p>Ein paar Ideen in unseren Himmelsfarben. Bringen Sie gern Ihr Wunschdesign als Vorlage mit — unsere eigenen Arbeiten sehen Sie auf Instagram.</p>
+    </div>
+    <div class="gallery-grid">
+      <button class="g-item reveal" type="button" data-cap="Himmelblau, mandelförmig — Stilbeispiel"><img src="https://peonynaillounge.com/_assets/v11/7d9bf632611d2cfe0b2b9e7eb20dac873f15fecf.png" alt="Stilbeispiel: hellblaue mandelförmige Nägel" loading="lazy"><span class="tag">Stilbeispiel</span><span class="cap">Himmelblau · Mandel</span></button>
+      <button class="g-item reveal" type="button" data-cap="Pastellblau, kurz &amp; rund — Stilbeispiel"><img src="https://d375139ucebi94.cloudfront.net/region2/pl/294242/user_more_photos/d6a284d3c6c64c8d8199b02f1b98e89e.jpeg" alt="Stilbeispiel: kurze pastellblaue Nägel" loading="lazy"><span class="tag">Stilbeispiel</span><span class="cap">Pastellblau · Kurz</span></button>
+      <button class="g-item reveal" type="button" data-cap="French, klassisch &amp; zeitlos — Stilbeispiel"><img src="https://app.lee.co.il/office/files/uploads/643611_68333b56d39bc.jpg" alt="Stilbeispiel: klassische French-Maniküre" loading="lazy"><span class="tag">Stilbeispiel</span><span class="cap">French · Klassisch</span></button>
+      <button class="g-item reveal" type="button" data-cap="Wolkenweiß &amp; Hellblau — Stilbeispiel"><img src="https://d2zdpiztbgorvt.cloudfront.net/region1/us/1520853/inspiration/aafee88593dd42278388bbfebd84da-glamur-nails-inspiration-e0843dfc921942389831db3574bb71-booksy.jpeg" alt="Stilbeispiel: hellblaue Nägel auf weißem Fell" loading="lazy"><span class="tag">Stilbeispiel</span><span class="cap">Wolkenweiß · Blau</span></button>
+      <button class="g-item reveal" type="button" data-cap="French, mandelförmig — Stilbeispiel"><img src="https://d375139ucebi94.cloudfront.net/region2/fr/33987/inspiration/ebce2a23050248faa0f053a1416736-sublim-ailes-inspiration-f2ce57f2704f47d9849851b4042578-booksy.jpeg" alt="Stilbeispiel: French-Nägel in Mandelform" loading="lazy"><span class="tag">Stilbeispiel</span><span class="cap">French · Mandel</span></button>
+      <button class="g-item reveal" type="button" data-cap="Sky Blue, squoval — Stilbeispiel"><img src="https://static.glossgenius.com/public/service/2566fd35adc0ffa354ca965ee209d576976c3f20/image/deac8b15f59f299606aa05b743646478.jpg" alt="Stilbeispiel: sky-blue Nägel in Squoval-Form" loading="lazy"><span class="tag">Stilbeispiel</span><span class="cap">Sky Blue · Squoval</span></button>
+    </div>
+    <p class="gallery-note reveal">Alle Fotos sind Stilbeispiele. Unsere echten Arbeiten finden Sie auf Instagram: <a href="https://www.instagram.com/myskynails_ffm/" target="_blank" rel="noopener">@myskynails_ffm</a></p>
+  </div>
+</section>
+
+<!-- TERMIN -->
+<section class="booking" id="termin">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow">Termin</p>
+      <h2>In drei Schritten zu Ihrem Termin</h2>
+      <p>Kein Warten am Telefon: Stellen Sie Ihre Anfrage hier zusammen und senden Sie sie uns als Nachricht — wir melden uns mit einer Bestätigung.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num">1</div><h3>Behandlung wählen</h3><p>Tippen Sie unten auf alles, was Sie sich wünschen — gern auch eine Kombination.</p></div>
+      <div class="step reveal"><div class="num">2</div><h3>Nachricht senden</h3><p>Text kopieren und per Instagram-Nachricht schicken — oder einfach anrufen.</p></div>
+      <div class="step reveal"><div class="num">3</div><h3>Bestätigung erhalten</h3><p>Wir bestätigen Ihren Wunschtermin oder schlagen Ihnen eine Alternative vor.</p></div>
+    </div>
+    <div class="composer">
+      <div class="composer-card reveal">
+        <h3>Ihre Anfrage zusammenstellen</h3>
+        <p>Wählen Sie Ihre Behandlungen und Ihren Wunschtermin — die Nachricht entsteht automatisch.</p>
+        <div class="field">
+          <label for="fName">Ihr Name</label>
+          <input type="text" id="fName" placeholder="z. B. Anna" autocomplete="name">
+        </div>
+        <div class="field">
+          <label>Behandlungen</label>
+          <div class="chips" id="chips">
+            <button type="button" class="chip">Maniküre</button>
+            <button type="button" class="chip">Pediküre</button>
+            <button type="button" class="chip">Acryl-Nägel</button>
+            <button type="button" class="chip">Gel-Verlängerung</button>
+            <button type="button" class="chip">Dip Powder</button>
+            <button type="button" class="chip">Nail Art</button>
+            <button type="button" class="chip">Herren-Maniküre</button>
+            <button type="button" class="chip">Herren-Pediküre</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="fWhen">Wunschtermin</label>
+          <input type="text" id="fWhen" placeholder="z. B. Freitag ab 16 Uhr oder Samstag vormittags">
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <label for="fNote">Anmerkung (optional)</label>
+          <input type="text" id="fNote" placeholder="z. B. French-Design, Vorlage bringe ich mit">
+        </div>
+      </div>
+      <div class="preview reveal">
+        <h3>Ihre Nachricht</h3>
+        <p>So kommt Ihre Anfrage bei uns an:</p>
+        <div class="msg" id="msgPreview" aria-live="polite"></div>
+        <div class="actions">
+          <button type="button" class="btn btn-sky" id="copyBtn">Nachricht kopieren</button>
+          <a class="btn btn-ghost" href="https://www.instagram.com/myskynails_ffm/" target="_blank" rel="noopener">Instagram öffnen</a>
+          <a class="btn btn-ghost" href="tel:+496967866365">Anrufen</a>
+          <span class="copied" id="copiedNote">Kopiert ✓</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <p class="eyebrow">Standort &amp; Zeiten</p>
+      <h2>So finden Sie uns</h2>
+    </div>
+    <div class="loc-grid">
+      <div class="loc-card reveal">
+        <h3>Adresse &amp; Kontakt</h3>
+        <address>
+          <strong>My Sky Nails</strong>
+          Bruchfeldstraße 54<br>
+          60528 Frankfurt am Main · Niederrad
+        </address>
+        <p style="color:var(--ink-soft)">Tram-Haltestelle Schwarzwaldstraße — ca. 1 Minute zu Fuß.</p>
+        <div class="loc-actions">
+          <a class="btn btn-sky" href="https://www.google.com/maps/search/?api=1&amp;query=My+Sky+Nails+Bruchfeldstra%C3%9Fe+54+60528+Frankfurt+am+Main" target="_blank" rel="noopener">Route planen</a>
+          <a class="btn btn-ghost" href="tel:+496967866365">069 67866365</a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/myskynails_ffm/" target="_blank" rel="noopener">@myskynails_ffm</a>
+        </div>
+      </div>
+      <div class="loc-card reveal">
+        <h3>Öffnungszeiten</h3>
+        <ul class="hours" id="hoursList">
+          <li data-day="1"><span>Montag</span><span>9:30 – 19:00 Uhr</span></li>
+          <li data-day="2"><span>Dienstag</span><span>9:30 – 19:00 Uhr</span></li>
+          <li data-day="3"><span>Mittwoch</span><span>9:30 – 19:00 Uhr</span></li>
+          <li data-day="4"><span>Donnerstag</span><span>9:30 – 19:00 Uhr</span></li>
+          <li data-day="5"><span>Freitag</span><span>9:30 – 19:00 Uhr</span></li>
+          <li data-day="6"><span>Samstag</span><span>9:30 – 17:00 Uhr</span></li>
+          <li data-day="0"><span>Sonntag</span><span>geschlossen</span></li>
+        </ul>
+        <p style="color:var(--ink-soft);margin-top:1rem;font-size:.94rem" id="hoursNote">Termine am besten vorab per Nachricht oder Telefon vereinbaren.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="fname">My Sky Nails</p>
+    <p>Bruchfeldstraße 54 · 60528 Frankfurt am Main (Niederrad)<br>
+    <a href="tel:+496967866365">069 67866365</a> · <a href="https://www.instagram.com/myskynails_ffm/" target="_blank" rel="noopener">Instagram @myskynails_ffm</a></p>
+    <p>Mo–Fr 9:30–19:00 Uhr · Sa 9:30–17:00 Uhr · So geschlossen</p>
+    <p class="demo-note">Dies ist eine unverbindliche Website-Demo und nicht die offizielle Website des Studios. Alle Angaben ohne Gewähr — bitte vor dem Besuch im Studio prüfen. Fotos: Stilbeispiele.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Fotoansicht">
+  <button type="button" id="lbClose" aria-label="Schließen">×</button>
+  <figure><img id="lbImg" src="" alt=""><figcaption class="lb-cap" id="lbCap"></figcaption></figure>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  /* Öffnungsstatus (Europe/Berlin) */
+  var HOURS={0:null,1:[570,1140],2:[570,1140],3:[570,1140],4:[570,1140],5:[570,1140],6:[570,1020]};
+  var DAYS=["Sonntag","Montag","Dienstag","Mittwoch","Donnerstag","Freitag","Samstag"];
+  function berlinNow(){
+    try{return new Date(new Date().toLocaleString("en-US",{timeZone:"Europe/Berlin"}));}
+    catch(e){return new Date();}
+  }
+  function fmt(m){var h=Math.floor(m/60),mm=m%60;return h+":"+(mm<10?"0":"")+mm;}
+  var now=berlinNow(),day=now.getDay(),mins=now.getHours()*60+now.getMinutes();
+  var pill=document.getElementById("openPill"),txt=document.getElementById("openText");
+  var today=HOURS[day];
+  if(today&&mins>=today[0]&&mins<today[1]){
+    pill.classList.add("is-open");
+    txt.textContent="Jetzt geöffnet · heute bis "+fmt(today[1])+" Uhr";
+  }else if(today&&mins<today[0]){
+    txt.textContent="Öffnet heute um "+fmt(today[0])+" Uhr";
+  }else{
+    var n=day;do{n=(n+1)%7;}while(!HOURS[n]);
+    txt.textContent="Gerade geschlossen · öffnet "+(n===(day+1)%7?"morgen":DAYS[n])+" um "+fmt(HOURS[n][0])+" Uhr";
+  }
+  var rows=document.querySelectorAll("#hoursList li");
+  rows.forEach(function(li){if(+li.getAttribute("data-day")===day)li.classList.add("today");});
+
+  /* Scroll-Reveal (Inhalt bleibt ohne JS sichtbar, da .reveal erst per JS aktiviert wird) */
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var els=document.querySelectorAll(".reveal");
+  if(reduced||!("IntersectionObserver" in window)){
+    els.forEach(function(el){el.classList.add("in");});
+  }else{
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}
+      });
+    },{threshold:.12});
+    els.forEach(function(el,i){el.style.transitionDelay=(i%3)*90+"ms";io.observe(el);});
+  }
+
+  /* Termin-Nachricht zusammenstellen */
+  var nameI=document.getElementById("fName"),whenI=document.getElementById("fWhen"),noteI=document.getElementById("fNote");
+  var preview=document.getElementById("msgPreview");
+  var chips=Array.prototype.slice.call(document.querySelectorAll("#chips .chip"));
+  function buildMsg(){
+    var sel=chips.filter(function(c){return c.classList.contains("on");}).map(function(c){return c.textContent.trim();});
+    var lines=["Hallo My Sky Nails-Team! ☁"];
+    lines.push("Ich hätte gern einen Termin"+(sel.length?" für: "+sel.join(", "):"")+".");
+    if(whenI.value.trim())lines.push("Mein Wunschtermin: "+whenI.value.trim());
+    if(noteI.value.trim())lines.push("Anmerkung: "+noteI.value.trim());
+    lines.push("Ist das möglich? Vielen Dank!");
+    if(nameI.value.trim())lines.push("Liebe Grüße, "+nameI.value.trim());
+    return lines.join("\n");
+  }
+  function refresh(){preview.textContent=buildMsg();}
+  chips.forEach(function(c){c.addEventListener("click",function(){c.classList.toggle("on");refresh();});});
+  [nameI,whenI,noteI].forEach(function(i){i.addEventListener("input",refresh);});
+  refresh();
+
+  var copyBtn=document.getElementById("copyBtn"),note=document.getElementById("copiedNote");
+  copyBtn.addEventListener("click",function(){
+    var text=buildMsg();
+    function done(){note.classList.add("show");setTimeout(function(){note.classList.remove("show");},2200);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done,function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);
+      ta.select();try{document.execCommand("copy");done();}catch(e){}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Galerie-Lightbox */
+  var lb=document.getElementById("lightbox"),lbImg=document.getElementById("lbImg"),lbCap=document.getElementById("lbCap");
+  document.querySelectorAll(".g-item").forEach(function(item){
+    item.addEventListener("click",function(){
+      var img=item.querySelector("img");
+      lbImg.src=img.src;lbImg.alt=img.alt;
+      lbCap.textContent=item.getAttribute("data-cap")||"";
+      lb.classList.add("open");
+    });
+  });
+  function closeLb(){lb.classList.remove("open");lbImg.src="";}
+  document.getElementById("lbClose").addEventListener("click",closeLb);
+  lb.addEventListener("click",function(e){if(e.target===lb)closeLb();});
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")closeLb();});
+})();
+</script>
+</body>
+</html>
