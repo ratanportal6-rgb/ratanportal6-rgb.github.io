@@ -190,7 +190,88 @@ footer.site .demo-note{font-size:13.5px;color:var(--muted);margin-top:20px;borde
 .stickybar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--plum);padding:10px 14px;display:flex;gap:10px;justify-content:center}
 .stickybar .btn{flex:1;max-width:340px;justify-content:center;padding:13px 16px}
 @media(min-width:861px){.stickybar{display:none}footer.site{padding-bottom:44px}}
+
+/* animation layer: rzl-beauty */
+/* RZL Beauty motion: Y2K sticker-pop, elastic entrances and sparkle bursts */
+html.rzl-anim .ticker-track{animation-duration:19s}
+html.rzl-anim .hero .eyebrow{animation:rzl-pop-in .72s cubic-bezier(.2,1.55,.32,1) both}
+html.rzl-anim .hero h1{animation:rzl-title-in .9s cubic-bezier(.2,1.45,.32,1) .08s both}
+html.rzl-anim .hero h1 .pink{display:inline-block;animation:rzl-highlight 2.8s ease-in-out 1.05s infinite alternate}
+html.rzl-anim .hero .lead{animation:rzl-rise .75s cubic-bezier(.2,1.25,.32,1) .28s both}
+html.rzl-anim .hero-cta{animation:rzl-rise .75s cubic-bezier(.2,1.25,.32,1) .4s both}
+html.rzl-anim .chip-cloud .chip{animation:rzl-chip-bob 2.7s ease-in-out infinite alternate}
+html.rzl-anim .chip-cloud .chip:nth-child(2n){animation-delay:-.7s}
+html.rzl-anim .chip-cloud .chip:nth-child(3n){animation-delay:-1.35s}
+html.rzl-anim .hero-note{animation:rzl-rise .75s ease .58s both}
+html.rzl-anim .hero-img{transform:perspective(900px) rotateX(var(--rzl-rx,0deg)) rotateY(var(--rzl-ry,0deg)) rotate(2deg);transition:transform .28s ease-out;will-change:transform}
+html.rzl-anim .hero-img img{animation:rzl-photo-in .95s cubic-bezier(.2,1.45,.32,1) .22s both}
+html.rzl-anim .sticker.s1{animation:rzl-sticker-one 2.45s ease-in-out .75s infinite alternate}
+html.rzl-anim .sticker.s2{animation:rzl-sticker-two 2.75s ease-in-out .95s infinite alternate}
+@keyframes rzl-pop-in{from{opacity:0;transform:translateY(18px) scale(.82) rotate(-3deg)}to{opacity:1;transform:none}}
+@keyframes rzl-title-in{from{opacity:0;transform:translateX(-34px) rotate(-1.6deg) scale(.96)}60%{opacity:1;transform:translateX(5px) rotate(.5deg) scale(1.012)}to{opacity:1;transform:none}}
+@keyframes rzl-highlight{from{transform:rotate(-1.2deg) scale(1)}to{transform:rotate(1.1deg) scale(1.025)}}
+@keyframes rzl-rise{from{opacity:0;transform:translateY(24px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes rzl-chip-bob{from{transform:translateY(0) rotate(-.7deg)}to{transform:translateY(-5px) rotate(1deg)}}
+@keyframes rzl-photo-in{from{opacity:0;transform:translateY(34px) rotate(-3deg) scale(.94)}65%{opacity:1;transform:translateY(-5px) rotate(1deg) scale(1.012)}to{opacity:1;transform:none}}
+@keyframes rzl-sticker-one{from{transform:rotate(-8deg) translateY(0) scale(1)}to{transform:rotate(-3deg) translateY(-7px) scale(1.045)}}
+@keyframes rzl-sticker-two{from{transform:rotate(6deg) translateY(0) scale(1)}to{transform:rotate(1.5deg) translateY(6px) scale(1.04)}}
+html.rzl-anim .rzl-prep{opacity:0;transform:translateY(34px) scale(.93) rotate(-1.4deg)}
+html.rzl-anim .rzl-prep:nth-child(even){transform:translateY(34px) scale(.93) rotate(1.4deg)}
+html.rzl-anim .rzl-in{opacity:1;transform:none;transition:opacity .55s ease var(--rzl-d,0ms),transform .78s cubic-bezier(.2,1.55,.32,1) var(--rzl-d,0ms),box-shadow .22s ease}
+html.rzl-anim .look{position:relative}
+html.rzl-anim .look::after{content:"✦";position:absolute;right:18px;top:12px;color:var(--pink);font-size:22px;opacity:0;transform:scale(.35) rotate(-35deg);pointer-events:none}
+html.rzl-anim .look.rzl-in::after{animation:rzl-sparkle-pop .85s cubic-bezier(.2,1.6,.32,1) calc(var(--rzl-d,0ms) + 260ms) both}
+@keyframes rzl-sparkle-pop{0%{opacity:0;transform:scale(.3) rotate(-40deg)}55%{opacity:1;transform:scale(1.45) rotate(18deg)}100%{opacity:.9;transform:scale(1) rotate(0)}}
+html.rzl-anim .look .tag{transition:transform .3s cubic-bezier(.2,1.55,.32,1)}
+html.rzl-anim .gal img{transition:opacity .55s ease var(--rzl-d,0ms),transform .72s cubic-bezier(.2,1.5,.32,1) var(--rzl-d,0ms),box-shadow .25s ease,filter .35s ease}
+html.rzl-anim .gal img.rzl-prep{transform:translateY(36px) scale(.9) rotate(-3deg)}
+html.rzl-anim .gal img.rzl-in:nth-child(2){transform:rotate(-1.5deg)}
+html.rzl-anim .gal img.rzl-in:nth-child(3){transform:rotate(1.5deg)}
+html.rzl-anim .step .n{display:inline-block;transition:transform .45s cubic-bezier(.2,1.6,.32,1)}
+html.rzl-anim .quiz::after{animation:rzl-quiz-star 5s ease-in-out infinite alternate}
+@keyframes rzl-quiz-star{from{transform:rotate(-8deg) scale(.94)}to{transform:rotate(10deg) scale(1.08)}}
+html.rzl-anim .qopt{transition:background .2s ease,border-color .2s ease,color .2s ease,transform .28s cubic-bezier(.2,1.55,.32,1)}
+html.rzl-anim .qopt.on{animation:rzl-option-pop .48s cubic-bezier(.2,1.65,.32,1)}
+@keyframes rzl-option-pop{0%{transform:scale(.92)}55%{transform:scale(1.09) rotate(-1deg)}100%{transform:scale(1)}}
+html.rzl-anim .quiz-result.show,html.rzl-anim .msg-out.show{animation:rzl-result-pop .62s cubic-bezier(.2,1.5,.32,1) both}
+@keyframes rzl-result-pop{from{opacity:0;transform:translateY(18px) scale(.95) rotate(-.7deg)}to{opacity:1;transform:none}}
+html.rzl-anim .btn{position:relative;overflow:hidden}
+html.rzl-anim .btn::after{content:"✦";position:absolute;right:12px;top:50%;font-size:13px;opacity:0;transform:translateY(-50%) scale(.4) rotate(-30deg);transition:opacity .25s ease,transform .35s cubic-bezier(.2,1.6,.32,1);pointer-events:none}
+html.rzl-anim .acc summary{transition:background .25s ease,color .25s ease,padding-left .3s ease}
+html.rzl-anim .acc[open] .body{animation:rzl-rise .42s cubic-bezier(.2,1.3,.32,1) both}
+.rzl-burst{position:fixed;z-index:999;pointer-events:none;color:var(--pink);font-weight:900;text-shadow:1px 1px 0 var(--plum);animation:rzl-burst-fly .72s cubic-bezier(.16,.84,.24,1) forwards}
+@keyframes rzl-burst-fly{0%{opacity:1;transform:translate(-50%,-50%) scale(.45) rotate(0)}100%{opacity:0;transform:translate(calc(-50% + var(--rzl-x)),calc(-50% + var(--rzl-y))) scale(1.25) rotate(var(--rzl-r))}}
+@media(hover:hover) and (pointer:fine){
+  html.rzl-anim .ticker:hover .ticker-track{animation-play-state:paused}
+  html.rzl-anim .look:hover{transform:translate(-4px,-5px) rotate(-.45deg);box-shadow:10px 11px 0 var(--plum)}
+  html.rzl-anim .look:hover .tag{transform:rotate(-3deg) scale(1.06)}
+  html.rzl-anim .look:hover::after{animation:rzl-sparkle-pop .65s cubic-bezier(.2,1.6,.32,1) both}
+  html.rzl-anim .gal img:hover{transform:translateY(-6px) rotate(0) scale(1.025);filter:saturate(1.12);box-shadow:8px 9px 0 var(--pink)}
+  html.rzl-anim .step:hover .n{transform:translateY(-4px) rotate(-5deg) scale(1.12)}
+  html.rzl-anim .kit:hover{transform:translateY(-5px) rotate(.6deg)}
+  html.rzl-anim .qopt:hover{transform:translateY(-3px) rotate(-1deg)}
+  html.rzl-anim .btn:hover::after{opacity:1;transform:translateY(-50%) scale(1) rotate(12deg)}
+  html.rzl-anim .acc summary:hover{background:var(--pink-pale);padding-left:8px}
+}
+@media(max-width:640px){
+  html.rzl-anim .sticker.s1{left:-4px}
+  html.rzl-anim .sticker.s2{right:-2px}
+  html.rzl-anim .rzl-prep{transform:translateY(24px) scale(.95) rotate(-.8deg)}
+  html.rzl-anim .rzl-prep:nth-child(even){transform:translateY(24px) scale(.95) rotate(.8deg)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  html.rzl-anim *,html.rzl-anim *::before,html.rzl-anim *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html.rzl-anim .ticker-track{animation:none!important;transform:none!important}
+  html.rzl-anim .rzl-prep{opacity:1!important;transform:none!important}
+  html.rzl-anim .hero-img{transform:rotate(2deg)!important}
+  html.rzl-anim .sticker.s1{transform:rotate(-6deg)!important}
+  html.rzl-anim .sticker.s2{transform:rotate(4deg)!important}
+  .rzl-burst{display:none!important}
+}
+
 </style>
+<script>document.documentElement.classList.add('rzl-anim');</script>
 </head>
 <body>
 
@@ -626,6 +707,69 @@ document.getElementById('msgForm').addEventListener('submit',function(e){
   out.innerHTML='<b>Your message is ready:</b><br><br>'+msg.replace(/</g,'&lt;')+'<br><br><a href="https://www.instagram.com/rzlbeauty" target="_blank" rel="noopener">Send it on Instagram →</a> &nbsp;·&nbsp; <a href="mailto:RZLBeauty@gmail.com?subject='+encodeURIComponent('Enquiry — '+s)+'&body='+encodeURIComponent(msg)+'">Send it by email →</a>';
   out.classList.add('show'); out.scrollIntoView({behavior:'smooth',block:'nearest'});
 });
+</script>
+<script>
+(function(){
+  var root=document.documentElement;
+  if(!root.classList.contains('rzl-anim'))return;
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items=Array.prototype.slice.call(document.querySelectorAll('.sec-head,.look,.gal img,.step,.kit,.acc,.about .card,form.msg'));
+  function reveal(el){el.classList.remove('rzl-prep');el.classList.add('rzl-in');}
+  items.forEach(function(el,i){
+    el.style.setProperty('--rzl-d',(Math.min(i%5,4)*75)+'ms');
+    var r=el.getBoundingClientRect();
+    if(reduced||(r.bottom>0&&r.top<window.innerHeight*.95))reveal(el);else el.classList.add('rzl-prep');
+  });
+  if(!reduced&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){if(entry.isIntersecting){reveal(entry.target);io.unobserve(entry.target);}});
+    },{threshold:.1,rootMargin:'0px 0px -5% 0px'});
+    items.forEach(function(el){if(el.classList.contains('rzl-prep'))io.observe(el);});
+    var guard=setInterval(function(){
+      var waiting=false;
+      items.forEach(function(el){
+        if(!el.classList.contains('rzl-prep'))return;
+        waiting=true;
+        var r=el.getBoundingClientRect();
+        if(r.bottom>0&&r.top<window.innerHeight)reveal(el);
+      });
+      if(!waiting)clearInterval(guard);
+    },1300);
+  }else{items.forEach(reveal);}
+  if(reduced)return;
+  var hero=document.querySelector('.hero-img');
+  if(hero&&window.matchMedia('(hover:hover) and (pointer:fine)').matches){
+    hero.addEventListener('pointermove',function(e){
+      var r=hero.getBoundingClientRect();
+      var x=(e.clientX-r.left)/r.width-.5;
+      var y=(e.clientY-r.top)/r.height-.5;
+      hero.style.setProperty('--rzl-ry',(x*7).toFixed(2)+'deg');
+      hero.style.setProperty('--rzl-rx',(-y*6).toFixed(2)+'deg');
+    });
+    hero.addEventListener('pointerleave',function(){
+      hero.style.setProperty('--rzl-ry','0deg');
+      hero.style.setProperty('--rzl-rx','0deg');
+    });
+  }
+  document.addEventListener('pointerdown',function(e){
+    if(!e.target.closest||!e.target.closest('.btn,.look,.sticker,.chip,.qopt'))return;
+    for(var i=0;i<8;i++){
+      var star=document.createElement('span');
+      var angle=(Math.PI*2*i/8)+(Math.random()*.35);
+      var distance=34+Math.random()*34;
+      star.className='rzl-burst';
+      star.textContent=i%3===0?'✦':'★';
+      star.style.left=e.clientX+'px';
+      star.style.top=e.clientY+'px';
+      star.style.fontSize=(11+Math.random()*10)+'px';
+      star.style.setProperty('--rzl-x',(Math.cos(angle)*distance).toFixed(1)+'px');
+      star.style.setProperty('--rzl-y',(Math.sin(angle)*distance).toFixed(1)+'px');
+      star.style.setProperty('--rzl-r',((Math.random()*160)-80).toFixed(0)+'deg');
+      document.body.appendChild(star);
+      setTimeout(function(node){node.remove();},760,star);
+    }
+  },{passive:true});
+})();
 </script>
 </body>
 </html>
