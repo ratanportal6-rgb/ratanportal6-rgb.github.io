@@ -346,5 +346,100 @@ document.querySelectorAll('.tab').forEach(function(btn){
   });
 });
 </script>
+
+<!-- Animation layer 2026-12-12: Gen-Z bounce-pop, evil-eye blink, sticker tilts -->
+<style>
+html,body{overflow-x:clip}
+@keyframes svyPop{0%{opacity:0;transform:translateY(34px) scale(.92) rotate(1.5deg)}55%{opacity:1;transform:translateY(-8px) scale(1.03) rotate(-.6deg)}78%{transform:translateY(3px) scale(.99)}100%{opacity:1;transform:none}}
+@keyframes svyBlink{0%,88%,100%{transform:scaleY(1) rotate(-4deg)}92%{transform:scaleY(.12) rotate(-4deg)}96%{transform:scaleY(1) rotate(4deg)}}
+@keyframes svySway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg) translateY(-4px)}}
+@keyframes svyHeroIn{0%{opacity:0;transform:translateY(50px) scale(.94)}60%{opacity:1;transform:translateY(-10px) scale(1.02)}100%{opacity:1;transform:none}}
+.anim-js .rv.pre{opacity:0}
+.anim-js .rv.in{animation:svyPop .75s cubic-bezier(.68,-.4,.27,1.4) both;animation-delay:var(--d,0ms)}
+.hero-name{animation:svyHeroIn .9s cubic-bezier(.68,-.4,.27,1.4) both}
+.hero-portrait .eye{display:inline-block;animation:svyBlink 4.2s ease-in-out infinite;cursor:pointer;transition:transform .3s}
+.hero-portrait .eye:hover{animation:svySway .7s ease-in-out infinite}
+.hero-portrait .lbs{display:inline-block;animation:svySway 5s ease-in-out infinite}
+.detail{transition:transform .45s cubic-bezier(.68,-.4,.27,1.4)}
+.detail:nth-child(odd){transform:rotate(-2deg)}
+.detail:nth-child(even){transform:rotate(2deg) translateY(10px)}
+.detail:hover{transform:rotate(0) translateY(-6px) scale(1.03)}
+.card{transition:transform .4s cubic-bezier(.68,-.4,.27,1.4),box-shadow .4s;will-change:transform}
+.card:hover{box-shadow:8px 8px 0 var(--cobalt,#1E50E0)}
+.chip{transition:transform .35s cubic-bezier(.68,-.4,.27,1.6)}
+.chip:hover{transform:translateY(-3px) rotate(-2deg) scale(1.06)}
+.tab{transition:transform .35s cubic-bezier(.68,-.4,.27,1.6)}
+.tab:hover{transform:translateY(-2px) rotate(-1deg)}
+.tab.active{transform:rotate(-1.5deg) scale(1.05)}
+.book{display:inline-block;transition:transform .35s cubic-bezier(.68,-.4,.27,1.6)}
+.book:hover{transform:translateY(-2px) rotate(-1.5deg) scale(1.04)}
+.feed-card{transition:transform .45s cubic-bezier(.68,-.4,.27,1.4)}
+.feed-card:nth-child(odd):hover{transform:rotate(-1.6deg) translateY(-5px)}
+.feed-card:nth-child(even):hover{transform:rotate(1.6deg) translateY(-5px)}
+@media (prefers-reduced-motion:reduce){.hero-name,.hero-portrait .eye,.hero-portrait .lbs{animation:none}.anim-js .rv.pre{opacity:1}.anim-js .rv.in{animation:none}.detail{transform:none}*{transition-duration:.01ms!important}}
+</style>
+
+<script>
+(function(){
+  var RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (RM) return;
+  document.documentElement.classList.add('anim-js');
+  var SEL = '.detail,.card,.feed-card,.hero-tag,.hero-meta span,section h2';
+  var els = Array.prototype.slice.call(document.querySelectorAll(SEL))
+    .filter(function(el){ return el.getClientRects().length; });
+  els.forEach(function(el, i){
+    el.classList.add('rv');
+    el.style.setProperty('--d', (Math.min(i % 4, 3) * 90) + 'ms');
+  });
+  function show(el){ el.classList.add('in'); }
+  if (!('IntersectionObserver' in window)) { els.forEach(show); }
+  else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (e.isIntersecting) { show(e.target); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+    els.forEach(function(el){
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight * 0.94) { requestAnimationFrame(function(){ show(el); }); }
+      else { el.classList.add('pre'); io.observe(el); }
+    });
+    /* safety net: nothing may stay invisible */
+    setTimeout(function(){
+      els.forEach(function(el){
+        var r = el.getBoundingClientRect();
+        if (r.top < window.innerHeight && r.bottom > 0) show(el);
+      });
+    }, 2500);
+    window.addEventListener('scroll', function(){
+      els.forEach(function(el){
+        if (!el.classList.contains('in')) {
+          var r = el.getBoundingClientRect();
+          if (r.top < window.innerHeight * 0.98 && r.bottom > 0) show(el);
+        }
+      });
+    }, { passive: true });
+  }
+  
+  if (window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    document.querySelectorAll('.card').forEach(function(card){
+      card.addEventListener('pointermove', function(e){
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        card.style.transform = 'translateY(-5px) rotate(' + (x * 3.2).toFixed(2) + 'deg) rotateX(' + (-y * 4).toFixed(2) + 'deg)';
+      });
+      card.addEventListener('pointerleave', function(){ card.style.transform = ''; });
+    });
+    var eye = document.querySelector('.hero-portrait .eye');
+    if (eye) document.addEventListener('pointermove', function(e){
+      var r = eye.getBoundingClientRect();
+      var dx = Math.max(-6, Math.min(6, (e.clientX - (r.left + r.width/2)) / 60));
+      eye.style.translate = dx.toFixed(1) + 'px 0';
+    }, { passive: true });
+  }
+
+})();
+</script>
+
 </body>
 </html>
