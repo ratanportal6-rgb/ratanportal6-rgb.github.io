@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admiranda Boutique &amp; Art Gallery — A Boutique in a Magical Garden | Freshwater, Cairns</title>
+<meta name="description" content="Admiranda Boutique & Art Gallery, Freshwater Cairns — curated fashion, accessories, gifts and original art in a magical garden. Open Thursday 5–8pm, Saturday 9am–2pm, or by appointment.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--green:#123524;--deep:#0c2719;--emerald:#1d5c3f;--gold:#c6a15b;--gold2:#e3c98f;--cream:#faf5ea;--paper:#fffdf7;--ink:#22312a;--mut:#5f6f65}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Jost,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.serif{font-family:"Cormorant Garamond",serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.68rem;color:var(--gold);font-weight:500}
+.btn{display:inline-block;padding:13px 30px;border:1px solid var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;text-decoration:none;transition:.35s;background:transparent;cursor:pointer;font-family:Jost,sans-serif}
+.btn.solid{background:var(--green);color:var(--cream);border-color:var(--green)}
+.btn.solid:hover{background:var(--emerald)}
+.btn.ghost{color:var(--green)}.btn.ghost:hover{background:var(--gold);color:#fff}
+.btn.light{color:var(--cream)}.btn.light:hover{background:var(--gold);color:var(--deep)}
+/* masthead — Voire editorial structure */
+.topbar{background:var(--deep);color:var(--gold2);text-align:center;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;padding:9px 14px}
+.masthead{text-align:center;padding:34px 20px 0;background:var(--cream)}
+.masthead .est{letter-spacing:.4em;font-size:.65rem;text-transform:uppercase;color:var(--mut)}
+.masthead h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(2.6rem,7vw,4.6rem);letter-spacing:.14em;color:var(--green);line-height:1.05;text-transform:uppercase}
+.masthead .sub{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(1.05rem,2.6vw,1.4rem);color:var(--gold);letter-spacing:.08em}
+.nav{margin-top:24px;border-top:1px solid #d9cba6;border-bottom:3px double #d9cba6;display:flex;justify-content:center;flex-wrap:wrap;gap:6px 34px;padding:13px 10px}
+.nav a{text-decoration:none;letter-spacing:.24em;text-transform:uppercase;font-size:.7rem;color:var(--green)}
+.nav a:hover{color:var(--gold)}
+/* hero */
+.hero{position:relative;background:linear-gradient(160deg,var(--deep),var(--green) 55%,var(--emerald));color:var(--cream);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:70px 22px 84px;position:relative;z-index:2}
+.hero h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(2.7rem,6.4vw,4.8rem);line-height:1.04}
+.hero h2 em{color:var(--gold2)}
+.hero p{max-width:46ch;color:#e8e2d2;margin:20px 0 30px;font-weight:300;font-size:1.05rem}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-photos{position:relative;min-height:480px}
+.hero-photos figure{position:absolute;overflow:hidden;border:6px solid var(--cream);box-shadow:0 30px 60px rgba(0,0,0,.4);background:linear-gradient(150deg,#2c6b4a,#123524)}
+.hero-photos img{width:100%;height:100%;object-fit:cover}
+.hp1{width:62%;height:430px;left:0;top:0;z-index:2}
+.hp2{width:52%;height:340px;right:0;bottom:0;transform:rotate(2.5deg)}
+.hero-badge{position:absolute;z-index:3;left:52%;top:8px;background:var(--gold);color:var(--deep);border-radius:50%;width:118px;height:118px;display:flex;align-items:center;justify-content:center;text-align:center;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.02rem;line-height:1.15;padding:14px;transform:rotate(-8deg)}
+.petal{position:absolute;top:-40px;border-radius:80% 0 80% 0;background:radial-gradient(circle at 30% 30%,#f3d9c8,#d99a7c);opacity:.75;z-index:1;animation:drift linear infinite;pointer-events:none}
+@keyframes drift{to{transform:translate(-90px,110vh) rotate(560deg)}}
+/* marquee */
+.ribbon{background:var(--gold);color:var(--deep);overflow:hidden;padding:11px 0}
+.ribbon .track{display:flex;gap:0;white-space:nowrap;animation:slide 30s linear infinite;font-family:"Cormorant Garamond",serif;font-size:1.15rem;letter-spacing:.14em;text-transform:uppercase}
+.ribbon span{padding:0 26px}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:88px 0}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 54px}
+.sec-head h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(2.1rem,5vw,3.2rem);color:var(--green);line-height:1.1;margin:12px 0}
+.sec-head p{color:var(--mut);font-weight:300}
+.rule{width:64px;height:1px;background:var(--gold);margin:18px auto 0;position:relative}
+.rule:after{content:"✦";position:absolute;left:50%;top:-11px;transform:translateX(-50%);background:var(--cream);padding:0 8px;color:var(--gold);font-size:.8rem}
+/* collection chapters */
+.chapter{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:84px}
+.chapter:last-child{margin-bottom:0}
+.chapter.rev .ch-img{order:2}
+.ch-img{position:relative;overflow:hidden;background:linear-gradient(150deg,#2c6b4a,#123524)}
+.ch-img img{width:100%;height:520px;object-fit:cover;transition:transform 1.2s ease}
+.chapter:hover .ch-img img{transform:scale(1.05)}
+.ch-num{font-family:"Cormorant Garamond",serif;font-size:5.2rem;color:transparent;-webkit-text-stroke:1px var(--gold);line-height:1}
+.chapter h3{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(1.9rem,4vw,2.7rem);color:var(--green);margin:8px 0 14px;line-height:1.12}
+.chapter p{color:var(--mut);font-weight:300;max-width:48ch}
+.ch-list{list-style:none;margin:20px 0 28px}
+.ch-list li{padding:9px 0;border-bottom:1px solid #e4d9bd;font-size:.95rem;display:flex;justify-content:space-between;gap:16px}
+.ch-list li b{font-weight:500;color:var(--green)}
+.ch-list li span{color:var(--mut);font-weight:300;text-align:right}
+/* lookbook */
+.lookbook{background:var(--paper)}
+.lb-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.lb-card{background:var(--cream);border:1px solid #e7dcbf;overflow:hidden;transform-origin:left center}
+.lb-card .ph{position:relative;overflow:hidden;background:linear-gradient(150deg,#2c6b4a,#123524)}
+.lb-card img{width:100%;height:300px;object-fit:cover;transition:transform 1s ease}
+.lb-card:hover img{transform:scale(1.07)}
+.fav{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;border:none;background:rgba(250,245,234,.92);color:var(--green);font-size:1.1rem;cursor:pointer;transition:.3s;line-height:1}
+.fav.on{background:var(--gold);color:#fff;transform:scale(1.12)}
+.lb-card .meta{padding:16px 18px 20px}
+.lb-card h4{font-family:"Cormorant Garamond",serif;font-size:1.35rem;font-weight:600;color:var(--green);line-height:1.2}
+.lb-card p{font-size:.88rem;color:var(--mut);font-weight:300;margin-top:4px}
+.lb-note{text-align:center;color:var(--mut);font-size:.88rem;margin-top:26px;font-weight:300}
+.fav-bar{margin-top:34px;background:var(--green);color:var(--cream);padding:24px 28px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.fav-bar p{font-weight:300}.fav-bar b{color:var(--gold2);font-weight:500}
+/* gallery wall */
+.gallery{background:var(--deep);color:var(--cream)}
+.gallery .sec-head h2{color:var(--cream)}.gallery .sec-head p{color:#cbbfa3}
+.gallery .rule:after{background:var(--deep)}
+.wall{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:190px;gap:16px}
+.wall figure{overflow:hidden;cursor:pointer;border:5px solid #2a4a38;background:linear-gradient(150deg,#2c6b4a,#0c2719);transition:.45s}
+.wall figure:hover{transform:translateY(-5px);border-color:var(--gold)}
+.wall img{width:100%;height:100%;object-fit:cover}
+.w-tall{grid-row:span 2}.w-wide{grid-column:span 2}
+/* story */
+.story .wrap{display:grid;grid-template-columns:.92fr 1.08fr;gap:60px;align-items:center}
+.story-img{position:relative}
+.story-img img{width:100%;height:560px;object-fit:cover}
+.story-img:before{content:"";position:absolute;inset:-16px auto auto -16px;width:120px;height:120px;border-top:2px solid var(--gold);border-left:2px solid var(--gold)}
+.story-img:after{content:"";position:absolute;inset:auto -16px -16px auto;width:120px;height:120px;border-bottom:2px solid var(--gold);border-right:2px solid var(--gold)}
+.story h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(2.1rem,5vw,3.1rem);color:var(--green);line-height:1.12;margin:12px 0 18px}
+.story p{color:var(--mut);font-weight:300;margin-bottom:16px;max-width:54ch}
+.story .quote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.5rem;color:var(--emerald);border-left:2px solid var(--gold);padding-left:20px;margin:26px 0}
+/* visit */
+.visit{background:linear-gradient(160deg,var(--green),var(--deep));color:var(--cream)}
+.visit .sec-head h2{color:var(--cream)}.visit .sec-head p{color:#cbbfa3}.visit .rule:after{background:var(--green)}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.card{background:rgba(250,245,234,.06);border:1px solid rgba(198,161,91,.45);padding:36px}
+.card h3{font-family:"Cormorant Garamond",serif;font-size:1.9rem;font-weight:500;margin-bottom:18px}
+.hours{list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid rgba(198,161,91,.3)}
+.hours b{color:var(--gold2);font-weight:500;white-space:nowrap}
+.card p{font-weight:300;color:#e8e2d2}
+.card a{color:var(--gold2)}
+label{display:block;font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);margin:18px 0 7px}
+input,select,textarea{width:100%;padding:13px 15px;background:rgba(250,245,234,.08);border:1px solid rgba(198,161,91,.5);color:var(--cream);font-family:Jost,sans-serif;font-size:.98rem;border-radius:0}
+select option{color:#22312a}
+textarea{min-height:96px;resize:vertical}
+.form-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+footer{background:var(--deep);color:#b9ac8f;text-align:center;padding:54px 20px 40px}
+footer .f-logo{font-family:"Cormorant Garamond",serif;font-size:2rem;letter-spacing:.16em;color:var(--cream);text-transform:uppercase}
+footer a{color:var(--gold2);text-decoration:none}
+footer p{font-size:.88rem;font-weight:300;margin-top:10px}
+.demo-note{max-width:760px;margin:26px auto 0;font-size:.78rem;border:1px dashed rgba(198,161,91,.5);padding:14px 18px}
+/* reveals: page-turn + curtain (JS adds .in; visible by default without JS) */
+.js .turn{opacity:0;transform:perspective(1100px) rotateY(-14deg) translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .turn.in{opacity:1;transform:none}
+.js .curtain{opacity:0;transform:translateY(38px);transition:opacity 1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.js .curtain.in{opacity:1;transform:none}
+.js .curtain img{transform:scale(1.12);transition:transform 1.4s ease}
+.js .curtain.in img{transform:scale(1)}
+.lightbox{position:fixed;inset:0;background:rgba(8,24,16,.94);display:none;align-items:center;justify-content:center;z-index:50;padding:24px}
+.lightbox.open{display:flex}
+.lightbox img{max-height:86vh;max-width:92vw;border:6px solid var(--cream)}
+.lightbox button{position:absolute;top:20px;right:24px;background:none;border:none;color:var(--cream);font-size:2rem;cursor:pointer}
+@media(max-width:900px){
+ .hero .wrap,.chapter,.story .wrap,.visit-grid{grid-template-columns:1fr}
+ .chapter.rev .ch-img{order:0}
+ .hero-photos{min-height:400px}.hp1{height:360px}.hp2{height:280px}
+ .lb-grid{grid-template-columns:repeat(2,1fr)}
+ .wall{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}
+ .ch-img img{height:380px}.story-img img{height:420px}
+ section{padding:64px 0}
+}
+@media(max-width:480px){.lb-grid{grid-template-columns:1fr 1fr;gap:12px}.lb-card img{height:210px}.hero-badge{width:96px;height:96px;font-size:.9rem;left:auto;right:6px}.card{padding:26px 20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.js .turn,.js .curtain,.js .curtain img{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="topbar">Open Thursday 5–8pm &nbsp;·&nbsp; Saturday 9am–2pm &nbsp;·&nbsp; or by appointment</div>
+<header class="masthead">
+  <p class="est">Freshwater · Cairns · Queensland</p>
+  <h1>Admiranda</h1>
+  <p class="sub">Boutique &amp; Art Gallery — a boutique in a magical garden</p>
+  <nav class="nav">
+    <a href="#collections">Collections</a><a href="#lookbook">Lookbook</a><a href="#gallery">Art Gallery</a><a href="#story">Our Garden</a><a href="#visit">Visit &amp; Appointments</a>
+  </nav>
+</header>
+
+<div class="hero" id="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Be admired · Be Admiranda</p>
+      <h2>Step into our <em>magical garden</em> boutique</h2>
+      <p>A relaxed and inspiring shopping experience in Freshwater — a curated collection of fashion, accessories, gifts and original art, with a glass of bubbles and personalised service.</p>
+      <div class="cta">
+        <a class="btn light" href="#lookbook">Browse the lookbook</a>
+        <a class="btn light" href="#visit">Plan your visit</a>
+      </div>
+    </div>
+    <div class="hero-photos">
+      <figure class="hp1"><img src="https://porra.gr/wp-content/uploads/2022/01/IMG_3203.jpeg" alt="Elegant flowing dress — style example"></figure>
+      <figure class="hp2"><img src="https://img.myloview.se/fototapeter/hangers-with-different-stylish-dresses-in-boutique-interior-700-286345070.jpg" alt="Curated clothing rail — style example"></figure>
+      <div class="hero-badge">fashion · gifts · original art</div>
+    </div>
+  </div>
+</div>
+
+<div class="ribbon" aria-hidden="true"><div class="track" id="ribbon"></div></div>
+
+<section id="collections">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">The Collections</p><h2>Three little chapters,<br>one garden</h2><p>Everything at Admiranda is chosen piece by piece — come and wander, try things on slowly, and let us help you find the one.</p><div class="rule"></div></div>
+
+    <article class="chapter">
+      <div class="ch-img curtain"><img src="https://dagafashion.ro/wp-content/uploads/2026/05/Design-fara-titlu-85.webp" alt="Woman in an elegant dress — style example"></div>
+      <div class="turn"><div class="ch-num">01</div><h3>Dresses &amp; Fashion</h3>
+      <p>Flowing, feminine pieces for Cairns days and garden evenings — including party dresses for Christmas and New Year celebrations.</p>
+      <ul class="ch-list">
+        <li><b>Occasion &amp; party dresses</b><span>for festive evenings</span></li>
+        <li><b>Everyday elegance</b><span>relaxed, wearable, beautiful</span></li>
+        <li><b>Personal styling help</b><span>one-on-one, unhurried</span></li>
+      </ul>
+      <a class="btn ghost" href="#visit">Ask about a piece</a></div>
+    </article>
+
+    <article class="chapter rev">
+      <div class="ch-img curtain"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhodDE0SYfneqwIPZTEJnMNLUt-UH5UUkU6cp_3kMRlkStxVeLEvX-lJ7L49U2Du7YI6LkE3eu6swHMEDNjNK7eLmeAjSmtNz08i9SSy6VOJt9Sm4bCMmpqVkc-8mIre5DpPSrxDuHcqv0/s1600/IMG_7172.JPG" alt="Fine jewellery detail — style example"></div>
+      <div class="turn"><div class="ch-num">02</div><h3>Accessories &amp; Gifts</h3>
+      <p>The finishing touches — jewellery, hats, bags and thoughtful gifts, gathered to sit happily beside the dresses and the art.</p>
+      <ul class="ch-list">
+        <li><b>Jewellery</b><span>to complete the outfit</span></li>
+        <li><b>Hats &amp; bags</b><span>for sun and celebration</span></li>
+        <li><b>Gifts</b><span>for someone you admire</span></li>
+      </ul>
+      <a class="btn ghost" href="#lookbook">See favourites</a></div>
+    </article>
+
+    <article class="chapter">
+      <div class="ch-img curtain"><img src="https://i.etsystatic.com/54363567/r/il/f4f064/7804758693/il_794xN.7804758693_t8p4.jpg" alt="Colourful original artwork — style example"></div>
+      <div class="turn"><div class="ch-num">03</div><h3>Original Art</h3>
+      <p>Admiranda is a gallery as much as a boutique — original artworks live among the fashion, so a visit always holds a small surprise.</p>
+      <ul class="ch-list">
+        <li><b>Original artworks</b><span>view in the garden gallery</span></li>
+        <li><b>Art among fashion</b><span>wander, look, linger</span></li>
+        <li><b>Enquiries welcome</b><span>message us anytime</span></li>
+      </ul>
+      <a class="btn ghost" href="#gallery">Enter the gallery</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="lookbook" id="lookbook">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">The Lookbook</p><h2>Tap a heart,<br>build your wish list</h2><p>Save the looks you love, then send us your list — we will have pieces ready to try when you visit, or help you by message.</p><div class="rule"></div></div>
+    <div class="lb-grid" id="lbGrid"></div>
+    <p class="lb-note">Photos are style examples showing the Admiranda mood — see the real pieces on Instagram <a href="https://www.instagram.com/admirandaboutique/" target="_blank" rel="noopener">@admirandaboutique</a>.</p>
+    <div class="fav-bar">
+      <p id="favText">No favourites yet — tap a ♡ on any look.</p>
+      <button class="btn light" id="favSend" type="button">Send my wish list</button>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Art Gallery</p><h2>The gallery wall</h2><p>Original art, colour and garden light. Tap any frame to view it larger — then come and stand in front of the real thing.</p><div class="rule"></div></div>
+    <div class="wall" id="wall"></div>
+    <p class="lb-note" style="color:#cbbfa3">Artwork photos are style examples — current originals are on display at 56 Cassowary Street and on <a href="https://www.instagram.com/admirandaboutique/" target="_blank" rel="noopener" style="color:var(--gold2)">Instagram</a>.</p>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <div class="story-img curtain"><img src="https://lh3.googleusercontent.com/places/ANXAkqHqqE84clyzfLo3NpiCvr--HYT7nyzIsZ9iZ2wLUEP5u_r56x2nB_euLdibkjitI7-ks5vJx2A2BdLozpx_GMxXpf7C6bgu7Ms=s1600-w480" alt="Warm boutique interior — style example"></div>
+    <div class="turn">
+      <p class="eyebrow">Our Garden</p>
+      <h2>Not a shop you rush through — a garden you wander</h2>
+      <p>Tucked into Freshwater, Admiranda pairs a women's boutique with an art gallery in a magical garden setting. Fashion, accessories, gifts and original art share the same leafy space.</p>
+      <p>Visit on a Thursday evening or Saturday morning, or make an appointment for a quieter, personalised shopping experience — bubbles in hand, no hurry at all.</p>
+      <p class="quote">“Step into our magical garden boutique for a relaxed and inspiring shopping experience.”</p>
+      <a class="btn solid" href="#visit">Book an appointment</a>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Visit Us</p><h2>Thursday evenings,<br>Saturday mornings</h2><p>Or by appointment — message us and we will find a time that suits you.</p><div class="rule"></div></div>
+    <div class="visit-grid">
+      <div class="card turn">
+        <h3>Opening hours</h3>
+        <ul class="hours">
+          <li><span>Thursday</span><b>5:00 pm – 8:00 pm</b></li>
+          <li><span>Saturday</span><b>9:00 am – 2:00 pm</b></li>
+          <li><span>Other days</span><b>By appointment</b></li>
+        </ul>
+        <p style="margin-top:22px"><b style="color:var(--gold2)">56 Cassowary Street, Freshwater QLD 4870</b><br>
+        Phone <a href="tel:+61404494051">0404 494 051</a><br>
+        Email <a href="mailto:admirandaboutique@hotmail.com">admirandaboutique@hotmail.com</a><br>
+        Instagram <a href="https://www.instagram.com/admirandaboutique/" target="_blank" rel="noopener">@admirandaboutique</a><br>
+        Facebook <a href="https://www.facebook.com/admirandaboutique" target="_blank" rel="noopener">Admiranda Boutique</a></p>
+        <div class="form-btns">
+          <a class="btn light" href="https://www.google.com/maps/search/?api=1&query=56+Cassowary+Street+Freshwater+QLD+4870" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn light" href="tel:+61404494051">Call the boutique</a>
+        </div>
+      </div>
+      <form class="card turn" id="apptForm">
+        <h3>Request an appointment</h3>
+        <p>Tell us when you would like to come — this opens a ready-to-send message, no account needed.</p>
+        <label for="fName">Your name</label><input id="fName" autocomplete="name" placeholder="e.g. Sarah">
+        <label for="fWhen">Preferred time</label>
+        <select id="fWhen"><option>Thursday evening (5–8pm)</option><option>Saturday morning (9am–2pm)</option><option>Another time — by appointment</option></select>
+        <label for="fMsg">What are you looking for?</label>
+        <textarea id="fMsg" placeholder="e.g. A party dress for a Christmas celebration, and a gift for my sister…"></textarea>
+        <div class="form-btns">
+          <button class="btn light" type="button" id="sendSms">Text us</button>
+          <button class="btn light" type="button" id="sendEmail">Email us</button>
+          <a class="btn light" href="https://www.instagram.com/admirandaboutique/" target="_blank" rel="noopener">Instagram DM</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-logo">Admiranda</div>
+  <p>Boutique &amp; Art Gallery · 56 Cassowary Street, Freshwater QLD 4870</p>
+  <p><a href="tel:+61404494051">0404 494 051</a> · <a href="mailto:admirandaboutique@hotmail.com">admirandaboutique@hotmail.com</a> · <a href="https://www.instagram.com/admirandaboutique/" target="_blank" rel="noopener">@admirandaboutique</a></p>
+  <p>Be admired. Be Admiranda.</p>
+  <div class="demo-note">Demo website concept prepared for Admiranda Boutique — not the boutique's official website. Photos are labelled style examples; real pieces are on Instagram.</div>
+</footer>
+
+<div class="lightbox" id="lightbox"><button id="lbClose" aria-label="Close">×</button><img id="lbImg" alt="Artwork enlarged — style example"></div>
+
+<script>
+document.documentElement.classList.add('js');
+var reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* ribbon */
+var words=['Fashion','Accessories','Gifts','Original Art','Magical Garden','Freshwater · Cairns','Be Admired','Be Admiranda'];
+var track=document.getElementById('ribbon'),html='';
+for(var r=0;r<2;r++)words.forEach(function(w){html+='<span>'+w+' ✦</span>'});
+track.innerHTML=html;
+/* petals */
+if(!reduced){var hero=document.getElementById('hero');for(var i=0;i<16;i++){var p=document.createElement('div');p.className='petal';var s=10+Math.random()*16;p.style.width=s+'px';p.style.height=s*1.25+'px';p.style.left=(Math.random()*104)+'%';p.style.animationDuration=(9+Math.random()*10)+'s';p.style.animationDelay=(-Math.random()*14)+'s';hero.appendChild(p)}}
+/* lookbook */
+var looks=[
+ ['The Garden Party Dress','Flowing and festive — made for Christmas & New Year evenings.','https://i.pinimg.com/originals/cc/e9/ad/cce9ad9686a045cc7d8d19194023f80e.jpg'],
+ ['Emerald Evenings','Deep green, gold touches, garden light.','https://porra.gr/wp-content/uploads/2022/01/IMG_3203.jpeg'],
+ ['Soft & Romantic','Light layers for slow Cairns mornings.','https://img.goodfon.com/original/480x800/d/55/vzgliad-plate-nozhki-dlinnye-volosy-long-hair-pretty-lips-br.jpg'],
+ ['Statement Accessories','Jewellery that finishes the story.','https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhodDE0SYfneqwIPZTEJnMNLUt-UH5UUkU6cp_3kMRlkStxVeLEvX-lJ7L49U2Du7YI6LkE3eu6swHMEDNjNK7eLmeAjSmtNz08i9SSy6VOJt9Sm4bCMmpqVkc-8mIre5DpPSrxDuHcqv0/s1600/IMG_7172.JPG'],
+ ['Garden Blooms','Tropical colour, worn or admired.','https://chiccornerdecor.com/wp-content/uploads/2025/10/image-1-259-683x1024.jpg'],
+ ['The Perfect Gift','Something beautiful for someone admired.','https://img.sellvia.com/uploads/2025/05/16/ade4e1f4c19dc649a4af6b39ed971541.jpg-full.webp'],
+ ['Colour & Print','Joyful pieces that love tropical light.','https://apps.suareceitafacil.com/wp-content/uploads/2026/03/shein-trial-dresses-768x439.png'],
+ ['Boutique Treasures','One-of-a-kind finds among the art.','https://img.myloview.se/fototapeter/hangers-with-different-stylish-dresses-in-boutique-interior-700-286345070.jpg']];
+var grid=document.getElementById('lbGrid'),favs=new Set();
+looks.forEach(function(l,idx){
+ var card=document.createElement('article');card.className='lb-card turn';
+ card.innerHTML='<div class="ph"><img loading="lazy" alt="'+l[0]+' — style example" src="'+l[2]+'"><button class="fav" type="button" aria-label="Save '+l[0]+' to favourites">♡</button></div><div class="meta"><h4>'+l[0]+'</h4><p>'+l[1]+'</p></div>';
+ var btn=card.querySelector('.fav');
+ btn.addEventListener('click',function(){
+   if(favs.has(idx)){favs.delete(idx);btn.classList.remove('on');btn.textContent='♡'}
+   else{favs.add(idx);btn.classList.add('on');btn.textContent='♥'}
+   updateFav();
+ });
+ grid.appendChild(card);
+});
+function updateFav(){
+ var t=document.getElementById('favText');
+ if(!favs.size){t.textContent='No favourites yet — tap a ♡ on any look.';return}
+ var names=[...favs].map(function(i){return looks[i][0]});
+ t.innerHTML='<b>'+favs.size+' favourite'+(favs.size>1?'s':'')+':</b> '+names.join(' · ');
+}
+document.getElementById('favSend').addEventListener('click',function(){
+ var names=[...favs].map(function(i){return looks[i][0]});
+ var msg=names.length?('Hello Admiranda Boutique! I loved these looks on your demo lookbook: '+names.join(', ')+'. Could I come and see similar pieces?'):'Hello Admiranda Boutique! I would love to visit your magical garden boutique.';
+ location.href='sms:+61404494051?&body='+encodeURIComponent(msg);
+});
+/* gallery wall */
+var arts=[['https://i.etsystatic.com/54363567/r/il/f4f064/7804758693/il_794xN.7804758693_t8p4.jpg','w-tall'],['https://images.squarespace-cdn.com/content/v1/59d9036fc027d8973de68af1/1507476577490-XLVJOOIE89427J9MSYRW/Abstract-Colors.png?format=1000w',''],['https://src.garden.eco/img/image7_hibiscus-landscaping-ideas_contrasting-colors.webp',''],['https://m.media-amazon.com/images/I/811iPczlbcL._AC_SL3840_.jpg','w-wide'],['https://images.squarespace-cdn.com/content/v1/66e9ec7954c92e49172417a4/1779315070094-NXXJTD4CVX7M1UXJD0GM/5ECE2096-339E-42C1-A88C-7B072EE67BC9.jpeg',''],['https://chiccornerdecor.com/wp-content/uploads/2025/10/image-1-259-683x1024.jpg','w-tall'],['https://src.garden.eco/img/image2_tropical-backdrop-ideas_floral-explosion-with-hibiscus.webp',''],['https://images.squarespace-cdn.com/content/v1/655536b3124a1574c7677781/18d3751d-e60f-4ad3-ba94-b2ba4b8ed358/orange+hibiscus.jpg?format=2500w','w-wide']];
+var wall=document.getElementById('wall');
+arts.forEach(function(a){
+ var f=document.createElement('figure');if(a[1])f.className=a[1];
+ f.innerHTML='<img loading="lazy" alt="Original artwork — style example" src="'+a[0]+'">';
+ f.addEventListener('click',function(){document.getElementById('lbImg').src=a[0];document.getElementById('lightbox').classList.add('open')});
+ wall.appendChild(f);
+});
+var lb=document.getElementById('lightbox');
+document.getElementById('lbClose').addEventListener('click',function(){lb.classList.remove('open')});
+lb.addEventListener('click',function(e){if(e.target===lb)lb.classList.remove('open')});
+addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('open')});
+/* appointment message */
+function apptMsg(){
+ var n=document.getElementById('fName').value.trim(),w=document.getElementById('fWhen').value,m=document.getElementById('fMsg').value.trim();
+ return 'Hello Admiranda Boutique!'+(n?' This is '+n+'.':'')+' I would love to visit — '+w+'.'+(m?' I am looking for: '+m:'');
+}
+document.getElementById('sendSms').addEventListener('click',function(){location.href='sms:+61404494051?&body='+encodeURIComponent(apptMsg())});
+document.getElementById('sendEmail').addEventListener('click',function(){location.href='mailto:admirandaboutique@hotmail.com?subject='+encodeURIComponent('Appointment request — Admiranda Boutique')+'&body='+encodeURIComponent(apptMsg())});
+/* reveals */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.04,rootMargin:'0px 0px 60px 0px'});
+document.querySelectorAll('.turn,.curtain').forEach(function(el){io.observe(el)});
+setTimeout(function(){document.querySelectorAll('.turn,.curtain').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight)el.classList.add('in')})},2500);
+</script>
+</body>
+</html>
