@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SwayLA Vintage — One-of-One Vintage Dresses, Los Angeles</title>
+<meta name="description" content="SwayLA Vintage, Los Angeles. Hand-picked one-of-one vintage dresses from the 1940s to the 1990s, curated by Dettre G. Studio visits, personal styling and trade shows.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#e9efe6; --paper2:#f4f6ef; --ink:#3a2e26; --ink2:#6b5a4c;
+  --rust:#b5502a; --sage:#7d9179; --kraft:#d9c39a; --kraft2:#cbb183; --line:#3a2e26;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'Zilla Slab',serif;font-size:18px;line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(16px,3vw,48px)}
+.tag-font{font-family:'Courier Prime',monospace}
+
+/* header */
+header{border-bottom:1.5px solid var(--line);background:var(--paper2);position:sticky;top:0;z-index:50}
+.hbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-weight:700;font-size:26px;letter-spacing:.5px;text-decoration:none}
+.logo em{font-style:italic;font-weight:400;color:var(--rust)}
+nav{display:flex;gap:26px;font-family:'Courier Prime',monospace;font-size:15px}
+nav a{text-decoration:none;border-bottom:1.5px solid transparent}
+nav a:hover{border-color:var(--rust);color:var(--rust)}
+.hcta{font-family:'Courier Prime',monospace;font-size:14px;background:var(--ink);color:var(--paper2);padding:9px 16px;text-decoration:none}
+.hcta:hover{background:var(--rust)}
+@media(max-width:760px){nav{display:none}}
+
+/* hero rail */
+.hero{padding:44px 0 10px}
+.kicker{font-family:'Courier Prime',monospace;font-size:14px;letter-spacing:2px;text-transform:uppercase;color:var(--rust)}
+h1{font-size:clamp(44px,7.5vw,96px);font-weight:300;line-height:1.02;margin:10px 0 6px}
+h1 b{font-weight:700}
+h1 i{color:var(--rust)}
+.sub{max-width:640px;font-size:20px;color:var(--ink2)}
+.proof{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 6px;font-family:'Courier Prime',monospace;font-size:14px}
+.proof span{border:1.5px solid var(--line);padding:6px 12px;background:var(--paper2)}
+.proof b{color:var(--rust)}
+.rail-zone{margin-top:26px;border-top:1.5px solid var(--line);border-bottom:1.5px solid var(--line);background:linear-gradient(180deg,#dfe8da,#eef2e8);padding:0 0 34px;overflow:hidden}
+.rail-bar{height:8px;background:var(--ink);margin:26px clamp(8px,2vw,32px) 0;position:relative}
+.rail-bar:before,.rail-bar:after{content:"";position:absolute;top:-14px;width:8px;height:22px;background:var(--ink)}
+.rail-bar:before{left:0}.rail-bar:after{right:0}
+.rail{display:flex;gap:clamp(10px,2vw,28px);justify-content:center;padding:0 clamp(8px,2vw,32px)}
+.hang{flex:1;max-width:230px;transform-origin:50% 0;animation:sway 5.5s ease-in-out infinite}
+.hang:nth-child(2){animation-delay:-1.1s}.hang:nth-child(3){animation-delay:-2.2s}
+.hang:nth-child(4){animation-delay:-3.3s}.hang:nth-child(5){animation-delay:-4.4s}
+@keyframes sway{0%,100%{transform:rotate(1.4deg)}50%{transform:rotate(-1.4deg)}}
+.hook{width:2px;height:34px;background:var(--ink);margin:0 auto;position:relative}
+.hook:before{content:"";position:absolute;top:-7px;left:-6px;width:12px;height:12px;border:2px solid var(--ink);border-bottom:none;border-radius:12px 12px 0 0}
+.hang figure{border:1.5px solid var(--line);background:#fff}
+.hang img{width:100%;height:300px;object-fit:cover}
+.ktag{background:var(--kraft);border:1.5px solid var(--line);border-top:none;padding:8px 10px;font-family:'Courier Prime',monospace;font-size:13px;line-height:1.45;position:relative}
+.ktag:before{content:"";position:absolute;top:7px;right:9px;width:9px;height:9px;border:1.5px solid var(--ink);border-radius:50%;background:var(--paper)}
+.ktag b{font-size:15px}
+.ktag .price{color:var(--rust);font-weight:700;font-size:16px}
+@media(max-width:900px){.hang:nth-child(5){display:none}.hang img{height:240px}}
+@media(max-width:620px){.hang:nth-child(4){display:none}.hang img{height:210px}h1{font-size:46px}}
+.rail-note{text-align:center;font-family:'Courier Prime',monospace;font-size:13px;color:var(--ink2);margin-top:22px;padding:0 16px}
+.rail-note a{color:var(--rust)}
+
+/* sections */
+section{padding:64px 0}
+h2{font-size:clamp(32px,4.5vw,52px);font-weight:300;line-height:1.1;margin-bottom:14px}
+h2 b{font-weight:700} h2 i{color:var(--rust)}
+.lead{max-width:680px;color:var(--ink2);font-size:19px}
+.oneof{background:var(--ink);color:var(--paper2)}
+.oneof .lead{color:#cfc4b8}
+.one-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1.5px solid #6b5a4c;margin-top:34px}
+.one-grid div{padding:26px;border-right:1.5px solid #6b5a4c}
+.one-grid div:last-child{border-right:none}
+.one-grid .num{font-family:'Courier Prime',monospace;color:var(--kraft);font-size:15px;letter-spacing:2px}
+.one-grid h3{font-size:24px;margin:8px 0 6px}
+.one-grid p{color:#cfc4b8;font-size:16.5px}
+@media(max-width:820px){.one-grid{grid-template-columns:1fr}.one-grid div{border-right:none;border-bottom:1.5px solid #6b5a4c}.one-grid div:last-child{border-bottom:none}}
+
+/* decade rail */
+.decade-head{display:flex;align-items:baseline;gap:18px;border-bottom:1.5px solid var(--line);padding-bottom:10px;margin:44px 0 24px}
+.decade-head .stamp{font-family:'Courier Prime',monospace;font-weight:700;font-size:15px;border:2px solid var(--rust);color:var(--rust);padding:3px 10px;transform:rotate(-2deg)}
+.decade-head h3{font-size:30px;font-weight:600}
+.decade-head p{color:var(--ink2);font-size:16px}
+@media(max-width:700px){.decade-head{flex-wrap:wrap}}
+.pieces{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+@media(max-width:1020px){.pieces{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){.pieces{grid-template-columns:1fr}}
+.piece{background:var(--paper2);border:1.5px solid var(--line);display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.piece:hover{transform:translateY(-5px);box-shadow:6px 6px 0 var(--kraft2)}
+.piece .ph{position:relative}
+.piece img{width:100%;height:290px;object-fit:cover}
+.style-note{position:absolute;left:0;bottom:0;background:rgba(58,46,38,.85);color:#f4f6ef;font-family:'Courier Prime',monospace;font-size:11.5px;padding:4px 9px}
+.piece .body{padding:16px 16px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.piece h4{font-size:20px;line-height:1.3}
+.meta{font-family:'Courier Prime',monospace;font-size:13.5px;color:var(--ink2);display:flex;gap:14px;flex-wrap:wrap}
+.meta .price{color:var(--rust);font-weight:700;font-size:16px}
+.piece .acts{margin-top:auto;display:flex;gap:10px;padding-top:8px}
+.btn{font-family:'Courier Prime',monospace;font-size:14px;text-decoration:none;border:1.5px solid var(--line);padding:9px 14px;background:#fff;cursor:pointer;color:var(--ink)}
+.btn:hover{background:var(--kraft)}
+.btn.solid{background:var(--rust);border-color:var(--rust);color:#fff}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink)}
+
+/* studio / styling */
+.studio{background:#e2ead9;border-top:1.5px solid var(--line);border-bottom:1.5px solid var(--line)}
+.studio-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+@media(max-width:900px){.studio-grid{grid-template-columns:1fr}}
+.studio figure{border:1.5px solid var(--line);background:#fff;padding:10px;transform:rotate(-1.2deg)}
+.studio figure img{width:100%;height:440px;object-fit:cover}
+.studio figcaption{font-family:'Courier Prime',monospace;font-size:13px;color:var(--ink2);padding:10px 4px 2px}
+.quote{font-size:24px;font-style:italic;line-height:1.45;border-left:4px solid var(--rust);padding-left:20px;margin:26px 0}
+.quote small{display:block;font-style:normal;font-family:'Courier Prime',monospace;font-size:14px;color:var(--ink2);margin-top:10px}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+@media(max-width:820px){.ways{grid-template-columns:1fr}}
+.way{border:1.5px solid var(--line);background:var(--paper2);padding:24px}
+.way .num{font-family:'Courier Prime',monospace;color:var(--rust);letter-spacing:2px;font-size:14px}
+.way h3{font-size:23px;margin:8px 0 6px}
+.way p{color:var(--ink2);font-size:16.5px}
+
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+@media(max-width:900px){.reviews{grid-template-columns:1fr}}
+.review{background:var(--paper2);border:1.5px solid var(--line);padding:24px;position:relative}
+.review:before{content:"★★★★★";color:var(--rust);letter-spacing:3px;font-size:15px}
+.review p{font-style:italic;margin:12px 0 14px;font-size:17.5px}
+.review small{font-family:'Courier Prime',monospace;color:var(--ink2);font-size:13px}
+
+/* visit / builder */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+@media(max-width:900px){.visit-grid{grid-template-columns:1fr}}
+.facts{font-family:'Courier Prime',monospace;font-size:15.5px;line-height:2}
+.facts b{color:var(--rust)}
+form.builder{border:1.5px solid var(--line);background:var(--paper2);padding:26px}
+form.builder h3{font-size:24px;margin-bottom:6px}
+form.builder p{color:var(--ink2);font-size:16px;margin-bottom:18px}
+label{display:block;font-family:'Courier Prime',monospace;font-size:13.5px;letter-spacing:1px;text-transform:uppercase;margin:16px 0 6px}
+input,select,textarea{width:100%;border:1.5px solid var(--line);background:#fff;padding:11px 12px;font-family:'Zilla Slab',serif;font-size:17px;color:var(--ink);border-radius:0}
+textarea{min-height:84px;resize:vertical}
+.builder .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+#copied{font-family:'Courier Prime',monospace;font-size:13.5px;color:var(--rust);min-height:20px;margin-top:10px}
+
+footer{background:var(--ink);color:#cfc4b8;padding:52px 0 40px}
+footer .logo{color:var(--paper2)}
+footer .cols{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap}
+footer a{color:var(--kraft)}
+footer small{display:block;margin-top:34px;font-family:'Courier Prime',monospace;font-size:12.5px;color:#9a8a7a;line-height:1.7}
+
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  .hang{animation:none}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <a class="logo" href="#">SwayLA <em>Vintage</em></a>
+    <nav>
+      <a href="#rail">The Rail</a>
+      <a href="#oneof">One of One</a>
+      <a href="#studio">Studio &amp; Styling</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="hcta" href="#visit">Book a studio visit</a>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <p class="kicker">Los Angeles · Curated by Dettre G.</p>
+  <h1>Every dress here<br>is the <b>only <i>one.</i></b></h1>
+  <p class="sub">Hand-picked vintage dresses from the 1940s to the 1990s — modelled, styled and loved back into the world by Dettre herself. When a piece sells, it is gone for good.</p>
+  <div class="proof">
+    <span><b>4.9★</b> from 254 reviews</span>
+    <span>Studio visits in <b>Los Angeles</b></span>
+    <span>Trade shows &amp; <b>vintage bazaars</b></span>
+    <span>Personal <b>styling</b></span>
+  </div>
+</div>
+
+<div class="rail-zone" id="rail">
+  <div class="rail-bar"></div>
+  <div class="rail">
+    <div class="hang"><div class="hook"></div><figure>
+      <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700&q=80" alt="Style example of a 1950s satin cocktail dress">
+      <div class="ktag"><b>1950s</b> · Satin cocktail<br>Size S/M · <span class="price">$95</span></div>
+    </figure></div>
+    <div class="hang"><div class="hook"></div><figure>
+      <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=700&q=80" alt="Style example of a 1960s mod dress">
+      <div class="ktag"><b>1960s</b> · Mod go-go shift<br>Size S/M · <span class="price">$65</span></div>
+    </figure></div>
+    <div class="hang"><div class="hook"></div><figure>
+      <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=700&q=80" alt="Style example of a floral vintage dress">
+      <div class="ktag"><b>1950s–60s</b> · Floral by L'Aiglon<br>Size S/M · <span class="price">$78</span></div>
+    </figure></div>
+    <div class="hang"><div class="hook"></div><figure>
+      <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=700&q=80" alt="Style example of a vintage evening dress">
+      <div class="ktag"><b>1940s–50s</b> · Confetti print<br>Size M · <span class="price">$88</span></div>
+    </figure></div>
+    <div class="hang"><div class="hook"></div><figure>
+      <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=700&q=80" alt="Style example of a 1960s tiki dress">
+      <div class="ktag"><b>1960s</b> · Tiki sundress<br>Size M · <span class="price">$60</span></div>
+    </figure></div>
+  </div>
+  <p class="rail-note">On the rail today — real pieces, real prices from the shop. Photos are style examples; <a href="https://www.etsy.com/shop/SwayLAVintage" target="_blank" rel="noopener">see each actual dress here</a> or <a href="https://www.instagram.com/swaylavintage/" target="_blank" rel="noopener">on Instagram</a>, modelled by Dettre.</p>
+</div>
+
+<section class="oneof" id="oneof">
+  <div class="wrap">
+    <p class="kicker">What one-of-one means</p>
+    <h2>No restocks. No second chances.<br><b>Just <i>your</i> dress.</b></h2>
+    <p class="lead">Vintage is rarely perfect — and that is exactly the point. Each piece on this rail survived decades to find its next owner.</p>
+    <div class="one-grid">
+      <div><p class="num">01</p><h3>Hand-picked</h3><p>Every dress is chosen, checked and styled by Dettre personally — never bulk, never random.</p></div>
+      <div><p class="num">02</p><h3>Imperfect, rare beauty</h3><p>In Dettre's own words: “Vintage is rarely perfect but can be achingly beautiful.” Condition is always described honestly.</p></div>
+      <div><p class="num">03</p><h3>Gone means gone</h3><p>One size, one piece. Love it? Reserve it by message before someone else takes it home.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="kicker">Shop by decade</p>
+    <h2>Browse the rail, <b>era by <i>era</i></b></h2>
+    <p class="lead">A taste of what is in the shop right now. Tap through to the real listing, or reserve a piece by message and try it in the studio.</p>
+
+    <div class="decade-head"><span class="stamp">1940s–50s</span><h3>Cocktail hour</h3><p>Satin, brocade and full skirts</p></div>
+    <div class="pieces">
+      <article class="piece reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700&q=80" alt="Style example, 1950s satin cocktail dress"><span class="style-note">STYLE EXAMPLE PHOTO</span></div>
+        <div class="body"><h4>Yellow Satin Cocktail Dress, Bow Front</h4><div class="meta"><span>1950s</span><span>Size S/M</span><span class="price">$95</span></div>
+        <div class="acts"><a class="btn solid" href="https://www.etsy.com/listing/1365687740/s-m-50s-yellow-satin-dress-formal" target="_blank" rel="noopener">See the real piece</a><button class="btn reserve" data-piece="1950s Yellow Satin Cocktail Dress (S/M, $95)">Reserve</button></div></div></article>
+      <article class="piece reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=700&q=80" alt="Style example, confetti print dress"><span class="style-note">STYLE EXAMPLE PHOTO</span></div>
+        <div class="body"><h4>Abstract Confetti Print Dress</h4><div class="meta"><span>1940s–50s</span><span>Size M</span><span class="price">$88</span></div>
+        <div class="acts"><a class="btn solid" href="https://www.etsy.com/listing/933969837/m-40s-50s-abstract-confetti-dress-in" target="_blank" rel="noopener">See the real piece</a><button class="btn reserve" data-piece="1940s–50s Confetti Print Dress (M, $88)">Reserve</button></div></div></article>
+      <article class="piece reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=700&q=80" alt="Style example, red cocktail dress"><span class="style-note">STYLE EXAMPLE PHOTO</span></div>
+        <div class="body"><h4>Red Brocade Cocktail Dress, Sequins</h4><div class="meta"><span>1950s</span><span>Size M</span><span class="price">$75</span></div>
+        <div class="acts"><a class="btn solid" href="https://www.etsy.com/listing/1379577841/m-50s-dress-red-cocktail-party-sequins" target="_blank" rel="noopener">See the real piece</a><button class="btn reserve" data-piece="1950s Red Brocade Cocktail Dress (M, $75)">Reserve</button></div></div></article>
+      <article class="piece reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=700&q=80" alt="Style example, day sheath dress"><span class="style-note">STYLE EXAMPLE PHOTO</span></div>
+        <div class="body"><h4>Yellow Day Sheath by Merl Beitling</h4><div class="meta"><span>1950s</span><span>Size M · Tall</span><span class="price">$88</span></div>
+        <div class="acts"><a class="btn solid" href="https://www.etsy.com/listing/1382707365/m-50s-dress-vintage-yellow-day-sheath" target="_blank" rel="noopener">See the real piece</a><button class="btn reserve" data-piece="1950s Yellow Day Sheath (M Tall, $88)">Reserve</button></div></div></article>
+    </div>
+
+    <div class="decade-head"><span class="stamp">1960s</span><h3>Mod &amp; tiki</h3><p>Go-go shifts and island prints</p></div>
+    <div class="pieces">
+      <article class="piece reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700&q=80" alt="Style example, mod go-go dress"><span class="style-note">STYLE EXAMPLE PHOTO</span></div>
+        <div class="body"><h4>Mod Go-Go Shift, Floral Brights</h4><div class="meta"><span>1960s</span><span>Size S/M</span><span class="price">$65</span></div>
+        <div class="acts"><a class="btn solid" href="https://www.etsy.com/listing/936464647/s-m-60s-mcm-dress-mod-go-go-shift" target="_blank" rel="noopener">See the real piece</a><button class="btn reserve" data-piece="1960s Mod Go-Go Shift (S/M, $65)">Reserve</button></div></div></article>
+      <article class="piece reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=700&q=80" alt="Style example, tiki sundress"><span class="style-note">STYLE EXAMPLE PHOTO</span></div>
+        <div class="body"><h4>Tiki Island Sundress by Ui Maikai</h4><div class="meta"><span>1950s–60s</span><span>Size M</span><span class="price">$60</span></div>
+        <div class="acts"><a class="btn solid" href="https://www.etsy.com/listing/936439229/m-tiki-island-hawaii-sundress-mod-blue" target="_blank" rel="noopener">See the real piece</a><button class="btn reserve" data-piece="1960s Tiki Island Sundress (M, $60)">Reserve</button></div></div></article>
+      <article class="piece reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=700&q=80" alt="Style example, designer knit dress"><span class="style-note">STYLE EXAMPLE PHOTO</span></div>
+        <div class="body"><h4>Pauline Trigère Designer Mod Knit</h4><div class="meta"><span>1960s</span><span>Size S</span><span class="price">$87</span></div>
+        <div class="acts"><a class="btn solid" href="https://www.etsy.com/listing/1051748354/s-60s-pauline-trigere-designer-dress" target="_blank" rel="noopener">See the real piece</a><button class="btn reserve" data-piece="1960s Pauline Trigère Mod Knit (S, $87)">Reserve</button></div></div></article>
+      <article class="piece reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=700&q=80" alt="Style example, floral party dress"><span class="style-note">STYLE EXAMPLE PHOTO</span></div>
+        <div class="body"><h4>Chiffon Floral Party Dress, Tie Belt</h4><div class="meta"><span>1950s–60s</span><span>Size M</span><span class="price">$85</span></div>
+        <div class="acts"><a class="btn solid" href="https://www.etsy.com/listing/1307384750/m-50s-60s-chiffon-floral-party-dress" target="_blank" rel="noopener">See the real piece</a><button class="btn reserve" data-piece="1950s–60s Chiffon Floral Party Dress (M, $85)">Reserve</button></div></div></article>
+    </div>
+
+    <div class="decade-head"><span class="stamp">1970s–90s</span><h3>Disco to Y2K</h3><p>Satin skirts and strappy maxis</p></div>
+    <div class="pieces">
+      <article class="piece reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=700&q=80" alt="Style example, red satin dress"><span class="style-note">STYLE EXAMPLE PHOTO</span></div>
+        <div class="body"><h4>Red Satin Full-Skirt Dress for a Tall Gal</h4><div class="meta"><span>1970s–80s</span><span>Size M/L</span><span class="price">$49</span></div>
+        <div class="acts"><a class="btn solid" href="https://www.etsy.com/listing/1051741318/m-l-70s-80s-dress-red-satin-full-skirt" target="_blank" rel="noopener">See the real piece</a><button class="btn reserve" data-piece="1970s–80s Red Satin Full-Skirt Dress (M/L, $49)">Reserve</button></div></div></article>
+      <article class="piece reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=700&q=80" alt="Style example, floral maxi dress"><span class="style-note">STYLE EXAMPLE PHOTO</span></div>
+        <div class="body"><h4>Strappy-Back Floral Maxi by Phoebe</h4><div class="meta"><span>1990s Y2K</span><span>Size M</span><span class="price">$68</span></div>
+        <div class="acts"><a class="btn solid" href="https://www.etsy.com/listing/1321399149/m-90s-y2k-dress-strappy-back-maxi-long" target="_blank" rel="noopener">See the real piece</a><button class="btn reserve" data-piece="1990s Y2K Strappy Floral Maxi (M, $68)">Reserve</button></div></div></article>
+      <article class="piece reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=700&q=80" alt="Style example, paisley dress"><span class="style-note">STYLE EXAMPLE PHOTO</span></div>
+        <div class="body"><h4>Floral Paisley Button-Back Dress</h4><div class="meta"><span>1990s</span><span>Size S/M</span><span class="price">$78</span></div>
+        <div class="acts"><a class="btn solid" href="https://www.etsy.com/listing/1351725929/s-m-80s-dress-blue-black-pink-floral" target="_blank" rel="noopener">See the real piece</a><button class="btn reserve" data-piece="1990s Floral Paisley Dress (S/M, $78)">Reserve</button></div></div></article>
+      <article class="piece reveal"><div class="ph"><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=700&q=80" alt="Style example, lurex party dress"><span class="style-note">STYLE EXAMPLE PHOTO</span></div>
+        <div class="body"><h4>Lurex Sparkle Party Dress</h4><div class="meta"><span>1960s</span><span>Size M/L</span><span class="price">$55</span></div>
+        <div class="acts"><a class="btn solid" href="https://www.etsy.com/listing/673568950/m-l-60s-lurex-blue-dress-party-cocktail" target="_blank" rel="noopener">See the real piece</a><button class="btn reserve" data-piece="1960s Lurex Sparkle Party Dress (M/L, $55)">Reserve</button></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="studio" id="studio">
+  <div class="wrap">
+    <div class="studio-grid">
+      <div>
+        <p class="kicker">Studio &amp; styling</p>
+        <h2>Come comb through<br>the racks <b>with <i>Dettre</i></b></h2>
+        <p class="lead">Most of the collection lives in the Los Angeles studio, not online. Book a visit, tell Dettre your size and the occasion, and she will pull pieces for you — the personal styling her customers keep coming back for.</p>
+        <div class="quote">“If you are ever in the area please do schedule a studio visit. You are welcome to comb through our vintage clothing racks in person.”
+          <small>— DETTRE G., SWAYLA VINTAGE</small>
+        </div>
+        <a class="btn solid" href="#visit">Request a studio visit</a>
+        <a class="btn" href="https://www.instagram.com/swaylavintage/" target="_blank" rel="noopener">See Dettre model the pieces</a>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1000&q=80" alt="Style example of a vintage clothing rail">
+        <figcaption>STYLE EXAMPLE — THE REAL RAIL IS IN LOS ANGELES, AND ON INSTAGRAM @SWAYLAVINTAGE</figcaption>
+      </figure>
+    </div>
+    <div class="ways">
+      <div class="way reveal"><p class="num">WAY 01</p><h3>Studio visit</h3><p>Private rack time in Los Angeles with Dettre styling you piece by piece. Local pick-up available too.</p></div>
+      <div class="way reveal"><p class="num">WAY 02</p><h3>Shop online</h3><p>A rotating selection is listed online with honest condition notes and measurements — shipped with care.</p></div>
+      <div class="way reveal"><p class="num">WAY 03</p><h3>Trade shows</h3><p>Find SwayLA at vintage bazaars and costume events, including the Art Deco Society of Los Angeles Vintage Bazaar.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <p class="kicker">4.9★ from 254 reviews</p>
+    <h2>Loved, worn, <b>loved <i>again</i></b></h2>
+    <div class="reviews">
+      <div class="review reveal"><p>“Beautiful dress exactly as listed, delivered quickly. Thank you.”</p><small>PAULA · VERIFIED BUYER</small></div>
+      <div class="review reveal"><p>“Another great piece from this seller! Thanks!”</p><small>KIRRA · RETURNING CUSTOMER</small></div>
+      <div class="review reveal"><p>“Outstanding vintage dress, great condition — very fast shipping!! Love it!!”</p><small>VERIFIED BUYER</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:10px">
+  <div class="wrap visit-grid">
+    <div>
+      <p class="kicker">Visit</p>
+      <h2>Find your <b>one <i>dress</i></b></h2>
+      <p class="lead">Studio visits are by arrangement — send a message with your size, favourite decade and what you are dressing for, and Dettre will have a rail ready.</p>
+      <p class="facts" style="margin-top:24px">
+        <b>STUDIO</b> Los Angeles, CA (by arrangement)<br>
+        <b>PHONE</b> <a href="tel:+13104972348">(310) 497-2348</a><br>
+        <b>EMAIL</b> <a href="mailto:swaylavintage@gmail.com">swaylavintage@gmail.com</a><br>
+        <b>INSTAGRAM</b> <a href="https://www.instagram.com/swaylavintage/" target="_blank" rel="noopener">@swaylavintage</a><br>
+        <b>ONLINE SHOP</b> <a href="https://www.etsy.com/shop/SwayLAVintage" target="_blank" rel="noopener">SwayLAVintage</a>
+      </p>
+    </div>
+    <form class="builder" id="builder">
+      <h3>Reserve a piece / book a visit</h3>
+      <p>Fill this in and send it as an email or Instagram message — no account, no fuss.</p>
+      <label for="f-name">Your name</label>
+      <input id="f-name" type="text" placeholder="e.g. Maya">
+      <label for="f-want">I would like to</label>
+      <select id="f-want">
+        <option>Book a studio visit</option>
+        <option>Reserve a piece</option>
+        <option>Ask about personal styling</option>
+        <option>Ask about a piece I saw online</option>
+      </select>
+      <label for="f-piece">Piece (if reserving)</label>
+      <input id="f-piece" type="text" placeholder="Tap “Reserve” on any dress, or type it here">
+      <label for="f-size">Your usual size &amp; favourite decade</label>
+      <input id="f-size" type="text" placeholder="e.g. Medium, love the 60s">
+      <label for="f-note">Anything else?</label>
+      <textarea id="f-note" placeholder="Occasion, date you have in mind, questions…"></textarea>
+      <div class="acts">
+        <button type="button" class="btn solid" id="send-mail">Send by email</button>
+        <button type="button" class="btn" id="copy-msg">Copy for Instagram DM</button>
+      </div>
+      <p id="copied" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="logo" href="#">SwayLA <em>Vintage</em></a>
+        <p style="margin-top:10px;max-width:340px">One-of-one vintage dresses, hand-picked in Los Angeles by Dettre G.</p>
+      </div>
+      <div class="tag-font" style="font-size:14.5px;line-height:2.1">
+        <a href="#rail">THE RAIL</a><br>
+        <a href="#studio">STUDIO &amp; STYLING</a><br>
+        <a href="#visit">VISIT</a>
+      </div>
+      <div class="tag-font" style="font-size:14.5px;line-height:2.1">
+        <a href="https://www.instagram.com/swaylavintage/" target="_blank" rel="noopener">INSTAGRAM</a><br>
+        <a href="https://www.etsy.com/shop/SwayLAVintage" target="_blank" rel="noopener">ONLINE SHOP</a><br>
+        <a href="mailto:swaylavintage@gmail.com">EMAIL</a>
+      </div>
+    </div>
+    <small>Demo website concept prepared for SwayLA Vintage — not the official site. Piece names, sizes and prices are from the shop's live listings at time of writing; availability changes as one-of-one pieces sell. Photos marked “style example” are illustrative; see the real pieces via the shop and Instagram links.</small>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
+  es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+},{threshold:.12}):null;
+document.querySelectorAll('.reveal').forEach(function(el){
+  if(io){io.observe(el);}else{el.classList.add('in');}
+});
+setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});},1200);
+
+var pieceInput=document.getElementById('f-piece');
+document.querySelectorAll('.reserve').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    pieceInput.value=btn.getAttribute('data-piece');
+    document.getElementById('f-want').value='Reserve a piece';
+    document.getElementById('visit').scrollIntoView({behavior:'smooth'});
+    document.getElementById('copied').textContent='Added: '+btn.getAttribute('data-piece')+' — now send it below.';
+  });
+});
+function buildMsg(){
+  var name=document.getElementById('f-name').value.trim();
+  var want=document.getElementById('f-want').value;
+  var piece=pieceInput.value.trim();
+  var size=document.getElementById('f-size').value.trim();
+  var note=document.getElementById('f-note').value.trim();
+  var lines=['Hi Dettre! '+(name?('This is '+name+'. '):'')+'I would like to '+want.toLowerCase()+'.'];
+  if(piece)lines.push('Piece: '+piece);
+  if(size)lines.push('My size / favourite decade: '+size);
+  if(note)lines.push(note);
+  lines.push('Thank you!');
+  return lines.join('\n');
+}
+document.getElementById('send-mail').addEventListener('click',function(){
+  var subject=encodeURIComponent('SwayLA Vintage — '+document.getElementById('f-want').value);
+  window.location.href='mailto:swaylavintage@gmail.com?subject='+subject+'&body='+encodeURIComponent(buildMsg());
+});
+document.getElementById('copy-msg').addEventListener('click',function(){
+  var msg=buildMsg();
+  function done(){document.getElementById('copied').textContent='Copied — paste it into an Instagram DM to @swaylavintage.';}
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(msg).then(done,function(){fallback();});
+  }else{fallback();}
+  function fallback(){
+    var ta=document.createElement('textarea');ta.value=msg;document.body.appendChild(ta);
+    ta.select();try{document.execCommand('copy');done();}catch(e){
+      document.getElementById('copied').textContent=msg;
+    }
+    document.body.removeChild(ta);
+  }
+});
+</script>
+</body>
+</html>
