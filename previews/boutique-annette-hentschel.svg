@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#faf3ec"/>
+<rect width="1200" height="54" fill="#241a1e"/>
+<text x="600" y="36" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f0c9a8">Bestellen per WhatsApp oder Instagram · 0173 7911783</text>
+<text x="70" y="140" font-family="Georgia,serif" font-size="44" font-weight="bold" fill="#241a1e">Boutique Annette Hentschel</text>
+<text x="72" y="178" font-family="Helvetica,Arial,sans-serif" font-size="17" letter-spacing="5" fill="#b5506a">LANDAU IN DER PFALZ</text>
+<text x="70" y="300" font-family="Georgia,serif" font-size="62" fill="#241a1e">Mode, die wir</text>
+<text x="70" y="375" font-family="Georgia,serif" font-size="62" font-style="italic" fill="#b5506a">selbst tragen</text>
+<text x="70" y="445" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#5d4c53">Mutter &amp; Tochter stellen jedes Teil</text>
+<text x="70" y="482" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#5d4c53">persönlich vor — Blusen, Blazer,</text>
+<text x="70" y="519" font-family="Helvetica,Arial,sans-serif" font-size="24" fill="#5d4c53">Jeans, Jumpsuits &amp; Sneaker.</text>
+<rect x="70" y="565" width="330" height="64" rx="32" fill="#b5506a"/>
+<text x="235" y="607" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="23" font-weight="bold" fill="#ffffff">Per WhatsApp bestellen</text>
+<g>
+<rect x="660" y="210" width="150" height="300" rx="18" fill="#ead9c8" transform="rotate(-3 735 360)"/>
+<rect x="830" y="240" width="150" height="300" rx="18" fill="#b5506a"/>
+<rect x="1000" y="210" width="150" height="300" rx="18" fill="#c49a5c" transform="rotate(3 1075 360)"/>
+<text x="735" y="480" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="bold" fill="#241a1e">Bluse</text>
+<text x="905" y="510" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="bold" fill="#ffffff">Blazer</text>
+<text x="1075" y="480" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="19" font-weight="bold" fill="#241a1e">Jumpsuit</text>
+</g>
+<rect y="700" width="1200" height="100" fill="#b5506a"/>
+<text x="600" y="762" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="30" fill="#ffffff">Family Business for Fashionistas ✦ Gerberstraße 15, Landau</text>
+</svg>
