@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#FFF6E9"/>
+<circle cx="1050" cy="110" r="190" fill="#FFD9E8"/>
+<circle cx="70" cy="730" r="160" fill="#CDEAC0"/>
+<rect width="1200" height="46" fill="#1E1B16"/>
+<text x="30" y="31" font-family="Arial,sans-serif" font-size="19" font-weight="bold" letter-spacing="3" fill="#F2B705">✿ NEW PIECES WEEKLY ✿ 30+ YEARS OF VINTAGE ✿ FREE STYLING IN STORE ✿ EAGLE ROCK · LOS ANGELES</text>
+<g transform="rotate(-2 150 105)"><rect x="45" y="72" width="215" height="66" rx="16" fill="#FF6B4A" stroke="#1E1B16" stroke-width="5"/><text x="152" y="104" text-anchor="middle" font-family="Arial Black,Arial" font-size="27" fill="#fff">TOP KNOT</text><text x="152" y="130" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="20" fill="#fff">vintage boutique 🌹</text></g>
+<rect x="48" y="185" width="330" height="42" rx="21" fill="#F2B705" stroke="#1E1B16" stroke-width="4"/>
+<text x="213" y="214" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold" fill="#1E1B16">Eagle Rock · Los Angeles</text>
+<text x="45" y="330" font-family="Arial Black,Arial" font-size="104" fill="#1E1B16">TOP KNOT</text>
+<text x="45" y="432" font-family="Arial Black,Arial" font-size="104" fill="none" stroke="#1E1B16" stroke-width="3">VINTAGE</text>
+<text x="45" y="534" font-family="Arial Black,Arial" font-size="104" fill="#FF6B4A">BOUTIQUE</text>
+<text x="48" y="592" font-family="Comic Sans MS,cursive" font-size="36" fill="#0E7C7B">swoon-worthy fashion, curated by Natalie 💋</text>
+<rect x="48" y="628" width="220" height="58" rx="29" fill="#0E7C7B" stroke="#1E1B16" stroke-width="4"/>
+<text x="158" y="666" text-anchor="middle" font-family="Arial" font-size="21" font-weight="bold" fill="#fff">Browse the rail</text>
+<rect x="292" y="628" width="300" height="58" rx="29" fill="#F2B705" stroke="#1E1B16" stroke-width="4"/>
+<text x="442" y="666" text-anchor="middle" font-family="Arial" font-size="21" font-weight="bold" fill="#1E1B16">Get styled by Natalie</text>
+<g transform="rotate(-4 880 330)">
+<rect x="700" y="130" width="380" height="430" fill="#FFFDF7" stroke="#1E1B16" stroke-width="5"/>
+<rect x="720" y="150" width="340" height="330" fill="#FFD9E8"/>
+<g><rect x="735" y="165" width="42" height="300" fill="#0E7C7B"/><rect x="785" y="165" width="42" height="300" fill="#F2B705"/><rect x="835" y="165" width="42" height="300" fill="#FF6B4A"/><rect x="885" y="165" width="42" height="300" fill="#7FB069"/><rect x="935" y="165" width="42" height="300" fill="#E63946"/><rect x="985" y="165" width="42" height="300" fill="#5E60CE"/></g>
+<text x="890" y="530" text-anchor="middle" font-family="Comic Sans MS,cursive" font-size="32" fill="#1E1B16">the rainbow rail 🌈</text>
+</g>
+<g transform="translate(1025 150)">
+<polygon points="0,-78 20,-52 52,-66 56,-32 90,-36 80,-6 104,8 80,26 92,56 60,56 52,90 24,72 0,96 -22,70 -54,84 -56,50 -90,50 -76,22 -100,4 -74,-14 -86,-46 -52,-42 -44,-76 -16,-58" fill="#F2B705" stroke="#1E1B16" stroke-width="4"/>
+<text text-anchor="middle" font-family="Arial Black,Arial" font-size="19" fill="#1E1B16"><tspan x="0" y="-8">30+ YEARS</tspan><tspan x="0" y="18">OF VINTAGE</tspan></text>
+</g>
+<rect y="724" width="1200" height="76" fill="#0E7C7B"/>
+<text x="600" y="758" text-anchor="middle" font-family="Arial Black,Arial" font-size="30" fill="#fff">980+ SALES · 4.9★ · 270+ REVIEWS · WEEKLY DROPS</text>
+<text x="600" y="788" text-anchor="middle" font-family="Arial" font-size="16" letter-spacing="3" fill="#FFF6E9">ONE OF ONE — WHEN IT'S GONE, IT'S GONE</text>
+</svg>
