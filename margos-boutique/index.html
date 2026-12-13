@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Margo's Boutique — Taree | Fashion since 1974, sizes 8–24</title>
+<meta name="description" content="Margo's Boutique, 18/153 Victoria Street, Taree. Fashion for the modern woman who values comfort, elegance and affordability — inclusive sizing 8–24, since 1974.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#173f35;--green2:#1f5747;--brass:#b08a3e;--parch:#f7f1e3;--parch2:#efe4cd;--ink:#2b2620;--cream:#fffaf0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Jost,sans-serif;background:var(--parch);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;line-height:1.12}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* signboard header */
+.signboard{background:var(--green);color:var(--cream);text-align:center;padding:26px 16px 20px;border-bottom:6px double var(--brass);position:relative}
+.signboard .est{letter-spacing:.35em;font-size:12px;color:#e6cf9a;text-transform:uppercase}
+.signboard h1{font-size:clamp(40px,7vw,68px);font-weight:700}
+.signboard .sub{letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:#d9e6dd}
+nav.bar{background:var(--cream);border-bottom:1px solid #e2d5b8;position:sticky;top:0;z-index:20}
+nav.bar .wrap{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+nav.bar a{text-decoration:none;font-weight:500;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+nav.bar a:hover{color:var(--green2)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:56px 0 48px}
+.hero .kicker{color:var(--brass);letter-spacing:.3em;text-transform:uppercase;font-size:12px;font-weight:600}
+.hero h2{font-size:clamp(34px,5vw,54px);margin:12px 0}
+.hero p{font-size:18px;max-width:34em}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.badge{border:1.5px solid var(--green);color:var(--green);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;letter-spacing:.04em}
+.btn{display:inline-block;background:var(--green);color:var(--cream);padding:14px 26px;border-radius:4px;text-decoration:none;font-weight:600;letter-spacing:.05em;border:2px solid var(--green);cursor:pointer;font-family:inherit;font-size:16px}
+.btn:hover{background:var(--green2)}
+.btn.ghost{background:transparent;color:var(--green)}
+.hero figure{position:relative}
+.hero figure img{border-radius:6px;border:10px solid var(--cream);box-shadow:0 18px 40px rgba(43,38,32,.22);aspect-ratio:4/5;object-fit:cover;width:100%}
+.seal{position:absolute;left:-26px;bottom:-26px;width:118px;height:118px;border-radius:50%;background:var(--brass);color:#fff8e7;display:grid;place-items:center;text-align:center;font-family:"Cormorant Garamond",serif;font-weight:700;line-height:1.15;border:3px dashed #fff3d6;animation:spinSlow 26s linear infinite}
+.seal small{display:block;font-family:Jost,sans-serif;font-size:10px;letter-spacing:.25em}
+@keyframes spinSlow{to{transform:rotate(360deg)}}
+figcaption{font-size:12px;color:#7a6f5c;margin-top:10px;text-align:center}
+/* sections */
+section{padding:52px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 36px}
+.sec-head .kicker{color:var(--brass);letter-spacing:.3em;text-transform:uppercase;font-size:12px;font-weight:600}
+.sec-head h2{font-size:clamp(30px,4.4vw,44px);margin-top:8px}
+.rule{width:90px;height:3px;background:var(--brass);margin:16px auto 0;border-radius:2px}
+/* timeline */
+.timeline{background:var(--cream);border-top:1px solid #e2d5b8;border-bottom:1px solid #e2d5b8}
+.tl{max-width:760px;margin:0 auto;position:relative;padding-left:34px}
+.tl:before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:repeating-linear-gradient(var(--brass) 0 8px,transparent 8px 15px)}
+.tl div{position:relative;padding:14px 0}
+.tl div:before{content:"";position:absolute;left:-32px;top:22px;width:14px;height:14px;border-radius:50%;background:var(--parch);border:3px solid var(--green)}
+.tl b{font-family:"Cormorant Garamond",serif;font-size:26px;color:var(--green)}
+/* collection label cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:var(--cream);border:1px solid #e2d5b8;border-radius:6px;overflow:hidden;box-shadow:0 8px 22px rgba(43,38,32,.08)}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card .body{padding:18px}
+.card h3{font-size:24px;color:var(--green)}
+.tag{display:inline-block;background:var(--parch2);border:1px dashed var(--brass);color:#7c5f24;border-radius:3px;padding:2px 10px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+.heart{float:right;background:none;border:none;font-size:22px;cursor:pointer;color:#c9b98f;line-height:1}
+.heart.on{color:#b03a4b;animation:pop .35s ease}
+@keyframes pop{40%{transform:scale(1.45)}}
+/* ledger */
+.ledger{background:var(--green);color:#eef3ec}
+.ledger .sec-head h2{color:var(--cream)}
+table{width:100%;max-width:760px;margin:0 auto;border-collapse:collapse;font-size:17px}
+td{padding:13px 8px;border-bottom:1px solid rgba(230,207,154,.35)}
+td:last-child{text-align:right;font-weight:600;color:#e6cf9a;white-space:nowrap}
+tr.today td{background:rgba(255,250,240,.08)}
+.stamp{display:inline-block;border:2px solid #e6cf9a;color:#e6cf9a;border-radius:4px;padding:3px 12px;transform:rotate(-4deg);letter-spacing:.2em;font-size:12px;font-weight:600;text-transform:uppercase}
+/* order form */
+.order{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{background:var(--cream);border:1px solid #e2d5b8;border-radius:6px;padding:26px;box-shadow:0 10px 26px rgba(43,38,32,.1)}
+label{display:block;font-weight:600;margin:16px 0 6px;font-size:14px;letter-spacing:.04em}
+input,select,textarea{width:100%;padding:12px;border:1.5px solid #d8c9a3;border-radius:4px;font-family:inherit;font-size:16px;background:#fff}
+.sizes{display:flex;flex-wrap:wrap;gap:8px}
+.sizes button{border:1.5px solid var(--green);background:#fff;color:var(--green);border-radius:999px;padding:8px 16px;font-family:inherit;font-weight:600;cursor:pointer}
+.sizes button.on{background:var(--green);color:var(--cream)}
+#preview{background:var(--parch);border:1px dashed var(--brass);border-radius:4px;padding:14px;white-space:pre-wrap;font-size:15px;margin-top:18px;min-height:64px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.note{font-size:14px;color:#7a6f5c;margin-top:12px}
+footer{background:var(--green);color:#d9e6dd;text-align:center;padding:40px 20px;border-top:6px double var(--brass)}
+footer h3{color:var(--cream);font-size:30px}
+footer a{color:#e6cf9a}
+.reveal{opacity:1}
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media(max-width:820px){.hero,.order{grid-template-columns:1fr}.seal{left:8px;bottom:-18px;width:96px;height:96px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="signboard">
+  <div class="est">Est. 1974 · Taree, New South Wales</div>
+  <h1>Margo's Boutique</h1>
+  <div class="sub">Comfort · Elegance · Affordability · Sizes 8–24</div>
+</header>
+<nav class="bar"><div class="wrap">
+  <a href="#story">Our Story</a><a href="#collection">The Collection</a><a href="#visit">Visit Us</a><a href="#order">Order by Message</a>
+</div></nav>
+
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <div class="kicker">Fashion for the modern woman</div>
+      <h2>A Taree institution, dressing women beautifully for fifty years.</h2>
+      <p>Margo's specialises in fashion for the modern woman who values comfort, elegance and affordability — with inclusive sizing from 8 to 24, right here on Victoria Street.</p>
+      <div class="badges"><span class="badge">Since 1974</span><span class="badge">Sizes 8–24</span><span class="badge">4.1★ · 30 reviews</span><span class="badge">Postage available</span></div>
+      <a class="btn" href="#order">Ask about a piece</a>
+      <a class="btn ghost" href="#collection">Browse the collection</a>
+    </div>
+    <figure>
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1000&q=80" alt="Style example — elegant women's fashion rail">
+      <div class="seal"><span><small>EST.</small>1974<small>TAREE</small></span></div>
+      <figcaption>Style example photo — see our real stock on Facebook @MargosFashions</figcaption>
+    </figure>
+  </div>
+</div>
+
+<section class="timeline" id="story">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker">Our story</div><h2>Half a century on Victoria Street</h2><div class="rule"></div></div>
+    <div class="tl">
+      <div class="reveal"><b>1974</b><p>Margo's Boutique opens its doors in Taree, beginning a family tradition of personal, honest service.</p></div>
+      <div class="reveal"><b>Through the decades</b><p>Generations of Manning Valley women find pieces that fit real bodies and real lives — comfort and elegance, never at silly prices.</p></div>
+      <div class="reveal"><b>Today</b><p>Sizes 8–24, beloved labels and shoes, and a Facebook community of thousands who follow every new arrival.</p></div>
+      <div class="reveal"><b>Next chapter</b><p>Customers keep asking to shop online. This is what Margo's own website could look like — the same warmth, now open to everyone, everywhere.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="collection">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker">The collection</div><h2>Labels our customers love</h2><div class="rule"></div>
+    <p style="margin-top:14px">Tap the heart on anything you like — it will be added to your message below. Photos are style examples; real stock is on our Facebook page.</p></div>
+    <div class="grid" id="cards"></div>
+  </div>
+</section>
+
+<section class="ledger" id="visit">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker" style="color:#e6cf9a">Visit us</div><h2>18/153 Victoria Street, Taree</h2><div class="rule"></div></div>
+    <table id="hours">
+      <tr data-d="1"><td>Monday</td><td>9:00am – 5:00pm</td></tr>
+      <tr data-d="2"><td>Tuesday</td><td>9:00am – 5:00pm</td></tr>
+      <tr data-d="3"><td>Wednesday</td><td>9:00am – 5:00pm</td></tr>
+      <tr data-d="4"><td>Thursday</td><td>9:00am – 5:00pm</td></tr>
+      <tr data-d="5"><td>Friday</td><td>9:00am – 5:00pm</td></tr>
+      <tr data-d="6"><td>Saturday</td><td>9:00am – 1:00pm</td></tr>
+      <tr data-d="0"><td>Sunday</td><td>Closed</td></tr>
+    </table>
+    <p style="text-align:center;margin-top:26px"><span class="stamp">Postage offered</span></p>
+    <p style="text-align:center;margin-top:16px">Can't make it in? We happily post — just send us a message.<br>
+    Call <a href="tel:+61265500768" style="color:#e6cf9a">(02) 6550 0768</a> · <a href="mailto:margos8_9@bigpond.com" style="color:#e6cf9a">margos8_9@bigpond.com</a></p>
+  </div>
+</section>
+
+<section id="order">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="kicker">Order by message</div><h2>Not online — yet. But postage? Absolutely.</h2><div class="rule"></div></div>
+    <div class="order">
+      <div class="reveal">
+        <p style="font-size:18px">Saw something on our Facebook page, or love a label below? Tell us what you're after and your size — we'll check the rail, confirm the price, and post it to you.</p>
+        <p style="margin-top:16px">Prefer to chat? Message us on <a href="https://www.facebook.com/MargosFashions" target="_blank" rel="noopener"><b>Facebook @MargosFashions</b></a>, call <a href="tel:+61265500768"><b>(02) 6550 0768</b></a>, or email <a href="mailto:margos8_9@bigpond.com"><b>margos8_9@bigpond.com</b></a>.</p>
+        <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?w=900&q=80" alt="Style example — boutique clothing rail" style="border-radius:6px;border:8px solid var(--cream);box-shadow:0 14px 32px rgba(43,38,32,.18);margin-top:24px">
+        <figcaption>Style example photo</figcaption>
+      </div>
+      <form id="form" class="reveal">
+        <label for="name">Your name</label>
+        <input id="name" placeholder="e.g. Margaret">
+        <label>Your size (we stock 8–24)</label>
+        <div class="sizes" id="sizes"></div>
+        <label for="want">What are you looking for?</label>
+        <textarea id="want" rows="3" placeholder="e.g. A comfortable dress for a wedding, or Hot Chocolate shoes…"></textarea>
+        <div id="preview">Your message will appear here…</div>
+        <div class="actions">
+          <a class="btn" id="sendEmail" href="#">Send by email</a>
+          <button class="btn ghost" type="button" id="copyBtn">Copy message</button>
+        </div>
+        <p class="note" id="copied"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <h3>Margo's Boutique</h3>
+  <p>18/153 Victoria Street, Taree NSW · (02) 6550 0768 · <a href="mailto:margos8_9@bigpond.com">margos8_9@bigpond.com</a></p>
+  <p style="margin-top:10px"><a href="https://www.facebook.com/MargosFashions" target="_blank" rel="noopener">Facebook @MargosFashions</a> · Sizes 8–24 · Since 1974</p>
+  <p style="margin-top:16px;font-size:13px;opacity:.75">Demo website concept — photos are style examples.</p>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+var items=[
+ {n:'Everyday Elegance',t:'Fashion 8–24',d:'Comfortable, elegant pieces for the modern woman — the heart of Margo\u2019s since 1974.',img:'photo-1529139574466-a303027c1d8b'},
+ {n:'Ameise Shoes',t:'Footwear',d:'Beautifully made shoes our customers come back for, season after season.',img:'photo-1539109136881-3be0616acf4b'},
+ {n:'Hot Chocolate Shoes',t:'Footwear',d:'Fun, comfortable statement shoes — ask what colours just arrived.',img:'photo-1492707892479-7bc8d5a4ee93'},
+ {n:'Isabella Shoes',t:'Footwear',d:'Elegant finishing touches for dresses, work and weekends.',img:'photo-1487222477894-8943e31ef7b2'},
+ {n:'Grandco Thongs',t:'Summer',d:'The famous jewelled thongs — a Manning Valley summer essential.',img:'photo-1434389677669-e08b4cac3105'},
+ {n:'Ping Pong',t:'Label',d:'A favourite label on our rails — message us for current styles in your size.',img:'photo-1554412933-514a83d2f3c8'}
+];
+var favs={},size='';
+var cards=document.getElementById('cards');
+items.forEach(function(it,i){
+  var c=document.createElement('article');c.className='card reveal';
+  c.innerHTML='<img loading="lazy" src="https://images.unsplash.com/'+it.img+'?w=800&q=80" alt="Style example — '+it.n+'"><div class="body"><button class="heart" aria-label="Add '+it.n+' to my message">\u2665</button><span class="tag">'+it.t+'</span><h3>'+it.n+'</h3><p>'+it.d+'</p></div>';
+  c.querySelector('.heart').onclick=function(){favs[it.n]=!favs[it.n];this.classList.toggle('on',!!favs[it.n]);update();};
+  cards.appendChild(c);
+});
+var sizesEl=document.getElementById('sizes');
+[8,10,12,14,16,18,20,22,24].forEach(function(s){
+  var b=document.createElement('button');b.type='button';b.textContent=s;
+  b.onclick=function(){size=(size===s?'':s);[].forEach.call(sizesEl.children,function(x){x.classList.toggle('on',+x.textContent===size);});update();};
+  sizesEl.appendChild(b);
+});
+function msg(){
+  var name=document.getElementById('name').value.trim();
+  var want=document.getElementById('want').value.trim();
+  var fav=Object.keys(favs).filter(function(k){return favs[k];});
+  var lines=['Hello Margo\u2019s Boutique!'+(name?' I\u2019m '+name+'.':'')];
+  if(fav.length)lines.push('I\u2019m interested in: '+fav.join(', ')+'.');
+  if(size)lines.push('My size is '+size+'.');
+  if(want)lines.push(want);
+  lines.push('Could you please let me know what you have and the price, with postage? Thank you!');
+  return lines.join('\n');
+}
+function update(){
+  var m=msg();
+  document.getElementById('preview').textContent=m;
+  document.getElementById('sendEmail').href='mailto:margos8_9@bigpond.com?subject='+encodeURIComponent('Enquiry — Margo\u2019s Boutique')+'&body='+encodeURIComponent(m);
+}
+document.getElementById('name').addEventListener('input',update);
+document.getElementById('want').addEventListener('input',update);
+document.getElementById('copyBtn').onclick=function(){
+  var m=msg();
+  if(navigator.clipboard)navigator.clipboard.writeText(m);
+  document.getElementById('copied').textContent='Copied — paste it into Facebook Messenger or an email.';
+};
+update();
+var today=new Date().getDay();
+document.querySelectorAll('#hours tr').forEach(function(r){if(+r.dataset.d===today)r.classList.add('today');});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});},1600);
+</script>
+<script data-goatcounter="https://ratanportal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
