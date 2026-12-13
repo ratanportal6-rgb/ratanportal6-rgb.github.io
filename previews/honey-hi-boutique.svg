@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="600" height="800" fill="#f7efe4"/>
+<rect x="600" width="600" height="800" fill="#161212"/>
+<rect width="1200" height="46" fill="#161212"/>
+<text x="600" y="30" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="16" letter-spacing="3" fill="#f7efe4">422 BANK ST · CENTRETOWN OTTAWA · CLOSED TUESDAYS</text>
+<text x="70" y="150" font-family="Helvetica,Arial,sans-serif" font-size="15" letter-spacing="5" fill="#c96f5e">CURATED PRELOVED · EST. 2021</text>
+<text x="66" y="280" font-family="Georgia,serif" font-style="italic" font-size="96" fill="#161212">good girl</text>
+<text x="70" y="350" font-family="Georgia,serif" font-style="italic" font-size="54" fill="#161212">meets</text>
+<text x="70" y="440" font-family="Georgia,serif" font-size="25" fill="#4c4038">Polished, pretty, put-together —</text>
+<text x="70" y="478" font-family="Georgia,serif" font-size="25" fill="#4c4038">preloved brands, hand-picked.</text>
+<text x="664" y="150" font-family="Helvetica,Arial,sans-serif" font-size="15" letter-spacing="5" fill="#e5447c">VINTAGE · Y2K · REWORKED</text>
+<text x="660" y="280" font-family="Helvetica,Arial,sans-serif" font-weight="900" font-style="italic" font-size="104" fill="#f7efe4">BAD</text>
+<text x="660" y="392" font-family="Helvetica,Arial,sans-serif" font-weight="900" font-style="italic" font-size="104" fill="#e5447c">GIRL</text>
+<text x="664" y="462" font-family="Helvetica,Arial,sans-serif" font-size="23" fill="#d8cdc2">One-of-one reworks by Suzanne.</text>
+<g transform="rotate(-3 600 560)">
+<rect x="452" y="420" width="296" height="300" fill="#ffffff"/>
+<rect x="466" y="434" width="268" height="228" fill="#e5447c"/>
+<rect x="466" y="434" width="268" height="228" fill="#f6c9d8" opacity="0.45"/>
+<text x="600" y="566" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="44" fill="#161212">Honey Hi</text>
+<text x="600" y="698" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#161212">baddies shop second-hand</text>
+</g>
+<rect y="742" width="1200" height="58" fill="#e5447c"/>
+<text x="600" y="780" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="900" font-style="italic" font-size="24" letter-spacing="2" fill="#ffffff">WE'RE NOT THRIFT · WE'RE AN ATTITUDE</text>
+</svg>
