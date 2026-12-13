@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#faf5ec"/>
+<rect width="1200" height="46" fill="#2e2620"/>
+<text x="600" y="30" text-anchor="middle" font-family="Georgia,serif" font-size="17" letter-spacing="3" fill="#faf5ec">IN STORE OR VIA MESSENGER · POSTAGE ANYWHERE IN THE UK</text>
+<text x="600" y="118" text-anchor="middle" font-family="Georgia,serif" font-size="52" font-weight="bold" fill="#2e2620">Bell<tspan fill="#b85c38">issimo</tspan></text>
+<text x="600" y="146" text-anchor="middle" font-family="Georgia,serif" font-size="15" letter-spacing="8" fill="#7d8b6a">BOUTIQUE · SLEAFORD</text>
+<line x1="80" y1="172" x2="1120" y2="172" stroke="#e2d5bf" stroke-width="2"/>
+<text x="80" y="248" font-family="Georgia,serif" font-size="19" letter-spacing="5" fill="#b85c38">ITALIAN STYLE · SIZE INCLUSIVE</text>
+<text x="78" y="330" font-family="Georgia,serif" font-size="72" fill="#2e2620">Beautiful clothes,</text>
+<text x="78" y="412" font-family="Georgia,serif" font-size="72" font-style="italic" fill="#b85c38">for every body.</text>
+<text x="80" y="470" font-family="Georgia,serif" font-size="23" fill="#5a4c3e">Italian style fashion on Sleaford's Market Place —</text>
+<text x="80" y="504" font-family="Georgia,serif" font-size="23" fill="#5a4c3e">in store, live shopping, or posted UK-wide.</text>
+<rect x="80" y="544" width="230" height="56" rx="28" fill="#b85c38"/>
+<text x="195" y="580" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#ffffff">Browse the rail</text>
+<rect x="330" y="544" width="250" height="56" rx="28" fill="none" stroke="#2e2620" stroke-width="2"/>
+<text x="455" y="580" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#2e2620">Order by message</text>
+<text x="80" y="680" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#b85c38">4.8★</text>
+<text x="80" y="712" font-family="Georgia,serif" font-size="19" fill="#5a4c3e">25 reviews</text>
+<text x="300" y="680" font-family="Georgia,serif" font-size="30" font-weight="bold" fill="#b85c38">Market Place</text>
+<text x="300" y="712" font-family="Georgia,serif" font-size="19" fill="#5a4c3e">Sleaford, Lincolnshire</text>
+<path d="M760 720 L760 330 Q760 200 930 200 Q1100 200 1100 330 L1100 720 Z" fill="#e8d9c0"/>
+<path d="M860 720 L905 470 L930 430 L955 470 L1000 720 Z" fill="#b85c38" opacity="0.85"/>
+<circle cx="930" cy="380" r="34" fill="#c9a24b"/>
+<rect x="790" y="640" width="280" height="52" rx="12" fill="#faf5ec"/>
+<text x="930" y="673" text-anchor="middle" font-family="Georgia,serif" font-size="19" fill="#2e2620">Live shopping · UK postage</text>
+</svg>

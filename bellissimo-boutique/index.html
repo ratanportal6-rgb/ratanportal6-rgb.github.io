@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bellissimo Boutique — Italian Style Fashion in Sleaford</title>
+<meta name="description" content="Bellissimo Boutique, 4 Market Place, Sleaford. Italian style, size-inclusive fashion and accessories. Shop in store or via Messenger — postage anywhere in the UK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#faf5ec;--cream:#f3ead9;--ink:#2e2620;--terra:#b85c38;--sage:#7d8b6a;--gold:#c9a24b;--line:#e2d5bf}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.announce{background:var(--ink);color:var(--ivory);text-align:center;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;padding:.55rem 1rem}
+.announce b{color:var(--gold);font-weight:600}
+header{position:sticky;top:0;z-index:50;background:rgba(250,245,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:1rem 1.25rem;gap:1rem}
+.nav nav{display:flex;gap:1.4rem;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase}
+.nav nav a{text-decoration:none}
+.nav nav a:hover{color:var(--terra)}
+.nav .right{justify-content:flex-end}
+.logo{text-align:center;text-decoration:none}
+.logo .name{font-family:"Playfair Display",serif;font-size:2rem;font-weight:700;line-height:1}
+.logo .name em{color:var(--terra)}
+.logo .sub{font-size:.68rem;letter-spacing:.42em;text-transform:uppercase;color:var(--sage)}
+.hero{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:0;padding:2.5rem 1.25rem 0}
+.hero-copy{padding:3rem 2.5rem 3rem 0;display:flex;flex-direction:column;justify-content:center}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:.75rem;color:var(--terra);font-weight:600}
+h1{font-family:"Playfair Display",serif;font-size:clamp(2.6rem,5.4vw,4.4rem);line-height:1.05;margin:.8rem 0 1.1rem}
+h1 em{color:var(--terra)}
+.hero-copy p{font-size:1.12rem;font-weight:300;max-width:34rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.btn{display:inline-block;padding:.85rem 1.7rem;border-radius:999px;text-decoration:none;font-weight:500;letter-spacing:.05em;transition:.25s}
+.btn-solid{background:var(--terra);color:#fff}
+.btn-solid:hover{background:#9d4c2c;transform:translateY(-2px)}
+.btn-line{border:1px solid var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.proof{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2.2rem;padding-top:1.4rem;border-top:1px solid var(--line);font-size:.92rem}
+.proof b{font-family:"Playfair Display",serif;font-size:1.25rem;color:var(--terra)}
+.hero-img{position:relative;overflow:hidden;border-radius:180px 180px 18px 18px;min-height:520px;background:linear-gradient(160deg,#e8d9c0,#c9b18c)}
+.hero-img img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;animation:kenburns 18s ease-in-out infinite alternate}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.09) translateY(-1.5%)}}
+.badge{position:absolute;left:1.1rem;bottom:1.1rem;background:rgba(250,245,236,.95);border-radius:14px;padding:.7rem 1rem;font-size:.9rem;box-shadow:0 10px 30px rgba(46,38,32,.18)}
+.badge b{color:var(--terra)}
+.marquee{margin-top:3rem;background:var(--sage);color:#fff;overflow:hidden;padding:.7rem 0}
+.marquee-track{display:flex;gap:3rem;white-space:nowrap;font-family:"Playfair Display",serif;font-style:italic;font-size:1.15rem;animation:scroll 26s linear infinite;width:max-content}
+@keyframes scroll{to{transform:translateX(-50%)}}
+section{max-width:1200px;margin:auto;padding:4.5rem 1.25rem 0}
+.sec-head{text-align:center;max-width:42rem;margin:0 auto 2.4rem}
+.sec-head h2{font-family:"Playfair Display",serif;font-size:clamp(2rem,4vw,2.9rem);margin:.5rem 0}
+.sec-head p{font-weight:300}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.tile{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;background:linear-gradient(160deg,#e8d9c0,#b9a37e);text-decoration:none}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.tile:hover img{transform:scale(1.07)}
+.tile span{position:absolute;left:0;right:0;bottom:0;padding:2.2rem 1rem 1rem;background:linear-gradient(transparent,rgba(46,38,32,.78));color:#fff;font-family:"Playfair Display",serif;font-size:1.35rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(46,38,32,.13)}
+.card .ph{aspect-ratio:4/5;overflow:hidden;background:linear-gradient(160deg,#efe3cd,#d8c49c);position:relative}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.card:hover .ph img{transform:scale(1.06)}
+.heart{position:absolute;top:.8rem;right:.8rem;width:40px;height:40px;border-radius:50%;border:none;background:rgba(250,245,236,.95);font-size:1.05rem;cursor:pointer;color:#b9a37e;transition:.2s}
+.heart.on{color:var(--terra);transform:scale(1.12)}
+.card .body{padding:1.1rem 1.2rem 1.3rem}
+.card h3{font-family:"Playfair Display",serif;font-size:1.25rem}
+.card p{font-size:.94rem;font-weight:300}
+.card .ask{margin-top:.7rem;font-size:.88rem;letter-spacing:.06em;text-transform:uppercase;color:var(--terra);font-weight:600;background:none;border:none;cursor:pointer;padding:0;font-family:inherit}
+.note{text-align:center;font-size:.88rem;color:#8a7a63;margin-top:1.2rem}
+.live{margin-top:4.5rem;background:var(--ink);color:var(--ivory);border-radius:26px;padding:3rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+.live h2{font-family:"Playfair Display",serif;font-size:clamp(2rem,4vw,2.8rem);margin:.5rem 0 1rem}
+.live h2 em{color:var(--gold)}
+.live p{font-weight:300}
+.steps{display:grid;gap:1rem}
+.step{background:rgba(250,245,236,.07);border:1px solid rgba(250,245,236,.16);border-radius:16px;padding:1.1rem 1.3rem;display:flex;gap:1rem;align-items:flex-start}
+.step b.num{font-family:"Playfair Display",serif;font-size:1.6rem;color:var(--gold);line-height:1}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.review{background:var(--cream);border-radius:18px;padding:1.8rem}
+.review .stars{color:var(--gold);letter-spacing:.2em}
+.review p{font-family:"Playfair Display",serif;font-style:italic;font-size:1.12rem;margin:.7rem 0}
+.review small{letter-spacing:.1em;text-transform:uppercase;font-size:.72rem;color:#8a7a63}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:.65rem 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:500}
+.order{background:#fff;border:1px solid var(--line);border-radius:20px;padding:2rem}
+.order h3{font-family:"Playfair Display",serif;font-size:1.6rem;margin-bottom:.4rem}
+.order label{display:block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;margin:1rem 0 .35rem;color:#8a7a63}
+.order select,.order input{width:100%;padding:.8rem 1rem;border:1px solid var(--line);border-radius:12px;font-family:inherit;font-size:1rem;background:var(--ivory)}
+.order .cta{margin-top:1.4rem}
+footer{margin-top:5rem;background:var(--cream);border-top:1px solid var(--line);padding:3rem 1.25rem 2rem;text-align:center}
+footer .name{font-family:"Playfair Display",serif;font-size:1.9rem}
+footer p{font-weight:300;font-size:.95rem}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+ .nav{grid-template-columns:1fr}.nav nav{display:none}.logo{order:-1}
+ .hero{grid-template-columns:1fr;padding-top:1rem}.hero-copy{padding:1.5rem 0}.hero-img{min-height:420px}
+ .tiles{grid-template-columns:repeat(2,1fr)}.grid,.reviews{grid-template-columns:1fr}
+ .live,.visit{grid-template-columns:1fr;padding:2rem 1.4rem}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="announce">In store or via Messenger · <b>Postage anywhere in the UK</b> · 4 Market Place, Sleaford</div>
+<header><div class="nav">
+<nav><a href="#shop">Shop</a><a href="#live">Live Shopping</a><a href="#visit">Visit</a></nav>
+<a class="logo" href="#"><div class="name">Bell<em>issimo</em></div><div class="sub">Boutique · Sleaford</div></a>
+<nav class="right"><a href="https://www.instagram.com/bellissimoboutiquesleaford" target="_blank" rel="noopener">Instagram</a><a href="tel:+441529413691">01529 413691</a></nav>
+</div></header>
+
+<div class="hero">
+<div class="hero-copy">
+<div class="eyebrow">Italian style · Size inclusive</div>
+<h1>Beautiful clothes, <em>for every body.</em></h1>
+<p>Welcome to Bellissimo Boutique on Sleaford's Market Place — Italian style fashion and accessories, chosen with pride in size inclusivity. Pop in and try things on with honest advice, or order by Messenger and we'll post anywhere in the UK.</p>
+<div class="cta"><a class="btn btn-solid" href="#shop">Browse the rail</a><a class="btn btn-line" href="#order">Order by message</a></div>
+<div class="proof">
+<div><b>4.8★</b><br>25 reviews</div>
+<div><b>Market Place</b><br>Sleaford, Lincolnshire</div>
+<div><b>UK postage</b><br>Order via Messenger</div>
+</div>
+</div>
+<div class="hero-img">
+<img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1000&q=80" alt="Style example — elegant women's fashion rail">
+<div class="badge">Style example photo · See Wendy's latest pieces on <a href="https://www.instagram.com/bellissimoboutiquesleaford" target="_blank" rel="noopener"><b>Instagram</b></a></div>
+</div>
+</div>
+
+<div class="marquee"><div class="marquee-track" id="mq"></div></div>
+
+<section id="shop">
+<div class="sec-head reveal"><div class="eyebrow">Shop by mood</div><h2>Start with a favourite</h2><p>Dresses that do the talking, tops that go with everything, and the bags and shoes to finish the outfit.</p></div>
+<div class="tiles">
+<a class="tile reveal" href="#pieces"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=700&q=80" alt="Style example — dresses"><span>Dresses</span></a>
+<a class="tile reveal" href="#pieces"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700&q=80" alt="Style example — tops"><span>Tops</span></a>
+<a class="tile reveal" href="#pieces"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=700&q=80" alt="Style example — bags"><span>Bags</span></a>
+<a class="tile reveal" href="#pieces"><img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=700&q=80" alt="Style example — shoes"><span>Shoes</span></a>
+</div>
+</section>
+
+<section id="pieces">
+<div class="sec-head reveal"><div class="eyebrow">On the rail</div><h2>Pieces customers love</h2><p>Tap the heart to save a favourite, then message Wendy for price, sizes and postage — she replies personally.</p></div>
+<div class="grid" id="grid"></div>
+<p class="note">Photos are style examples. For Wendy's real, current stock, follow <a href="https://www.instagram.com/bellissimoboutiquesleaford" target="_blank" rel="noopener">@bellissimoboutiquesleaford</a>.</p>
+</section>
+
+<section><div class="live reveal" id="live">
+<div>
+<div class="eyebrow" style="color:var(--gold)">Live shopping</div>
+<h2>Can't get to Sleaford? <em>Shop the live.</em></h2>
+<p>Wendy shows new arrivals live and takes orders by Messenger, posting anywhere in the UK. It is the next best thing to browsing the Market Place rail — ask about fit, fabric and sizes as she goes.</p>
+<div class="cta"><a class="btn btn-solid" href="https://www.instagram.com/bellissimoboutiquesleaford" target="_blank" rel="noopener">Follow for live times</a></div>
+</div>
+<div class="steps">
+<div class="step"><b class="num">1</b><div><b>Watch &amp; spot</b><br>See a piece you love on the live or the feed.</div></div>
+<div class="step"><b class="num">2</b><div><b>Message Wendy</b><br>Send the piece name and your size by Messenger or email.</div></div>
+<div class="step"><b class="num">3</b><div><b>Posted to you</b><br>Pay and relax — postage anywhere in the UK.</div></div>
+</div>
+</div></section>
+
+<section>
+<div class="sec-head reveal"><div class="eyebrow">Kind words</div><h2>4.8★ from 25 reviews</h2></div>
+<div class="reviews">
+<div class="review reveal"><div class="stars">★★★★★</div><p>"The ladies are so lovely, very helpful &amp; you get such a lovely welcome."</p><small>Customer review</small></div>
+<div class="review reveal"><div class="stars">★★★★★</div><p>"The clothes are beautifully made and such good quality, and at great prices."</p><small>Customer review</small></div>
+<div class="review reveal"><div class="stars">★★★★★</div><p>"Beautiful shop with some amazing bags and clothes, just different from the normal high street stuff."</p><small>Customer review</small></div>
+</div>
+</section>
+
+<section id="visit"><div class="visit">
+<div class="reveal">
+<div class="eyebrow">Visit us</div>
+<h2 style="font-family:'Playfair Display',serif;font-size:2.4rem;margin:.5rem 0 1rem">4 Market Place, Sleaford</h2>
+<p style="font-weight:300;margin-bottom:1.4rem">Right on the Market Place in the heart of town. Come in, browse at your pace, and try pieces on with a friendly second opinion.</p>
+<table class="hours">
+<tr><td>Monday – Friday</td><td>10:00 – 17:00</td></tr>
+<tr><td>Saturday</td><td>10:00 – 16:00</td></tr>
+<tr><td>Sunday</td><td>Closed</td></tr>
+</table>
+<p style="margin-top:1.2rem"><a href="tel:+441529413691"><b>01529 413691</b></a> · <a href="mailto:bellissimosleaford@gmail.com">bellissimosleaford@gmail.com</a></p>
+</div>
+<div class="order reveal" id="order">
+<h3>Order by message</h3>
+<p style="font-weight:300">Tell Wendy what caught your eye — she'll confirm price, sizes and postage.</p>
+<label for="piece">Piece</label>
+<select id="piece"></select>
+<label for="size">Your size</label>
+<input id="size" placeholder="e.g. UK 16">
+<label for="name">Your name</label>
+<input id="name" placeholder="Your name">
+<div class="cta">
+<a class="btn btn-solid" id="mailBtn" href="#">Email Wendy</a>
+<a class="btn btn-line" href="tel:+441529413691">Call the shop</a>
+</div>
+</div>
+</div></section>
+
+<footer>
+<div class="name">Bell<em style="color:var(--terra)">issimo</em> Boutique</div>
+<p>Italian style fashion &amp; accessories · Size inclusive · 4 Market Place, Sleaford, Lincolnshire</p>
+<p><a href="https://www.instagram.com/bellissimoboutiquesleaford" target="_blank" rel="noopener">Instagram</a> · <a href="tel:+441529413691">01529 413691</a> · <a href="mailto:bellissimosleaford@gmail.com">Email</a></p>
+</footer>
+
+<script>
+var words=["Bellissimo","Size inclusive","Italian style","Sleaford Market Place","Postage UK-wide","Live shopping"];
+var mq=document.getElementById('mq'),html='';
+for(var r=0;r<2;r++)words.forEach(function(w){html+='<span>'+w+' ✦</span>'});
+mq.innerHTML=html;
+var pieces=[
+["Aster Floral Midi Dress","A flowing floral midi — the kind of dress that gets compliments all day.","https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=700&q=80"],
+["Candice Geometric Top","Bold geometric print, easy to dress up or down.","https://images.unsplash.com/photo-1509631179647-0177331693ae?w=700&q=80"],
+["Autumn Dynasty Dress","Rich seasonal tones with a flattering, forgiving fit.","https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=700&q=80"],
+["A True Beauty Dress","Named for how it makes you feel — comfortable and confident.","https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=700&q=80"],
+["Hello Beautiful Dress","Say hello to your new favourite for lunches and occasions.","https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=700&q=80"],
+["Nice Touch Dress","A gentle, elegant piece with lovely finishing details.","https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=700&q=80"]
+];
+var grid=document.getElementById('grid'),sel=document.getElementById('piece');
+pieces.forEach(function(p,i){
+ var d=document.createElement('div');d.className='card reveal';
+ d.innerHTML='<div class="ph"><img loading="lazy" src="'+p[2]+'" alt="Style example — '+p[0]+'"><button class="heart" aria-label="Save '+p[0]+' as favourite">♥</button></div><div class="body"><h3>'+p[0]+'</h3><p>'+p[1]+'</p><button class="ask">Ask price &amp; sizes →</button></div>';
+ d.querySelector('.heart').onclick=function(){this.classList.toggle('on')};
+ d.querySelector('.ask').onclick=function(){sel.value=p[0];document.getElementById('order').scrollIntoView({behavior:'smooth'});updateMail()};
+ grid.appendChild(d);
+ var o=document.createElement('option');o.textContent=p[0];sel.appendChild(o);
+});
+["A bag I saw","Shoes / trainers","Something from the live","Not sure — advise me"].forEach(function(t){var o=document.createElement('option');o.textContent=t;sel.appendChild(o)});
+function updateMail(){
+ var piece=sel.value,size=document.getElementById('size').value,name=document.getElementById('name').value;
+ var body="Hi Wendy,\n\nI saw the "+piece+" and would love to know the price and available sizes"+(size?" (I'm usually a "+size+")":"")+". Could you also let me know about UK postage?\n\nThank you"+(name?",\n"+name:"")+"";
+ document.getElementById('mailBtn').href="mailto:bellissimosleaford@gmail.com?subject="+encodeURIComponent("Enquiry: "+piece)+"&body="+encodeURIComponent(body);
+}
+['piece','size','name'].forEach(function(id){document.getElementById(id).addEventListener('input',updateMail)});
+updateMail();
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})},2500);
+</script>
+</body>
+</html>
