@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sharon's of Hyde Park — The boutique where you'll LOVE YOUR LOOK | London, Ontario</title>
+<meta name="description" content="Sharon's of Hyde Park, London Ontario — a women's boutique since 2002. Dresses, kimonos, FDJ jeans, blouses, blazers, accessories & jewellery, trunk shows. New owner Jodie Marshall, July 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,800;1,6..96,400;1,6..96,600&family=Public+Sans:wght@300;400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f1e6; --paper2:#efe4d2; --ink:#2b1d24; --plum:#5c2438; --plum2:#7a3350;
+  --gold:#b98a3e; --gold2:#d9b26a; --sage:#7d8471; --line:rgba(92,36,56,.28);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:'Public Sans',sans-serif;font-weight:300;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.serif{font-family:'Bodoni Moda',serif;font-weight:600;line-height:1.12}
+.script{font-family:'Pinyon Script',cursive;font-weight:400}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.eyebrow{letter-spacing:.34em;text-transform:uppercase;font-size:11px;font-weight:600;color:var(--gold)}
+.btn{display:inline-block;padding:14px 30px;border:1px solid var(--plum);font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;transition:.35s;background:transparent;cursor:pointer;font-family:'Public Sans',sans-serif}
+.btn.solid{background:var(--plum);color:var(--paper)}
+.btn.solid:hover{background:var(--plum2);transform:translateY(-2px)}
+.btn.ghost:hover{background:var(--plum);color:var(--paper)}
+/* stitch frame */
+.stitch{position:relative;border:1px solid var(--line)}
+.stitch::after{content:"";position:absolute;inset:8px;border:1.5px dashed rgba(185,138,62,.65);pointer-events:none}
+/* top bar + masthead */
+.topbar{background:var(--plum);color:#f3e3d3;text-align:center;font-size:11px;letter-spacing:.3em;text-transform:uppercase;padding:9px 16px}
+.masthead{text-align:center;padding:38px 20px 8px;position:relative}
+.masthead .est{font-size:11px;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.masthead h1{font-size:clamp(44px,8vw,86px);font-weight:800;color:var(--plum);margin:6px 0 0}
+.masthead h1 em{font-style:italic;font-weight:400;color:var(--gold)}
+.masthead .sub{letter-spacing:.5em;text-transform:uppercase;font-size:12px;margin-top:8px;color:var(--ink)}
+nav.main{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;padding:20px 16px 22px;border-bottom:1px solid var(--line);margin:0 auto;max-width:1180px}
+nav.main a{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;position:relative;padding-bottom:4px}
+nav.main a::after{content:"";position:absolute;left:0;bottom:0;height:1.5px;width:0;background:var(--gold);transition:width .35s}
+nav.main a:hover::after{width:100%}
+/* hero */
+.hero{padding:54px 0 70px}
+.hero-frame{display:grid;grid-template-columns:1.05fr .95fr;gap:0;background:#fdfaf3;padding:14px}
+.hero-copy{padding:56px 52px;display:flex;flex-direction:column;justify-content:center}
+.hero-copy h2{font-size:clamp(38px,5.4vw,64px);color:var(--plum);margin:16px 0 18px}
+.hero-copy h2 em{font-style:italic;color:var(--gold);font-weight:400}
+.hero-copy p{font-size:17px;max-width:46ch}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.hero-photo{position:relative;min-height:520px;overflow:hidden}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:slowzoom 18s ease-in-out infinite alternate}
+@keyframes slowzoom{from{transform:scale(1)}to{transform:scale(1.09)}}
+.seal{position:absolute;right:22px;bottom:22px;width:118px;height:118px;border-radius:50%;background:var(--plum);color:#f3e3d3;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1.5px dashed var(--gold2);outline:6px solid rgba(92,36,56,.25);animation:sealspin 26s linear infinite}
+.seal b{font-family:'Bodoni Moda',serif;font-size:24px;line-height:1}
+.seal span{font-size:9px;letter-spacing:.26em;text-transform:uppercase;margin-top:4px;padding:0 12px}
+@keyframes sealspin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+.proof{display:flex;gap:0;flex-wrap:wrap;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:54px}
+.proof div{flex:1 1 200px;text-align:center;padding:22px 12px}
+.proof div+div{border-left:1px dashed var(--line)}
+.proof b{font-family:'Bodoni Moda',serif;font-size:30px;color:var(--plum);display:block}
+.proof span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#6d5a62}
+/* sections */
+section{padding:84px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 52px}
+.sec-head h2{font-size:clamp(32px,4.6vw,50px);color:var(--plum);margin:14px 0 12px}
+.sec-head h2 em{font-style:italic;color:var(--gold);font-weight:400}
+/* timeline */
+.timeline{background:var(--plum);color:#f3e3d3}
+.timeline .sec-head h2{color:#f7ead9}.timeline .sec-head h2 em{color:var(--gold2)}
+.tl{position:relative;max-width:860px;margin:0 auto;padding-left:8px}
+.tl::before{content:"";position:absolute;left:119px;top:6px;bottom:6px;width:0;border-left:2px dashed rgba(217,178,106,.55)}
+.tl-item{display:grid;grid-template-columns:96px 48px 1fr;gap:0;align-items:start;padding:26px 0;position:relative}
+.tl-year{font-family:'Bodoni Moda',serif;font-size:26px;color:var(--gold2);text-align:right;padding-right:6px}
+.tl-dot{width:15px;height:15px;border-radius:50%;background:var(--gold);border:3px solid var(--plum);outline:1.5px dashed var(--gold2);margin:8px auto 0;z-index:1}
+.tl-item h3{font-size:24px;color:#f7ead9;margin-bottom:6px}
+.tl-item p{color:#e6d3c4;max-width:58ch}
+/* letter */
+.letter-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.letter-photo{position:relative}
+.letter-photo img{height:560px;width:100%;object-fit:cover}
+.letter-photo figcaption{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8a737d;margin-top:10px;text-align:center}
+.letter-card{background:#fdfaf3;padding:52px 50px;transform-origin:top center}
+.letter-card .script{font-size:44px;color:var(--plum);line-height:1.1}
+.letter-card p{margin-top:18px;font-size:16.5px}
+.letter-card .sign{margin-top:26px}
+.letter-card .sign .script{font-size:38px;color:var(--gold)}
+.letter-card .sign small{display:block;letter-spacing:.26em;text-transform:uppercase;font-size:11px;margin-top:2px}
+/* ledger */
+.ledger{border-top:1px solid var(--line)}
+.led-row{display:grid;grid-template-columns:110px 1fr auto;gap:28px;align-items:center;padding:22px 14px;border-bottom:1px solid var(--line);transition:background .3s,padding-left .3s;cursor:pointer}
+.led-row:hover{background:#fdfaf3;padding-left:26px}
+.led-row img{width:110px;height:110px;object-fit:cover}
+.led-row h3{font-size:28px;color:var(--plum)}
+.led-row p{color:#5f4a53;max-width:62ch;margin-top:4px}
+.led-row .ask{font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--gold);white-space:nowrap;border:1px solid var(--gold);padding:11px 18px;transition:.3s;background:transparent;cursor:pointer;font-family:'Public Sans',sans-serif}
+.led-row:hover .ask{background:var(--gold);color:#fff}
+.led-note{text-align:center;margin-top:26px;color:#8a737d;font-size:14px}
+/* gallery */
+.gallery{background:var(--paper2)}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gal-grid figure{overflow:hidden;position:relative}
+.gal-grid img{height:340px;width:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.gal-grid figure:hover img{transform:scale(1.07)}
+.gal-grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 16px 12px;color:#fff;font-size:11px;letter-spacing:.22em;text-transform:uppercase;background:linear-gradient(transparent,rgba(43,29,36,.72))}
+.gal-links{text-align:center;margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+/* visit */
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.appt{background:#fdfaf3;padding:48px 46px}
+.appt h3{font-size:32px;color:var(--plum);margin-bottom:20px}
+.hours{width:100%;border-collapse:collapse;margin:8px 0 22px}
+.hours td{padding:9px 0;border-bottom:1px dashed var(--line);font-size:15.5px}
+.hours td:last-child{text-align:right;font-weight:500}
+.hours tr.closed td{color:#a08b94}
+.appt p{font-size:16px;margin-bottom:8px}
+.appt .btn{margin-top:14px;margin-right:10px}
+form.enquiry{background:var(--plum);color:#f3e3d3;padding:48px 46px}
+form.enquiry h3{font-size:32px;color:#f7ead9;margin-bottom:8px}
+form.enquiry p{color:#e6d3c4;margin-bottom:24px}
+form.enquiry label{display:block;font-size:11px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;margin:18px 0 8px;color:var(--gold2)}
+form.enquiry input,form.enquiry select,form.enquiry textarea{width:100%;padding:13px 15px;background:rgba(247,241,230,.08);border:1px solid rgba(217,178,106,.45);color:#f7ead9;font-family:'Public Sans',sans-serif;font-size:15px;border-radius:0}
+form.enquiry select option{color:#2b1d24}
+form.enquiry textarea{min-height:96px;resize:vertical}
+.enq-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.enq-btns .btn{border-color:var(--gold2);color:#f7ead9}
+.enq-btns .btn.solid{background:var(--gold);border-color:var(--gold);color:#2b1d24}
+.enq-btns .btn:hover{background:var(--gold2);color:#2b1d24}
+.copied{font-size:13px;color:var(--gold2);margin-top:12px;min-height:18px}
+footer{background:#241419;color:#cbb3a4;padding:56px 0 40px;text-align:center}
+footer .serif{font-size:34px;color:#f3e3d3}
+footer .script{font-size:34px;color:var(--gold2)}
+footer p{font-size:13.5px;margin-top:12px}
+footer .fine{font-size:11.5px;color:#8d7469;margin-top:26px;letter-spacing:.06em}
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:900px){
+  .hero-frame,.letter-grid,.visit-grid{grid-template-columns:1fr}
+  .hero-copy{padding:40px 28px}
+  .hero-photo{min-height:380px}
+  .gal-grid{grid-template-columns:repeat(2,1fr)}
+  .gal-grid img{height:250px}
+  .led-row{grid-template-columns:78px 1fr;gap:18px}
+  .led-row img{width:78px;height:78px}
+  .led-row .ask{grid-column:2;justify-self:start}
+  .tl::before{left:73px}
+  .tl-item{grid-template-columns:58px 32px 1fr}
+  .tl-year{font-size:19px}
+  .letter-card,.appt,form.enquiry{padding:36px 26px}
+  .letter-photo img{height:420px}
+  section{padding:60px 0}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">Hyde Park · London, Ontario · Since 2002</div>
+
+<header class="masthead">
+  <div class="est">Est. 2002 — Hyde Park</div>
+  <h1>Sharon's <em>of Hyde Park</em></h1>
+  <div class="sub">The boutique where you'll love your look</div>
+</header>
+<nav class="main">
+  <a href="#story">Our Story</a>
+  <a href="#letter">A New Chapter</a>
+  <a href="#collection">The Collection</a>
+  <a href="#gallery">Style Notes</a>
+  <a href="#visit">Visit Us</a>
+</nav>
+
+<div class="wrap hero">
+  <div class="hero-frame stitch">
+    <div class="hero-copy">
+      <div class="eyebrow">Women's clothing · Accessories · Trunk shows</div>
+      <h2>Twenty-four years of helping London <em>love the look.</em></h2>
+      <p>Since 2002, Sharon's of Hyde Park has been the neighbourhood boutique women return to — for dresses that feel right, FDJ jeans that fit beautifully, kimonos, blazers and the finishing touches that make an outfit yours.</p>
+      <div class="hero-ctas">
+        <a class="btn solid" href="#collection">Browse the collection</a>
+        <a class="btn ghost" href="#visit">Plan your visit</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1100&q=80" alt="Style example — a rail of elegant dresses">
+      <div class="seal"><b>2002</b><span>Hyde Park · London ON</span></div>
+    </div>
+  </div>
+  <div class="proof">
+    <div><b>Since 2002</b><span>Founded by Sharon Lamb</span></div>
+    <div><b>5.0 ★</b><span>Customer rating</span></div>
+    <div><b>Platinum</b><span>CommunityVotes — Best Women's Clothing</span></div>
+    <div><b>July 2026</b><span>New owner, Jodie Marshall</span></div>
+  </div>
+</div>
+
+<section class="timeline" id="story">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">Our story</div>
+      <h2>Stitched into Hyde Park <em>since 2002</em></h2>
+    </div>
+    <div class="tl">
+      <div class="tl-item rv"><div class="tl-year">2002</div><div class="tl-dot"></div>
+        <div><h3>Sharon Lamb opens the doors</h3><p>Sharon founded the boutique in Hyde Park with a simple promise — personal service, honest advice, and clothes that help every woman love her look.</p></div></div>
+      <div class="tl-item rv"><div class="tl-year">Years</div><div class="tl-dot"></div>
+        <div><h3>A neighbourhood favourite</h3><p>Generations of London women made Sharon's their first stop — recognised with CommunityVotes Platinum for Best Women's Clothing and Accessories.</p></div></div>
+      <div class="tl-item rv"><div class="tl-year">2026</div><div class="tl-dot"></div>
+        <div><h3>A new chapter begins</h3><p>On 1 July 2026, Jodie Marshall became the new owner — continuing the boutique where you'll LOVE YOUR LOOK, with the same warm welcome and fresh eyes on the rails.</p></div></div>
+      <div class="tl-item rv"><div class="tl-year">Today</div><div class="tl-dot"></div>
+        <div><h3>Same heart, new energy</h3><p>Dresses, kimonos, FDJ jeans, blouses, blazers, accessories &amp; jewellery — plus trunk shows through the season. Come and see what's new.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="letter">
+  <div class="wrap letter-grid">
+    <figure class="letter-photo rv">
+      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900&q=80" alt="Style example — elegant boutique styling">
+      <figcaption>Style example — see our latest pieces on Instagram &amp; Facebook</figcaption>
+    </figure>
+    <div class="letter-card stitch rv">
+      <div class="script">A note from the new owner</div>
+      <p>When a boutique has been loved for over two decades, you don't change its heart — you look after it. That's exactly the spirit Jodie Marshall brings to Sharon's of Hyde Park since taking over in July 2026.</p>
+      <p>The rails still hold the pieces you come back for — the dresses, the FDJ jeans, the blazers that finish everything — with new arrivals and trunk shows to look forward to each season.</p>
+      <p>Whether you've shopped with us for years or you're finding us for the first time: come in, take your time, and let us help you love your look.</p>
+      <div class="sign"><span class="script">Jodie Marshall</span><small>Owner, since July 2026</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="collection" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">The collection</div>
+      <h2>On the rails <em>this season</em></h2>
+      <p>Tap any line to ask us about sizes, colours or what's just arrived — we'll reply personally.</p>
+    </div>
+    <div class="ledger">
+      <div class="led-row rv" data-ask="Dresses"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&q=80" alt="Style example — dresses" onerror="this.src='https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=400&q=80'"><div><h3>Dresses</h3><p>For occasions and every day — the pieces our customers plan their calendars around.</p></div><button class="ask" type="button">Ask us</button></div>
+      <div class="led-row rv" data-ask="Kimonos"><img src="https://images.unsplash.com/photo-1495385794356-15371f348c31?w=400&q=80" alt="Style example — kimono layering"><div><h3>Kimonos</h3><p>The layer that finishes everything — over dresses, denim and everything between.</p></div><button class="ask" type="button">Ask us</button></div>
+      <div class="led-row rv" data-ask="FDJ jeans"><img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=400&q=80" alt="Style example — denim" onerror="this.src='https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&q=80'"><div><h3>FDJ Jeans</h3><p>French Dressing jeans, loved for a fit that feels made for you. Come try your size in store.</p></div><button class="ask" type="button">Ask us</button></div>
+      <div class="led-row rv" data-ask="Blouses & blazers"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=400&q=80" alt="Style example — blouses and blazers"><div><h3>Blouses &amp; Blazers</h3><p>Polished layers for work, weekends and everything on your calendar.</p></div><button class="ask" type="button">Ask us</button></div>
+      <div class="led-row rv" data-ask="Accessories & jewellery"><img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=400&q=80" alt="Style example — jewellery" onerror="this.src='https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=400&q=80'"><div><h3>Accessories &amp; Jewellery</h3><p>The finishing touches — and the gifts that always land well.</p></div><button class="ask" type="button">Ask us</button></div>
+      <div class="led-row rv" data-ask="Trunk shows"><img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=400&q=80" alt="Style example — boutique event" onerror="this.src='https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&q=80'"><div><h3>Trunk Shows</h3><p>Seasonal trunk shows bring whole collections to Hyde Park — ask us what's coming next.</p></div><button class="ask" type="button">Ask us</button></div>
+    </div>
+    <p class="led-note">Prices and availability change with the season — message us and we'll happily check the rail for you.</p>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">Style notes</div>
+      <h2>The Sharon's <em>feeling</em></h2>
+      <p>Photos below are style examples. For our real latest arrivals, follow along on Instagram and Facebook.</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="rv"><img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=700&q=80" alt="Style example — boutique rail"><figcaption>Style example</figcaption></figure>
+      <figure class="rv"><img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=700&q=80" alt="Style example — styled look"><figcaption>Style example</figcaption></figure>
+      <figure class="rv"><img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=700&q=80" alt="Style example — occasion dressing"><figcaption>Style example</figcaption></figure>
+      <figure class="rv"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=700&q=80" alt="Style example — everyday elegance"><figcaption>Style example</figcaption></figure>
+    </div>
+    <div class="gal-links">
+      <a class="btn solid" href="https://www.instagram.com/sharons.of.hydepark/" target="_blank" rel="noopener">Instagram @sharons.of.hydepark</a>
+      <a class="btn ghost" href="https://www.facebook.com/sharonsofhydepark/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div class="eyebrow">Visit us</div>
+      <h2>Come and <em>love your look</em></h2>
+    </div>
+    <div class="visit-grid">
+      <div class="appt stitch rv">
+        <h3>Sharon's of Hyde Park</h3>
+        <p>1471 Fanshawe Park Rd W<br>London, ON N6H 5L3</p>
+        <p><a href="tel:+15194736763">+1 519-473-6763</a></p>
+        <table class="hours">
+          <tr><td>Tuesday – Friday</td><td>10:00 am – 5:00 pm</td></tr>
+          <tr><td>Saturday</td><td>10:00 am – 4:00 pm</td></tr>
+          <tr class="closed"><td>Sunday &amp; Monday</td><td>Closed</td></tr>
+        </table>
+        <a class="btn solid" href="https://www.google.com/maps/search/?api=1&amp;query=Sharon%27s+of+Hyde+Park+1471+Fanshawe+Park+Rd+W+London+ON" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn ghost" href="tel:+15194736763">Call the boutique</a>
+      </div>
+      <form class="enquiry rv" id="enquiryForm">
+        <h3>Ask us anything</h3>
+        <p>Looking for a size, a trunk-show date, or a gift? Write it here — we'll turn it into a message you can send us on Instagram or Facebook.</p>
+        <label for="fName">Your name</label>
+        <input id="fName" type="text" placeholder="e.g. Mary" autocomplete="name">
+        <label for="fTopic">I'm asking about</label>
+        <select id="fTopic">
+          <option>Dresses</option><option>Kimonos</option><option>FDJ jeans</option>
+          <option>Blouses &amp; blazers</option><option>Accessories &amp; jewellery</option>
+          <option>Trunk shows</option><option>Something else</option>
+        </select>
+        <label for="fMsg">Your message</label>
+        <textarea id="fMsg" placeholder="Hi! Do you have…"></textarea>
+        <div class="enq-btns">
+          <button class="btn solid" type="button" id="copyBtn">Copy message</button>
+          <a class="btn" href="https://www.instagram.com/sharons.of.hydepark/" target="_blank" rel="noopener">Open Instagram</a>
+          <a class="btn" href="https://www.facebook.com/sharonsofhydepark/" target="_blank" rel="noopener">Open Facebook</a>
+        </div>
+        <div class="copied" id="copiedNote" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="serif">Sharon's of Hyde Park</div>
+    <div class="script">love your look</div>
+    <p>1471 Fanshawe Park Rd W, London, ON · Tue–Fri 10–5 · Sat 10–4 · +1 519-473-6763</p>
+    <p class="fine">Concept demo prepared for Sharon's of Hyde Park. Photos shown are style examples; follow @sharons.of.hydepark for real arrivals.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+    els.forEach(function(el){io.observe(el);});
+    setTimeout(function(){els.forEach(function(el){el.classList.add('in');});},3500);
+  }else{els.forEach(function(el){el.classList.add('in');});}
+
+  var topic=document.getElementById('fTopic');
+  document.querySelectorAll('.led-row').forEach(function(row){
+    row.addEventListener('click',function(){
+      var t=row.getAttribute('data-ask');
+      for(var i=0;i<topic.options.length;i++){if(topic.options[i].text===t){topic.selectedIndex=i;break;}}
+      document.getElementById('visit').scrollIntoView({behavior:'smooth'});
+      setTimeout(function(){document.getElementById('fMsg').focus({preventScroll:true});},700);
+    });
+  });
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var name=document.getElementById('fName').value.trim();
+    var msg=document.getElementById('fMsg').value.trim();
+    var text='Hi Sharon\'s of Hyde Park! '+(name?'I\'m '+name+'. ':'')+'I\'m asking about '+topic.value+'. '+(msg||'Could you tell me what you have in store right now?');
+    var note=document.getElementById('copiedNote');
+    function done(){note.textContent='Copied — now paste it into our Instagram or Facebook messages.';}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done,function(){note.textContent=text;});
+    }else{note.textContent=text;}
+  });
+})();
+</script>
+</body>
+</html>
