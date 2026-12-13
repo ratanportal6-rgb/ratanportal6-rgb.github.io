@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Melashion Boutique Gauting — Italian Fashion & Live Shopping</title>
+<meta name="description" content="Melashion Boutique in Gauting — Italian Fashion, curated by Meli. Timeless. Elegant. Unique. Live Shopping, Bekleidung, Accessoires, Mystery Box & Gutscheine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f7f2e9;--ink:#191713;--olive:#6b7048;--gold:#b98a3e;--line:#e2d8c4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Archivo,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.6}
+h1,h2,h3{font-family:Prata,serif;font-weight:400}
+img{max-width:100%;display:block}
+a{color:inherit}
+.ticker{background:var(--ink);color:#f3e7cf;overflow:hidden;white-space:nowrap;padding:.45rem 0;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.ticker span{display:inline-block;padding-right:3rem;animation:tick 26s linear infinite}
+@keyframes tick{to{transform:translateX(-50%)}}
+header{display:flex;justify-content:space-between;align-items:center;padding:1rem 5vw;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(247,242,233,.94);z-index:9}
+.logo{font-family:Prata,serif;font-size:1.5rem;letter-spacing:.06em}
+.logo small{display:block;font-family:Archivo;font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;color:var(--olive)}
+nav a{margin-left:1.4rem;text-decoration:none;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:700px){nav{display:none}}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:78vh}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+.hero-text{padding:9vh 6vw;display:flex;flex-direction:column;justify-content:center}
+.live-badge{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:.3rem .9rem;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;width:max-content}
+.dot{width:9px;height:9px;border-radius:50%;background:#c0392b;animation:pulse 1.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(192,57,43,.5)}100%{box-shadow:0 0 0 12px rgba(192,57,43,0)}}
+.hero h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.08;margin:1.2rem 0}
+.hero h1 em{color:var(--olive)}
+.countdown{display:flex;gap:.8rem;margin:1.4rem 0}
+.countdown div{background:var(--ink);color:#f7f2e9;border-radius:10px;padding:.6rem .9rem;text-align:center;min-width:64px}
+.countdown b{font-size:1.4rem;display:block}
+.countdown small{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.btn{display:inline-block;background:var(--ink);color:#f7f2e9;padding:.9rem 1.8rem;border-radius:99px;text-decoration:none;letter-spacing:.06em;border:0;cursor:pointer;font:inherit}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.hero-img{position:relative;min-height:420px}
+.hero-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-img figcaption{position:absolute;bottom:1rem;left:1rem;background:rgba(25,23,19,.75);color:#fff;padding:.3rem .8rem;border-radius:99px;font-size:.72rem}
+section{padding:5rem 6vw}
+.sec-head{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:1rem;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.8rem)}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:.72rem;color:var(--olive)}
+.rail{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .35s}
+.card:hover{transform:translateY(-6px) rotate(-.4deg)}
+.card img{height:300px;width:100%;object-fit:cover}
+.card .body{padding:1.1rem}
+.art{font-size:.72rem;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
+.card button{margin-top:.7rem;background:var(--olive);color:#fff;border:0;border-radius:99px;padding:.55rem 1.2rem;cursor:pointer;font:inherit}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.4rem}
+.step{border-top:2px solid var(--gold);padding-top:1rem}
+.step b{font-family:Prata,serif;font-size:2rem;color:var(--gold)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem}
+.tile{border:1px solid var(--line);border-radius:16px;padding:1.6rem;background:#fff}
+.tile h3{margin-bottom:.4rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+form label{display:block;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin:.9rem 0 .3rem}
+form input,form textarea{width:100%;padding:.8rem;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+.hours td{padding:.35rem 1.4rem .35rem 0;border-bottom:1px dotted var(--line)}
+footer{background:var(--ink);color:#e9dfca;padding:3rem 6vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1.5rem}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ticker"><span>Live Shopping · Italian Fashion · Timeless · Elegant · Unique · Gauting · Mystery Box · Gutscheine ·&nbsp;</span><span>Live Shopping · Italian Fashion · Timeless · Elegant · Unique · Gauting · Mystery Box · Gutscheine ·&nbsp;</span></div>
+<header>
+  <div class="logo">MELASHION<small>Boutique · Gauting</small></div>
+  <nav><a href="#live">Live Shopping</a><a href="#kollektion">Kollektion</a><a href="#anmeldung">Anmeldung</a><a href="#besuch">Besuch</a></nav>
+</header>
+
+<div class="hero">
+  <div class="hero-text">
+    <span class="live-badge"><span class="dot"></span> Live Shopping mit Meli</span>
+    <h1>Italian Fashion,<br><em>curated by Meli.</em></h1>
+    <p>Timeless. Elegant. Unique. — Deine Boutique in Gauting bei München. Entdecke Fashion-Trends, besondere Einzelstücke und echte Highlights, gemeinsam im Live.</p>
+    <p style="margin-top:1rem" class="eyebrow">Nächstes Live · Donnerstag 19 Uhr</p>
+    <div class="countdown" id="cd"><div><b id="cd-d">–</b><small>Tage</small></div><div><b id="cd-h">–</b><small>Std.</small></div><div><b id="cd-m">–</b><small>Min.</small></div><div><b id="cd-s">–</b><small>Sek.</small></div></div>
+    <div><a class="btn" href="#anmeldung">Zum Live anmelden</a> <a class="btn alt" href="https://www.instagram.com/melashion.boutique/" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+  <figure class="hero-img">
+    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1000&q=80" alt="Stilbeispiel: Boutique Shopping">
+    <figcaption>Stilbeispiel — echte Stücke auf Instagram</figcaption>
+  </figure>
+</div>
+
+<section id="live">
+  <div class="sec-head"><div><p class="eyebrow">So einfach geht's</p><h2>Live Shopping in 3 Schritten</h2></div></div>
+  <div class="steps">
+    <div class="step reveal"><b>01</b><h3>Einmal anmelden</h3><p>Schick uns einmalig deine Angaben — danach kannst du bei jedem Live direkt losshoppen.</p></div>
+    <div class="step reveal"><b>02</b><h3>Im Live kommentieren</h3><p>Shopping wird zum Erlebnis: gemeinsam lachen, stöbern und Neues entdecken.</p></div>
+    <div class="step reveal"><b>03</b><h3>Lieblingsstück sichern</h3><p>Besondere Einzelstücke und Live-Angebote ergattern, bevor sie weg sind.</p></div>
+  </div>
+</section>
+
+<section id="kollektion" style="background:#fff">
+  <div class="sec-head"><div><p class="eyebrow">Aus dem Live</p><h2>Artikel der Woche</h2></div><p>Stilbeispiele — die echten Stücke zeigt Meli im Live &amp; auf <a href="https://www.instagram.com/melashion.boutique/" target="_blank" rel="noopener">Instagram</a>.</p></div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<section>
+  <div class="sec-head"><div><p class="eyebrow">Bei Melashion</p><h2>Mehr als Mode</h2></div></div>
+  <div class="tiles">
+    <div class="tile reveal"><h3>Bekleidung</h3><p>Italienische Mode, von Meli persönlich kuratiert.</p></div>
+    <div class="tile reveal"><h3>Accessoires</h3><p>Angesagte Accessoires zu jedem Look.</p></div>
+    <div class="tile reveal"><h3>Mystery Box</h3><p>Überraschung gefällig? Melis Mystery Box wartet.</p></div>
+    <div class="tile reveal"><h3>Gutscheine</h3><p>Freude verschenken — Gutscheine in der Boutique.</p></div>
+  </div>
+</section>
+
+<section id="anmeldung" style="background:#efe7d6">
+  <div class="split">
+    <div>
+      <p class="eyebrow">Anmeldung zum Live Shopping</p>
+      <h2 style="font-size:2.4rem;margin:.6rem 0">Einmal anmelden,<br>direkt losshoppen.</h2>
+      <p>Du möchtest bei unserem Live Shopping dabei sein? Füll einfach aus — die Nachricht wird fertig für WhatsApp erstellt. Oder schreib uns direkt: <a href="https://wa.me/4917662990872">WhatsApp +49 176 62990872</a> · <a href="mailto:meliklus@gmail.com">meliklus@gmail.com</a></p>
+    </div>
+    <form id="reg">
+      <label>Vor- &amp; Nachname</label><input id="f-name" required>
+      <label>YouTube- / Instagram-Name</label><input id="f-user">
+      <label>Vollständige Adresse</label><textarea id="f-addr" rows="2"></textarea>
+      <label>E-Mail-Adresse</label><input id="f-mail" type="email">
+      <p style="margin-top:1.2rem"><button class="btn" type="submit">Per WhatsApp anmelden</button></p>
+    </form>
+  </div>
+</section>
+
+<section id="besuch">
+  <div class="split">
+    <div>
+      <p class="eyebrow">Besuch uns</p>
+      <h2 style="font-size:2.4rem;margin:.6rem 0">Melashion Boutique</h2>
+      <p>Starnberger Str. 8<br>82131 Gauting</p>
+      <p style="margin-top:1rem">WhatsApp: <a href="https://wa.me/4917662990872">+49 176 62990872</a><br>E-Mail: <a href="mailto:meliklus@gmail.com">meliklus@gmail.com</a></p>
+    </div>
+    <table class="hours">
+      <tr><td>Dienstag</td><td>14:00 – 18:00</td></tr>
+      <tr><td>Mittwoch</td><td>14:00 – 18:00</td></tr>
+      <tr><td>Donnerstag</td><td>15:00 – 18:00 · Live 19:00</td></tr>
+      <tr><td>Freitag</td><td>10:00 – 18:00</td></tr>
+      <tr><td>Samstag</td><td>11:00 – 15:00</td></tr>
+    </table>
+  </div>
+</section>
+
+<footer>
+  <div><div class="logo">MELASHION</div><p>Italian Fashion Boutique · Gauting</p></div>
+  <div><p>Dein Melashion Boutique Team 🖤</p><p><a href="https://www.instagram.com/melashion.boutique/" target="_blank" rel="noopener">Instagram</a> · <a href="https://wa.me/4917662990872">WhatsApp</a></p></div>
+</footer>
+
+<script>
+const items=[
+["Artikel 01","Italienisches Kleid","https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&q=80"],
+["Artikel 02","Eleganter Look","https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&q=80"],
+["Artikel 03","Accessoires","https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&q=80"],
+["Artikel 04","Einzelstück","https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&q=80"],
+["Artikel 05","Mystery Box","https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600&q=80"],
+["Artikel 06","Lieblingsstück","https://images.unsplash.com/photo-1581044777550-4cfa60707c03?w=600&q=80"]];
+document.getElementById('rail').innerHTML=items.map(i=>`<article class="card reveal"><img src="${i[2]}" alt="Stilbeispiel ${i[1]}" loading="lazy"><div class="body"><p class="art">${i[0]} · Stilbeispiel</p><h3>${i[1]}</h3><button onclick="reserve('${i[0]}','${i[1]}')">Im Live sichern</button></div></article>`).join('');
+function reserve(a,n){const t=encodeURIComponent(`Hallo Meli! Ich interessiere mich für ${a} (${n}) aus dem Live Shopping. Ist das Stück noch da?`);window.open('https://wa.me/4917662990872?text='+t,'_blank')}
+document.getElementById('reg').addEventListener('submit',e=>{e.preventDefault();
+const t=encodeURIComponent(`Hallo Melashion Team! Anmeldung zum Live Shopping:\nName: ${f('f-name')}\nYouTube/Instagram: ${f('f-user')}\nAdresse: ${f('f-addr')}\nE-Mail: ${f('f-mail')}`);
+window.open('https://wa.me/4917662990872?text='+t,'_blank')});
+function f(id){return document.getElementById(id).value.trim()}
+function nextLive(){const n=new Date(),d=new Date(n);d.setHours(19,0,0,0);let add=(4-n.getDay()+7)%7;if(add===0&&n>d)add=7;d.setDate(n.getDate()+add);return d}
+function tickCd(){let diff=nextLive()-new Date();if(diff<0)diff=0;const s=Math.floor(diff/1000);
+cd('cd-d',Math.floor(s/86400));cd('cd-h',Math.floor(s%86400/3600));cd('cd-m',Math.floor(s%3600/60));cd('cd-s',s%60)}
+function cd(id,v){document.getElementById(id).textContent=String(v).padStart(2,'0')}
+tickCd();setInterval(tickCd,1000);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+setTimeout(()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')),2500);
+</script>
+<script data-goatcounter="https://ratanportal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
