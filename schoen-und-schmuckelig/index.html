@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>schön &amp; schmuckelig — Bunter handgemachter Schmuck aus Offenburg | Demo</title>
+<meta name="description" content="Demo-Website für schön & schmuckelig: neon Tube-Armbänder, Edelstein-Halsketten und Regenbogen-Schmuck von Luisa aus Offenburg.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<script data-goatcounter="https://ratanportal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--pink:#ff4f9a;--orange:#ff8a3d;--yellow:#ffc93d;--green:#37c978;--blue:#35b6e8;--purple:#8b5cf6;--ink:#2b2135;--cream:#fff7ec;--paper:#fffdf7}
+html{scroll-behavior:smooth}
+body{font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--cream);overflow-x:hidden}
+a{color:inherit}
+.strip{background:var(--ink);color:#fff;text-align:center;font-weight:800;font-size:.82rem;letter-spacing:.06em;padding:.55rem 1rem}
+.strip b{color:var(--yellow)}
+header{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem clamp(1rem,4vw,3rem);background:var(--paper);border-bottom:3px dashed #ffd9e8;position:relative}
+nav{display:flex;gap:1.2rem;font-weight:900;font-size:.92rem}
+nav a{text-decoration:none}
+nav a:hover{color:var(--pink)}
+.logo{text-align:center;text-decoration:none}
+.logo .script{font-family:Pacifico,cursive;font-size:clamp(1.5rem,4.5vw,2.3rem);line-height:1.1;background:linear-gradient(90deg,var(--pink),var(--orange),var(--green),var(--blue),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo small{display:block;letter-spacing:.35em;font-weight:900;font-size:.62rem;color:#8a7a96}
+.head-cta{background:var(--pink);color:#fff!important;padding:.6rem 1.1rem;border-radius:999px;text-decoration:none;font-weight:900;box-shadow:0 4px 0 #c92b72}
+@media(max-width:760px){nav{display:none}header{justify-content:center}.head-cta{position:absolute;right:1rem}}
+.hero{position:relative;text-align:center;padding:3.2rem 1.2rem 4.5rem;background:radial-gradient(circle at 15% 20%,#ffe3f0 0 90px,transparent 91px),radial-gradient(circle at 85% 15%,#dff6ff 0 110px,transparent 111px),radial-gradient(circle at 80% 85%,#fff3cf 0 90px,transparent 91px),var(--cream)}
+.avatar{width:104px;height:104px;border-radius:50%;border:5px solid #fff;box-shadow:0 8px 24px rgba(43,33,53,.18);object-fit:cover;animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(2deg)}}
+.hero h1{font-family:Pacifico,cursive;font-weight:400;font-size:clamp(2.4rem,8vw,4.6rem);line-height:1.15;margin:1rem auto .6rem;max-width:14ch}
+.hero h1 .r{color:var(--pink)}.hero h1 .o{color:var(--orange)}.hero h1 .g{color:var(--green)}.hero h1 .b{color:var(--blue)}
+.hero p{max-width:56ch;margin:0 auto 1.6rem;font-size:1.08rem;font-weight:700;color:#5c4d6b}
+.btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:.9rem 1.7rem;border-radius:999px;font-weight:900;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn-pink{background:var(--pink);color:#fff;box-shadow:0 5px 0 #c92b72}
+.btn-white{background:#fff;border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink)}
+.sticker{position:absolute;background:var(--yellow);border:3px solid var(--ink);border-radius:999px;padding:.45rem 1rem;font-weight:900;font-size:.85rem;box-shadow:3px 3px 0 var(--ink);animation:wob 2.6s ease-in-out infinite}
+.sticker.s1{left:6%;top:16%;transform:rotate(-8deg)}
+.sticker.s2{right:6%;top:22%;background:#b8f0d0;transform:rotate(7deg);animation-delay:.7s}
+.sticker.s3{right:11%;bottom:12%;background:#ffd9e8;transform:rotate(-5deg);animation-delay:1.3s}
+@keyframes wob{0%,100%{rotate:-2deg}50%{rotate:3deg}}
+@media(max-width:760px){.sticker{display:none}}
+.beads{display:flex;justify-content:center;gap:.55rem;padding:1.1rem 0;overflow:hidden}
+.beads i{width:20px;height:20px;border-radius:50%;flex:none;box-shadow:inset -4px -5px 0 rgba(0,0,0,.14),inset 4px 5px 0 rgba(255,255,255,.45);animation:drop 1.8s ease-in-out infinite}
+@keyframes drop{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+section{padding:3rem clamp(1rem,5vw,4rem);max-width:1180px;margin:0 auto}
+h2{font-family:Pacifico,cursive;font-weight:400;font-size:clamp(1.9rem,5vw,2.8rem);text-align:center;margin-bottom:.4rem}
+.sub{text-align:center;font-weight:700;color:#5c4d6b;max-width:58ch;margin:0 auto 2.2rem}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.2rem;text-align:center}
+.cat{text-decoration:none;font-weight:900}
+.cat .ring{width:132px;height:132px;margin:0 auto .7rem;border-radius:50%;display:grid;place-items:center;font-size:2.6rem;border:4px dashed #fff;box-shadow:0 10px 22px rgba(43,33,53,.15);transition:transform .25s}
+.cat:hover .ring{transform:rotate(14deg) scale(1.06)}
+.cat small{display:block;color:#8a7a96;font-weight:800}
+.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.4rem}
+.card{background:var(--paper);border:3px solid var(--ink);border-radius:22px;padding:1.2rem;box-shadow:6px 6px 0 #ffd9e8;position:relative;transition:transform .2s}
+.card:hover{transform:translateY(-6px) rotate(-.6deg)}
+.card .art{height:150px;border-radius:16px;display:grid;place-items:center;margin-bottom:1rem;position:relative;overflow:hidden}
+.ring-art{width:104px;height:104px;border-radius:50%;border:17px dotted var(--pink);animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.card h3{font-size:1.05rem;margin-bottom:.35rem}
+.card p{font-size:.92rem;font-weight:700;color:#5c4d6b;margin-bottom:.9rem}
+.tag{position:absolute;top:14px;right:-6px;background:var(--yellow);border:3px solid var(--ink);font-weight:900;padding:.3rem .8rem;border-radius:999px;transform:rotate(6deg)}
+.ship{font-size:.8rem;font-weight:900;color:var(--green)}
+.note{text-align:center;font-size:.85rem;font-weight:700;color:#8a7a96;margin-top:1.4rem}
+.story{background:var(--ink);color:#fff;border-radius:34px;padding:2.6rem clamp(1.4rem,5vw,3.4rem);display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+@media(max-width:760px){.story{grid-template-columns:1fr}}
+.story h2{text-align:left;color:var(--yellow)}
+.story p{font-weight:700;line-height:1.65;color:#e9e2f2;margin-bottom:1rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;text-align:center}
+.stat{background:rgba(255,255,255,.08);border:2px dashed rgba(255,255,255,.35);border-radius:18px;padding:1.1rem .4rem}
+.stat b{display:block;font-size:1.7rem;color:var(--yellow)}
+.stat span{font-size:.8rem;font-weight:800}
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.6rem}
+.post{background:#fff;border:3px solid var(--ink);border-radius:8px;padding:1.5rem;box-shadow:5px 5px 0 #d9f2ff;position:relative}
+.post:nth-child(odd){transform:rotate(-1.6deg)}.post:nth-child(even){transform:rotate(1.4deg)}
+.post .stamp{position:absolute;top:12px;right:12px;width:44px;height:54px;border:3px dashed var(--pink);border-radius:4px;display:grid;place-items:center;font-size:1.3rem;background:#fff0f6}
+.post .stars{color:var(--orange);letter-spacing:.2em;margin-bottom:.6rem}
+.post p{font-weight:700;line-height:1.55;margin-bottom:.8rem;max-width:85%}
+.post small{font-weight:900;color:#8a7a96}
+.order{background:linear-gradient(120deg,#ffe3f0,#fff3cf,#dff6ff);border:3px solid var(--ink);border-radius:34px;text-align:center;padding:2.8rem 1.4rem;box-shadow:8px 8px 0 var(--ink)}
+.order p{max-width:54ch;margin:0 auto 1.6rem;font-weight:700;color:#5c4d6b}
+form{max-width:520px;margin:0 auto;display:grid;gap:.8rem;text-align:left}
+label{font-weight:900;font-size:.9rem}
+select,input,textarea{width:100%;padding:.85rem 1rem;border:3px solid var(--ink);border-radius:14px;font:inherit;font-weight:700;background:#fff}
+button{border:none;cursor:pointer;font:inherit}
+footer{text-align:center;padding:2.6rem 1.2rem 3.4rem;font-weight:800;color:#8a7a96}
+footer .script{font-family:Pacifico,cursive;font-size:1.6rem;color:var(--pink)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="strip">Handgemacht in Offenburg · <b>640 Verkäufe</b> · 5,0 ★ aus 147 Bewertungen · kostenloser Versand im Etsy-Shop</div>
+<header>
+  <nav><a href="#kollektionen">Kollektionen</a><a href="#lieblinge">Lieblinge</a></nav>
+  <a class="logo" href="#"><span class="script">schön &amp; schmuckelig</span><small>OFFENBURG · HANDGEMACHT</small></a>
+  <nav><a href="#luisa">Über Luisa</a><a href="#stimmen">Stimmen</a></nav>
+  <a class="head-cta" href="#bestellen">Bestellen</a>
+</header>
+
+<div class="hero">
+  <span class="sticker s1">Neon &amp; Retro</span><span class="sticker s2">Edelsteine</span><span class="sticker s3">Regenbogen</span>
+  <img class="avatar" src="https://i.etsystatic.com/52460936/r/isla/cea898/71278507/isla_180x180.71278507_omz9l843.jpg" alt="schön &amp; schmuckelig Shop-Logo">
+  <h1><span class="r">Farbe</span> <span class="o">am</span> <span class="g">Handgelenk,</span> <span class="b">Glück</span> im Alltag</h1>
+  <p>Bunte Tube-Armbänder, Regenbogen-Halsketten und Edelstein-Schmuck von Luisa aus Offenburg — jedes Stück ein kleiner Farbtupfer, der gute Laune macht.</p>
+  <div class="btns"><a class="btn btn-pink" href="#lieblinge">Lieblinge entdecken</a><a class="btn btn-white" href="https://www.etsy.com/de/shop/SchoenSchmuckelig" target="_blank" rel="noopener">Zum Etsy-Shop</a></div>
+</div>
+
+<div class="beads" aria-hidden="true" id="beads"></div>
+
+<section id="kollektionen">
+  <h2>Drei Kollektionen, ein Regenbogen</h2>
+  <p class="sub">65 Stücke warten im Shop — von knalligem Neon bis zu ruhigen Edelsteinen.</p>
+  <div class="cats">
+    <a class="cat" href="#lieblinge"><span class="ring" style="background:#ffe3f0">🩷</span>Tube-Armbänder<small>42 Designs · ab 11,90 €</small></a>
+    <a class="cat" href="#lieblinge"><span class="ring" style="background:#fff3cf">☀️</span>Halsketten<small>12 Designs · ab 34,90 €</small></a>
+    <a class="cat" href="#lieblinge"><span class="ring" style="background:#dff6ff">🩵</span>Edelstein-Armbänder<small>Jade, Jaspis &amp; Co. · ab 19,90 €</small></a>
+  </div>
+</section>
+
+<section id="lieblinge">
+  <h2>Luisas Lieblinge</h2>
+  <p class="sub">Echte Stücke und Preise aus dem Etsy-Shop — die Bilder hier sind Stilbeispiele, die echten Fotos findest du im Shop.</p>
+  <div class="shelf">
+    <article class="card reveal"><span class="tag">11,90 €</span><div class="art" style="background:#ffe3f0"><div class="ring-art" style="border-color:#ff4f9a"></div></div><h3>Tube-Armband Neon Pink &amp; Orange</h3><p>6 bunte Acryl-Perlen auf elastischem Band — Retro-Armreif im 80s-Look, außen ca. 7,5 cm.</p><span class="ship">Kostenloser Versand</span></article>
+    <article class="card reveal"><span class="tag">ab 49,90 €</span><div class="art" style="background:#fff3cf"><div class="ring-art" style="border-color:#ff8a3d"></div></div><h3>Halskette Regenbogen &amp; Sonne</h3><p>Edelsteine und Jade in Regenbogenfarben mit goldenem Sonnen-Anhänger — das Schaufenster-Stück.</p><span class="ship">Kostenloser Versand</span></article>
+    <article class="card reveal"><span class="tag">29,90 €</span><div class="art" style="background:#dff6ff"><div class="ring-art" style="border-color:#35b6e8"></div></div><h3>Jade-Würfel Türkis &amp; Gelb</h3><p>Türkise Jadeperlen (8 mm), gelbe Glasperlen, Edelstahl-Verschluss mit Sternchen und Verlängerungskettchen.</p><span class="ship">Kostenloser Versand</span></article>
+    <article class="card reveal"><span class="tag">39,90 €</span><div class="art" style="background:#e9fbeF"><div class="ring-art" style="border-color:#37c978"></div></div><h3>Halskette Bergkristall &amp; Jade</h3><p>Ruhige Edelsteine für jeden Tag — jeder Stein ein Unikat, wie Luisa in ihren Beschreibungen schreibt.</p><span class="ship">Kostenloser Versand</span></article>
+    <article class="card reveal"><span class="tag">19,90 €</span><div class="art" style="background:#f0e8ff"><div class="ring-art" style="border-color:#8b5cf6"></div></div><h3>Tube-Armband Opal Statement</h3><p>Schillernde Opal-Perlen treffen auf Röhrenperlen — ein Highlight am Handgelenk.</p><span class="ship">Kostenloser Versand</span></article>
+    <article class="card reveal"><span class="tag">34,90 €</span><div class="art" style="background:#fff0e0"><div class="ring-art" style="border-color:#ffc93d"></div></div><h3>Halskette Sonnenstein &amp; Jaspis</h3><p>Sonnenstein, Dalmatiner Jaspis und eine Neon-Glasperle — warm, fröhlich, unverwechselbar.</p><span class="ship">Kostenloser Versand</span></article>
+  </div>
+  <p class="note">Stilbeispiel-Illustrationen statt Produktfotos — alle echten Stücke: <a href="https://www.etsy.com/de/shop/SchoenSchmuckelig" target="_blank" rel="noopener">etsy.com/de/shop/SchoenSchmuckelig</a></p>
+</section>
+
+<section id="luisa">
+  <div class="story reveal">
+    <div>
+      <h2>Hallo, ich bin Luisa</h2>
+      <p>Aus Offenburg in Baden-Württemberg schicke ich seit zweieinhalb Jahren bunte Schmuckstücke in die Welt — von neonfarbenen Tube-Armbändern bis zu Edelstein-Ketten mit Jade, Jaspis und Bergkristall.</p>
+      <p>Bei Edelsteinen gilt: Jeder Stein ist ein Naturprodukt und ein kleines Unikat. Und damit dein Schmuck lange Freude bereitet: vor Duschen, Schwimmen, Sport und Sauna einfach ablegen.</p>
+      <a class="btn btn-pink" href="https://www.etsy.com/de/shop/SchoenSchmuckelig" target="_blank" rel="noopener">Meinen Shop ansehen</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>640</b><span>Verkäufe</span></div>
+      <div class="stat"><b>5,0 ★</b><span>147 Bewertungen</span></div>
+      <div class="stat"><b>65</b><span>Stücke im Shop</span></div>
+      <div class="stat"><b>2,5</b><span>Jahre auf Etsy</span></div>
+      <div class="stat"><b>230</b><span>Bewunderer</span></div>
+      <div class="stat"><b>11,90 €</b><span>ab — Tube-Armband</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="stimmen">
+  <h2>Postkarten von Kundinnen</h2>
+  <p class="sub">Echte Bewertungen aus dem Etsy-Shop.</p>
+  <div class="posts">
+    <article class="post reveal"><span class="stamp">🩷</span><div class="stars">★★★★★</div><p>„Wunderschöne Armbänder! Zügiger und freundlicher Kontakt!“</p><small>Stephanie · 1. Dez. 2026</small></article>
+    <article class="post reveal"><span class="stamp">🧡</span><div class="stars">★★★★★</div><p>„Tolles Armband, super Kundenservice, gerne wieder.“</p><small>Birgit · 20. Nov. 2026</small></article>
+    <article class="post reveal"><span class="stamp">🩵</span><div class="stars">★★★★★</div><p>„Wunderschönes Highlight am Handgelenk! Tolles Geschenk!“</p><small>Stephanie · 9. Nov. 2026</small></article>
+  </div>
+</section>
+
+<section id="bestellen">
+  <div class="order reveal">
+    <h2>Dein Stück bestellen</h2>
+    <p>Wähle dein Lieblingsstück und schreib Luisa direkt eine Nachricht — oder bestelle ganz einfach über den Etsy-Shop.</p>
+    <form id="orderForm">
+      <label>Was darf es sein?
+        <select id="piece"><option>Tube-Armband Neon (11,90 €)</option><option>Halskette Regenbogen &amp; Sonne (ab 49,90 €)</option><option>Jade-Würfel Türkis &amp; Gelb (29,90 €)</option><option>Halskette Bergkristall &amp; Jade (39,90 €)</option><option>Etwas anderes aus dem Shop</option></select>
+      </label>
+      <label>Dein Name<input id="name" type="text" placeholder="z. B. Anna"></label>
+      <label>Nachricht<textarea id="msg" rows="3" placeholder="Hallo Luisa, ich hätte gern …"></textarea></label>
+      <button class="btn btn-pink" type="submit">Nachricht an Luisa schreiben</button>
+    </form>
+    <p class="note">Demo-Website — keine offizielle Seite von schön &amp; schmuckelig.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="script">schön &amp; schmuckelig</div>
+  <p>Handgemachter Schmuck von Luisa Geißler · Offenburg, Baden-Württemberg<br>
+  <a href="https://www.etsy.com/de/shop/SchoenSchmuckelig" target="_blank" rel="noopener">Etsy-Shop</a> · Demo erstellt von Ratan Barmon</p>
+</footer>
+
+<script>
+const cols=['#ff4f9a','#ff8a3d','#ffc93d','#37c978','#35b6e8','#8b5cf6'];
+const beads=document.getElementById('beads');
+for(let i=0;i<42;i++){const d=document.createElement('i');d.style.background=cols[i%6];d.style.animationDelay=(i*0.07)+'s';beads.appendChild(d);}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+setTimeout(()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')),2500);
+document.getElementById('orderForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const piece=document.getElementById('piece').value,name=document.getElementById('name').value.trim(),msg=document.getElementById('msg').value.trim();
+  const body=encodeURIComponent('Hallo Luisa,\n\nich interessiere mich für: '+piece+'\n'+(msg?msg+'\n':'')+(name?'\nLiebe Grüße\n'+name:''));
+  location.href='mailto:luisa.geissler@gmail.com?subject='+encodeURIComponent('Anfrage: '+piece)+'&body='+body;
+});
+</script>
+</body>
+</html>
