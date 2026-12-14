@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+<rect width="1200" height="800" fill="#23272b"/>
+<rect x="0" y="0" width="74" height="800" fill="#191c1f"/>
+<text x="48" y="400" text-anchor="middle" font-family="Arial Black,Arial" font-size="17" letter-spacing="6" fill="#f2ede3" transform="rotate(-90 48 400)">SCHNECKENSTEIN</text>
+<text x="130" y="110" font-family="Courier New,monospace" font-size="19" letter-spacing="5" fill="#9aa3ab">EIN-FRAU-LABEL · BERLIN · <tspan fill="#c2502e">SEIT 2019</tspan></text>
+<text x="126" y="245" font-family="Arial Black,Arial" font-size="118" fill="#f2ede3">SCHNECKEN<tspan fill="#c2502e">·</tspan></text>
+<text x="126" y="362" font-family="Arial Black,Arial" font-size="118" fill="none" stroke="#f2ede3" stroke-width="2.5">STEIN</text>
+<text x="130" y="440" font-family="Arial" font-size="27" fill="#d8d2c2">Eher ungewöhnlicher Schmuck: Naturstein × Edelstahl,</text>
+<text x="130" y="480" font-family="Arial" font-size="27" fill="#d8d2c2">Muttern, alte Schlüssel — jedes Stück ein Unikat.</text>
+<rect x="130" y="530" width="270" height="62" fill="#c2502e" stroke="#191c1f" stroke-width="3"/>
+<rect x="138" y="538" width="270" height="62" fill="none" stroke="#191c1f" stroke-width="3" opacity="0.35"/>
+<text x="265" y="570" text-anchor="middle" font-family="Courier New,monospace" font-size="19" letter-spacing="2" fill="#f2ede3">STÜCKE ANSEHEN</text>
+<circle cx="980" cy="300" r="150" fill="#f2ede3" stroke="#191c1f" stroke-width="4"/>
+<path d="M980 300 m0 -10 a10 10 0 1 1 -10 10 a22 22 0 1 1 22 -22 a38 38 0 1 1 -38 38 a58 58 0 1 1 58 -58 a82 82 0 1 1 -68 100" fill="none" stroke="#c2502e" stroke-width="11" stroke-linecap="round"/>
+<rect x="0" y="680" width="1200" height="54" fill="#c2502e"/>
+<text x="600" y="716" text-anchor="middle" font-family="Arial Black,Arial" font-size="24" letter-spacing="3" fill="#f2ede3">NATURSTEIN × EDELSTAHL · HANDGEMACHT IN BERLIN · 5,0 ★ (100)</text>
+</svg>
