@@ -145,6 +145,74 @@ footer a:hover{color:var(--mari)}
 @media(max-width:900px){.gallery{grid-template-columns:repeat(3,1fr)}.story-photos{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.grid{grid-template-columns:1fr}.piece .bead-art.small{height:300px}.gallery{grid-template-columns:repeat(2,1fr)}.gallery img{height:180px}.tile .tile-photo{height:230px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* ===== Premium scrolling-hero upgrade (2026-12-14) ===== */
+::selection{background:var(--mari);color:var(--ink)}
+html,body{overflow-x:clip}
+section{padding:88px 0}
+.hero h1{font-size:clamp(2.7rem,6vw,4.7rem);letter-spacing:-.015em}
+.hero p.lead{font-size:1.18rem;line-height:1.7}
+.sec-head{margin-bottom:52px}
+.sec-head h2{font-size:clamp(2.1rem,4.4vw,3.1rem);letter-spacing:-.01em}
+.eyebrow{letter-spacing:.3em}
+.btn{padding:16px 30px;box-shadow:0 4px 14px rgba(36,26,18,.10)}
+.btn.primary:hover{box-shadow:0 16px 34px rgba(182,74,38,.40)}
+.piece{box-shadow:0 6px 22px rgba(36,26,18,.06)}
+.piece:hover{box-shadow:0 26px 52px rgba(36,26,18,.18)}
+.piece .bead-art.small{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.piece:hover .bead-art.small{animation:none;transform:scale(1.06)}
+.tile{box-shadow:0 10px 30px rgba(36,26,18,.10)}
+.builder{box-shadow:0 24px 60px rgba(36,26,18,.12)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--turq);outline-offset:3px}
+/* trust strip */
+.trust{background:var(--ink);color:var(--cream);padding:30px 0}
+.trust-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 44px;text-align:center}
+.trust-row span{font-weight:700;color:#e9dcc6;font-size:.98rem}
+.trust-row b{font-family:'Fraunces',serif;color:var(--mari);font-size:1.25rem;margin-right:6px}
+.trust-row .stars{color:var(--mari)}
+/* scrolling hero: tall track + sticky stage, only when JS enables it */
+html.scroll-hero .hero{padding:0;overflow:visible}
+html.scroll-hero .hero-track{height:190vh;position:relative}
+html.scroll-hero .hero-stage{position:sticky;top:0;min-height:100svh;display:flex;align-items:center;padding:96px 0 56px;overflow:hidden}
+.hero-stage{width:100%}
+.hero .arch img{animation:none;will-change:transform;height:min(58svh,560px);width:100%;object-fit:cover;object-position:50% 30%;border-radius:18px}
+.hero-photo,.badge,.hero-copy{will-change:transform}
+.hero-scroll-cue{display:none}
+html.scroll-hero .hero-scroll-cue{display:flex;align-items:center;gap:10px;margin-top:30px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;font-size:.7rem;color:var(--mut)}
+.hero-scroll-cue .cue-beads{display:inline-flex;gap:5px}
+.hero-scroll-cue .cue-beads i{width:8px;height:8px;border-radius:50%;background:var(--clay);animation:cuebob 1.6s ease-in-out infinite}
+.hero-scroll-cue .cue-beads i:nth-child(2){background:var(--mari);animation-delay:.15s}
+.hero-scroll-cue .cue-beads i:nth-child(3){background:var(--turq);animation-delay:.3s}
+@keyframes cuebob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+.bead-progress{position:fixed;left:0;top:0;height:5px;width:0;z-index:80;background:repeating-linear-gradient(90deg,var(--clay) 0 14px,var(--mari) 14px 28px,var(--turq) 28px 42px,var(--fuch) 42px 56px)}
+/* scroll reveal (JS-gated; no-JS / reduced-motion = fully visible) */
+html.js .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+html.js .reveal.in{opacity:1;transform:none}
+html.js .reveal.d1{transition-delay:.08s}html.js .reveal.d2{transition-delay:.16s}html.js .reveal.d3{transition-delay:.24s}
+[data-parallax]{will-change:transform}
+@media(max-width:900px){
+ section{padding:64px 0}
+ html.scroll-hero .hero-track{height:165vh}
+ html.scroll-hero .hero-stage{padding:84px 0 40px;align-items:flex-start}
+ .hero-grid{gap:22px}
+ .hero h1{font-size:clamp(2rem,8.6vw,2.7rem);margin:10px 0 12px}
+ .hero p.lead{font-size:1.02rem;line-height:1.55}
+ .cta-row{margin:18px 0 14px;gap:10px}
+ .btn{padding:13px 22px}
+ .hero-scroll-cue{display:none!important}
+ .hero .arch{padding:20px 16px 6px}
+ .hero .arch img{height:23svh}
+ .hero-photo{width:44%}
+ .hero-photo img{height:104px}
+ .caption{display:none}
+ .trust-row{gap:10px 24px}
+}
+@media(prefers-reduced-motion:reduce){
+ html.scroll-hero .hero-track{height:auto}
+ html.scroll-hero .hero-stage{position:static;min-height:0}
+ html.js .reveal{opacity:1;transform:none;transition:none}
+ .bead-progress{display:none}
+}
 </style>
 </head>
 <body>
@@ -156,8 +224,8 @@ footer a:hover{color:var(--mari)}
 </div></header>
 
 <main>
-<section class="hero"><div class="wrap hero-grid">
-<div>
+<section class="hero"><div class="hero-track"><div class="hero-stage"><div class="wrap hero-grid">
+<div class="hero-copy">
 <span class="eyebrow">Lydia Morales · Stonewall, Manitoba</span>
 <h1>Earrings that stay <span class="hl">in the eye</span> — and <span class="hl2">in the heart.</span></h1>
 <p class="lead">“Biulu” means <em>what remains in the eye</em> in Zapotec. Every pair is hand-beaded bead by bead in traditional Huichol designs and Lydia’s own fusion designs — statement pieces made to be remembered.</p>
@@ -166,41 +234,58 @@ footer a:hover{color:var(--mari)}
 <a class="btn ghost" href="#pieces">See the pieces</a>
 </div>
 <div class="proof"><span><span class="stars">★★★★★</span> <b>5.0</b> on Etsy</span><span><b>9,399</b> reviews</span><span>Handmade since <b>2014</b></span></div>
+<p class="hero-scroll-cue" aria-hidden="true"><span class="cue-beads"><i></i><i></i><i></i></span> Scroll — one bead at a time</p>
 </div>
 <div class="hero-visual">
 <div class="badge"><span>Since 2014</span>hand-beaded</div>
 <div class="arch"><img class="bead-art" src="https://i.etsystatic.com/9841613/r/il/5dba4c/5769788659/il_570xN.5769788659_6leu.jpg" alt="Biulu's own long beaded fringe earrings in turquoise, red, orange and yellow on a ceramic plate" fetchpriority="high"></div>
-<figure class="hero-photo"><img src="https://i.etsystatic.com/9841613/r/il/584ac3/4695459668/il_570xN.4695459668_s7fv.jpg" alt="Biulu's own teal flower beaded earrings worn" loading="lazy"></figure>
+<figure class="hero-photo"><img src="https://i.etsystatic.com/9841613/r/il/584ac3/4695459668/il_570xN.4695459668_s7fv.jpg" alt="Biulu's own teal flower beaded earrings worn" loading="lazy" decoding="async"></figure>
 <p class="caption">Lydia’s own pieces, photographed for her Etsy shop — see the full collection on <a href="https://biuluartisanboutique.etsy.com/" target="_blank" rel="noopener">Etsy</a> and <a href="https://www.instagram.com/biuluartisanboutique/" target="_blank" rel="noopener">Instagram</a>.</p>
 </div>
-</div></section>
+</div></div></div></section>
 <div class="beadline" aria-hidden="true"></div>
+<div class="trust"><div class="wrap trust-row"><span><b>5.0</b><span class="stars">★★★★★</span> on Etsy</span><span><b>9,399</b>Etsy reviews</span><span><b>2014</b>handmade since</span><span><b>Huichol</b>women artisans, bead by bead</span><span><b>Stonewall</b>Manitoba, Canada</span></div></div>
 
 <section id="collections"><div class="wrap">
 <div class="sec-head"><span class="eyebrow">Collections</span><h2>Traditional roots, fusion spirit</h2><p>Two design lines, one pair of hands guiding them — classic Huichol beadwork and Lydia’s contemporary fusion pieces.</p></div>
 <div class="tiles">
-<a class="tile t1" href="#pieces"><img class="tile-photo" src="https://i.etsystatic.com/9841613/r/il/329d41/5642190934/il_570xN.5642190934_td2i.jpg" alt="Biulu own red and turquoise circular beaded medallion earrings on their display card" loading="lazy"><h3>Statement Earrings</h3><p>Long fringe, bold geometry and colour that moves with you — the pieces Biulu is loved for.</p><span class="go">Explore →</span></a>
-<a class="tile t2" href="#story"><img class="tile-photo" src="https://i.etsystatic.com/9841613/r/il/228640/6689730345/il_570xN.6689730345_ngx7.jpg" alt="Biulu own black diamond-top beaded earrings with colourful dangling beadwork" loading="lazy"><h3>Traditional &amp; Fusion</h3><p>Time-honoured Huichol designs beside Lydia’s own fusion creations, made with Huichol women artisans.</p><span class="go">Our story →</span></a>
-<a class="tile t3" href="#catalogue"><img class="tile-photo" src="https://i.etsystatic.com/9841613/r/il/b681b7/3946343841/il_570xN.3946343841_hsjx.jpg" alt="Biulu own colourful striped woven crossbody bag" loading="lazy"><h3>Bags &amp; Accessories</h3><p>Unique handmade accessories beyond earrings — message Lydia for what is available now.</p><span class="go">Ask by message →</span></a>
+<a class="tile t1" href="#pieces"><img class="tile-photo" src="https://i.etsystatic.com/9841613/r/il/329d41/5642190934/il_570xN.5642190934_td2i.jpg" alt="Biulu own red and turquoise circular beaded medallion earrings on their display card" loading="lazy" decoding="async"><h3>Statement Earrings</h3><p>Long fringe, bold geometry and colour that moves with you — the pieces Biulu is loved for.</p><span class="go">Explore →</span></a>
+<a class="tile t2" href="#story"><img class="tile-photo" src="https://i.etsystatic.com/9841613/r/il/228640/6689730345/il_570xN.6689730345_ngx7.jpg" alt="Biulu own black diamond-top beaded earrings with colourful dangling beadwork" loading="lazy" decoding="async"><h3>Traditional &amp; Fusion</h3><p>Time-honoured Huichol designs beside Lydia’s own fusion creations, made with Huichol women artisans.</p><span class="go">Our story →</span></a>
+<a class="tile t3" href="#catalogue"><img class="tile-photo" src="https://i.etsystatic.com/9841613/r/il/b681b7/3946343841/il_570xN.3946343841_hsjx.jpg" alt="Biulu own colourful striped woven crossbody bag" loading="lazy" decoding="async"><h3>Bags &amp; Accessories</h3><p>Unique handmade accessories beyond earrings — message Lydia for what is available now.</p><span class="go">Ask by message →</span></a>
 </div></div></section>
 
 <section id="pieces" style="padding-top:10px"><div class="wrap">
 <div class="sec-head"><span class="eyebrow">Featured Pieces</span><h2>Made one bead at a time</h2><p>Every photo here is Lydia’s own piece from her Etsy shop — no stock, no lookalikes. Titles describe the style in the photo; message Lydia for current availability and price.</p></div>
 <div class="grid">
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/bca1d3/2140458796/il_570xN.2140458796_77ta.jpg" alt="Biulu's own turquoise diamond fringe earrings on whitewashed wood" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Turquoise Fan Fringe</h3><p>Fan-shaped turquoise beadwork with fine cascading fringe.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Turquoise fringe statement earrings">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/2d395f/6689567581/il_570xN.6689567581_ozn9.jpg" alt="Biulu's own pink and red beaded flower earrings with green leaves on wood" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Pink Garden Flowers</h3><p>Pink and red beaded flowers with green leaves.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Fuchsia and marigold beaded earrings">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/f8edde/1302093904/il_570xN.1302093904_q1y7.jpg" alt="Biulu's own black, teal and coral beaded fringe earrings, shown flat and worn" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Teal Chevron Fringe</h3><p>Black, teal and coral chevron beadwork with long fringe.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Teal garden beaded earrings">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/0dfd85/7355512808/il_570xN.7355512808_b3j7.jpg" alt="Biulu's own cream, red and black geometric diamond earrings on their display card" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Coral Diamond Classic</h3><p>Classic geometric diamond beadwork in coral, black and cream.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Coral classic beaded earrings">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/1c1095/6153979034/il_570xN.6153979034_nxlk.jpg" alt="Biulu own blue and white floral-top shoulder-duster beaded fringe earrings on a ceramic plate" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Blue Shoulder Dusters</h3><p>Floral medallion tops with long striped blue fringe that moves.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Blue shoulder-duster beaded earrings">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/36a311/3696665392/il_570xN.3696665392_t2ut.jpg" alt="Biulu own orange and turquoise chandelier flower beaded earrings with long fringe" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Chandelier Flowers</h3><p>Bright flower tops with cascading multicolour fringe strands.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Chandelier flower beaded earrings">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/c/1163/1163/89/328/il/125b50/3760816513/il_600x600.3760816513_f4l8.jpg" alt="Biulu own yellow sunflower beaded earrings on their display card" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Sunflowers</h3><p>Cheerful hand-beaded sunflowers, made bead by bead.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Sunflower beaded earrings">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/c0c8ba/3465859938/il_570xN.3465859938_qfim.jpg" alt="Biulu own turquoise thunderbird beaded earrings with blue fringe, held in hand" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Turquoise Thunderbird</h3><p>Bold turquoise geometry with deep-blue fringe.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Turquoise thunderbird beaded earrings">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/2b4be6/2289401029/il_570xN.2289401029_7gz6.jpg" alt="Biulu own yellow turquoise and red diamond-pattern long fringe beaded earrings on wood" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Diamond Fringe</h3><p>Geometric diamond beadwork opening into long colour fringe.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Diamond fringe beaded earrings">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/97469c/3715867516/il_570xN.3715867516_agi0.jpg" alt="Biulu own rainbow arch beaded earrings in red orange yellow green and blue" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Rainbow Arches</h3><p>A full rainbow, beaded into a joyful statement arch.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Rainbow arch beaded earrings">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/601439/5721206358/il_570xN.5721206358_kmcg.jpg" alt="Biulu own red floral medallion beaded earrings with yellow orange and turquoise fringe on a plate" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Floral Medallions</h3><p>Red flower medallions with warm sunset-colour fringe.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Floral medallion beaded earrings">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/955162/2252379889/il_570xN.2252379889_fq84.jpg" alt="Biulu own orange and blue starburst beaded earrings with blue and orange fringe on whitewashed wood" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Starburst Drops</h3><p>Sunburst circles with sky-blue and marigold fringe.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Starburst beaded earrings">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/bca1d3/2140458796/il_570xN.2140458796_77ta.jpg" alt="Biulu's own turquoise diamond fringe earrings on whitewashed wood" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Turquoise Fan Fringe</h3><p>Fan-shaped turquoise beadwork with fine cascading fringe.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Turquoise fringe statement earrings">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/2d395f/6689567581/il_570xN.6689567581_ozn9.jpg" alt="Biulu's own pink and red beaded flower earrings with green leaves on wood" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Pink Garden Flowers</h3><p>Pink and red beaded flowers with green leaves.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Fuchsia and marigold beaded earrings">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/f8edde/1302093904/il_570xN.1302093904_q1y7.jpg" alt="Biulu's own black, teal and coral beaded fringe earrings, shown flat and worn" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Teal Chevron Fringe</h3><p>Black, teal and coral chevron beadwork with long fringe.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Teal garden beaded earrings">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/0dfd85/7355512808/il_570xN.7355512808_b3j7.jpg" alt="Biulu's own cream, red and black geometric diamond earrings on their display card" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Coral Diamond Classic</h3><p>Classic geometric diamond beadwork in coral, black and cream.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Coral classic beaded earrings">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/1c1095/6153979034/il_570xN.6153979034_nxlk.jpg" alt="Biulu own blue and white floral-top shoulder-duster beaded fringe earrings on a ceramic plate" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Blue Shoulder Dusters</h3><p>Floral medallion tops with long striped blue fringe that moves.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Blue shoulder-duster beaded earrings">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/36a311/3696665392/il_570xN.3696665392_t2ut.jpg" alt="Biulu own orange and turquoise chandelier flower beaded earrings with long fringe" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Chandelier Flowers</h3><p>Bright flower tops with cascading multicolour fringe strands.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Chandelier flower beaded earrings">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/c/1163/1163/89/328/il/125b50/3760816513/il_600x600.3760816513_f4l8.jpg" alt="Biulu own yellow sunflower beaded earrings on their display card" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Sunflowers</h3><p>Cheerful hand-beaded sunflowers, made bead by bead.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Sunflower beaded earrings">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/c0c8ba/3465859938/il_570xN.3465859938_qfim.jpg" alt="Biulu own turquoise thunderbird beaded earrings with blue fringe, held in hand" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Turquoise Thunderbird</h3><p>Bold turquoise geometry with deep-blue fringe.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Turquoise thunderbird beaded earrings">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/2b4be6/2289401029/il_570xN.2289401029_7gz6.jpg" alt="Biulu own yellow turquoise and red diamond-pattern long fringe beaded earrings on wood" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Diamond Fringe</h3><p>Geometric diamond beadwork opening into long colour fringe.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Diamond fringe beaded earrings">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/97469c/3715867516/il_570xN.3715867516_agi0.jpg" alt="Biulu own rainbow arch beaded earrings in red orange yellow green and blue" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Rainbow Arches</h3><p>A full rainbow, beaded into a joyful statement arch.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Rainbow arch beaded earrings">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/601439/5721206358/il_570xN.5721206358_kmcg.jpg" alt="Biulu own red floral medallion beaded earrings with yellow orange and turquoise fringe on a plate" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Floral Medallions</h3><p>Red flower medallions with warm sunset-colour fringe.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Floral medallion beaded earrings">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/955162/2252379889/il_570xN.2252379889_fq84.jpg" alt="Biulu own orange and blue starburst beaded earrings with blue and orange fringe on whitewashed wood" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Starburst Drops</h3><p>Sunburst circles with sky-blue and marigold fringe.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Starburst beaded earrings">Order by message</a></div></article>
 </div>
 <p class="note">Looking for a specific colour or a gift? <a href="#order">Build your message below</a> — Lydia replies personally.</p>
+</div></section>
+
+<section class="catalogue-band" id="catalogue"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">The Catalogue</span><h2>Bags, bracelets &amp; accessories</h2><p>Biulu is more than earrings — handmade bags and beaded bracelets from Lydia and her artisan team. Every photo is her own; message for current pieces and prices.</p></div>
+<div class="grid">
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/592d14/2139894603/il_570xN.2139894603_ccou.jpg" alt="Biulu own bright embroidered clutch with tassels and beaded bracelets, worn outdoors" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Embroidered Clutch</h3><p>Floral embroidery and tassels, carried with beaded bracelets.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Embroidered clutch bag">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/c/1512/1512/0/432/il/0d49de/3893227464/il_600x600.3893227464_hd9x.jpg" alt="Biulu own crocheted bucket bag with tassels and patterned woven strap" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Crochet Bucket Bag</h3><p>Hand-crocheted with tassels and a patterned woven strap.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Crochet bucket bag">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small wide" src="https://i.etsystatic.com/9841613/r/il/9717a8/3745841233/il_570xN.3745841233_3ix6.jpg" alt="Biulu own wide beaded leather cuff bracelet with red flower and deer beadwork" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Beaded Cuff Bracelet</h3><p>Statement cuff with detailed flower beadwork.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Beaded cuff bracelet">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small wide" src="https://i.etsystatic.com/9841613/r/il/1956f9/2596797502/il_570xN.2596797502_kq5v.jpg" alt="Biulu own red white and blue beaded bracelet on whitewashed wood" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Beaded Bracelet</h3><p>Traditional loom-style beadwork in red, white and blue.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Beaded bracelet">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/facfe5/3940599987/il_570xN.3940599987_jkv9.jpg" alt="Biulu own black crocheted crossbody bag with bright patterned strap and tassels" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Crochet Crossbody</h3><p>Black crochet with a bright geometric woven strap.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Crochet crossbody bag">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/efde7e/3915154808/il_570xN.3915154808_d6sl.jpg" alt="Biulu own grey crocheted hobo shoulder bag with tassels and patterned strap" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Hobo Shoulder Bag</h3><p>Soft grey crochet, tassels and a patterned strap.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Hobo shoulder bag">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/e237ca/4096515929/il_570xN.4096515929_7cca.jpg" alt="Biulu own brown and blue geometric diamond woven crossbody purse" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Geometric Purse</h3><p>Handloomed diamond pattern in earthy brown and blue.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Geometric woven purse">Order by message</a></div></article>
+<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/b681b7/3946343841/il_570xN.3946343841_hsjx.jpg" alt="Biulu own colourful striped woven crossbody bag with pink strap" loading="lazy" decoding="async"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Striped Woven Bag</h3><p>Rainbow stripes, handwoven into an everyday crossbody.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Striped woven crossbody bag">Order by message</a></div></article>
+</div>
+<p class="note">Custom orders are welcome — a name or picture on a bracelet, or a piece designed for you. <a href="#order">Build your message below</a>.</p>
 </div></section>
 
 <section class="story" id="story"><div class="wrap">
@@ -212,7 +297,7 @@ footer a:hover{color:var(--mari)}
 <p>Lydia, of Huichol heritage from Mexico, reached out to her own community: Biulu works with Huichol women artisans, because this beadwork cannot be outsourced to factories — machines cannot replicate it.</p>
 <p>In Lydia’s words, Huichol art is “a representation of our connection to the planet and to each other.” That connection is beaded into every pair.</p>
 </div>
-<div class="story-photos"><figure class="story-photo"><img src="https://i.etsystatic.com/9841613/r/il/28c6ad/2035140260/il_570xN.2035140260_ti30.jpg" alt="Biulu's own colourful beaded flower earrings worn outdoors" loading="lazy"></figure><figure class="story-photo"><img class="" src="https://i.etsystatic.com/9841613/r/il/367736/2092336802/il_570xN.2092336802_g3b7.jpg" alt="Biulu own embroidered clutch, beaded bracelets and earrings worn outdoors" loading="lazy"></figure></div>
+<div class="story-photos" data-parallax="0.06"><figure class="story-photo"><img src="https://i.etsystatic.com/9841613/r/il/28c6ad/2035140260/il_570xN.2035140260_ti30.jpg" alt="Biulu's own colourful beaded flower earrings worn outdoors" loading="lazy" decoding="async"></figure><figure class="story-photo"><img class="" src="https://i.etsystatic.com/9841613/r/il/367736/2092336802/il_570xN.2092336802_g3b7.jpg" alt="Biulu own embroidered clutch, beaded bracelets and earrings worn outdoors" loading="lazy" decoding="async"></figure></div>
 </div>
 <div class="stats">
 <div class="stat"><b>5.0 ★</b><span>Etsy rating</span></div>
@@ -223,37 +308,22 @@ footer a:hover{color:var(--mari)}
 </div></section>
 
 
-<section class="catalogue-band" id="catalogue"><div class="wrap">
-<div class="sec-head"><span class="eyebrow">The Catalogue</span><h2>Bags, bracelets &amp; accessories</h2><p>Biulu is more than earrings — handmade bags and beaded bracelets from Lydia and her artisan team. Every photo is her own; message for current pieces and prices.</p></div>
-<div class="grid">
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/592d14/2139894603/il_570xN.2139894603_ccou.jpg" alt="Biulu own bright embroidered clutch with tassels and beaded bracelets, worn outdoors" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Embroidered Clutch</h3><p>Floral embroidery and tassels, carried with beaded bracelets.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Embroidered clutch bag">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/c/1512/1512/0/432/il/0d49de/3893227464/il_600x600.3893227464_hd9x.jpg" alt="Biulu own crocheted bucket bag with tassels and patterned woven strap" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Crochet Bucket Bag</h3><p>Hand-crocheted with tassels and a patterned woven strap.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Crochet bucket bag">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small wide" src="https://i.etsystatic.com/9841613/r/il/9717a8/3745841233/il_570xN.3745841233_3ix6.jpg" alt="Biulu own wide beaded leather cuff bracelet with red flower and deer beadwork" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Beaded Cuff Bracelet</h3><p>Statement cuff with detailed flower beadwork.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Beaded cuff bracelet">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small wide" src="https://i.etsystatic.com/9841613/r/il/1956f9/2596797502/il_570xN.2596797502_kq5v.jpg" alt="Biulu own red white and blue beaded bracelet on whitewashed wood" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Beaded Bracelet</h3><p>Traditional loom-style beadwork in red, white and blue.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Beaded bracelet">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/facfe5/3940599987/il_570xN.3940599987_jkv9.jpg" alt="Biulu own black crocheted crossbody bag with bright patterned strap and tassels" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Crochet Crossbody</h3><p>Black crochet with a bright geometric woven strap.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Crochet crossbody bag">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/efde7e/3915154808/il_570xN.3915154808_d6sl.jpg" alt="Biulu own grey crocheted hobo shoulder bag with tassels and patterned strap" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Hobo Shoulder Bag</h3><p>Soft grey crochet, tassels and a patterned strap.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Hobo shoulder bag">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/e237ca/4096515929/il_570xN.4096515929_7cca.jpg" alt="Biulu own brown and blue geometric diamond woven crossbody purse" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Geometric Purse</h3><p>Handloomed diamond pattern in earthy brown and blue.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Geometric woven purse">Order by message</a></div></article>
-<article class="piece"><div class="art"><img class="bead-art small" src="https://i.etsystatic.com/9841613/r/il/b681b7/3946343841/il_570xN.3946343841_hsjx.jpg" alt="Biulu own colourful striped woven crossbody bag with pink strap" loading="lazy"><span class="own-tag">Lydia’s own photo</span></div><div class="body"><h3>Striped Woven Bag</h3><p>Rainbow stripes, handwoven into an everyday crossbody.</p><p class="price-req">Price on request — message Lydia</p><a class="order" href="#order" data-piece="Striped woven crossbody bag">Order by message</a></div></article>
-</div>
-<p class="note">Custom orders are welcome — a name or picture on a bracelet, or a piece designed for you. <a href="#order">Build your message below</a>.</p>
-</div></section>
-
 <section style="padding-top:10px"><div class="wrap">
 <div class="sec-head"><span class="eyebrow">Close Up</span><h2>One bead at a time</h2><p>More of Lydia’s own pieces, up close. Follow <a href="https://www.instagram.com/biuluartisanboutique/" target="_blank" rel="noopener"><b>@biuluartisanboutique</b></a> for new work as it comes off the bench.</p></div>
 <div class="gallery">
-<figure><img class="" src="https://i.etsystatic.com/9841613/r/il/65111a/6009926907/il_570xN.6009926907_lkch.jpg" alt="Biulu own sunflower beaded earring worn, close-up" loading="lazy"><figcaption>Sunflower, worn · Lydia’s own photo</figcaption></figure>
-<figure><img class="" src="https://i.etsystatic.com/9841613/r/il/9583f0/6331263735/il_570xN.6331263735_i2rk.jpg" alt="Biulu own cream and brown triangular beaded fringe earrings" loading="lazy"><figcaption>Earthy triangles · Lydia’s own photo</figcaption></figure>
-<figure><img class="" src="https://i.etsystatic.com/9841613/r/il/b526e2/6153987662/il_570xN.6153987662_o285.jpg" alt="Biulu own round multicolour sunburst medallion beaded earrings" loading="lazy"><figcaption>Sunburst medallions · Lydia’s own photo</figcaption></figure>
-<figure><img class="" src="https://i.etsystatic.com/9841613/r/il/ad81ab/5769803949/il_570xN.5769803949_75cc.jpg" alt="Biulu own green and marigold tassel beaded earrings" loading="lazy"><figcaption>Marigold tassels · Lydia’s own photo</figcaption></figure>
-<figure><img class="" src="https://i.etsystatic.com/9841613/r/il/e8e853/5694485280/il_570xN.5694485280_6t7a.jpg" alt="Biulu own black yellow and red diamond beaded earrings with loop fringe" loading="lazy"><figcaption>Diamond loops · Lydia’s own photo</figcaption></figure>
-<figure><img class="" src="https://i.etsystatic.com/9841613/r/il/26de4f/3741943271/il_570xN.3741943271_gpyx.jpg" alt="Biulu own turquoise pink and white teardrop fringe beaded earrings" loading="lazy"><figcaption>Turquoise teardrops · Lydia’s own photo</figcaption></figure>
+<figure><img class="" src="https://i.etsystatic.com/9841613/r/il/65111a/6009926907/il_570xN.6009926907_lkch.jpg" alt="Biulu own sunflower beaded earring worn, close-up" loading="lazy" decoding="async"><figcaption>Sunflower, worn · Lydia’s own photo</figcaption></figure>
+<figure><img class="" src="https://i.etsystatic.com/9841613/r/il/9583f0/6331263735/il_570xN.6331263735_i2rk.jpg" alt="Biulu own cream and brown triangular beaded fringe earrings" loading="lazy" decoding="async"><figcaption>Earthy triangles · Lydia’s own photo</figcaption></figure>
+<figure><img class="" src="https://i.etsystatic.com/9841613/r/il/b526e2/6153987662/il_570xN.6153987662_o285.jpg" alt="Biulu own round multicolour sunburst medallion beaded earrings" loading="lazy" decoding="async"><figcaption>Sunburst medallions · Lydia’s own photo</figcaption></figure>
+<figure><img class="" src="https://i.etsystatic.com/9841613/r/il/ad81ab/5769803949/il_570xN.5769803949_75cc.jpg" alt="Biulu own green and marigold tassel beaded earrings" loading="lazy" decoding="async"><figcaption>Marigold tassels · Lydia’s own photo</figcaption></figure>
+<figure><img class="" src="https://i.etsystatic.com/9841613/r/il/e8e853/5694485280/il_570xN.5694485280_6t7a.jpg" alt="Biulu own black yellow and red diamond beaded earrings with loop fringe" loading="lazy" decoding="async"><figcaption>Diamond loops · Lydia’s own photo</figcaption></figure>
+<figure><img class="" src="https://i.etsystatic.com/9841613/r/il/26de4f/3741943271/il_570xN.3741943271_gpyx.jpg" alt="Biulu own turquoise pink and white teardrop fringe beaded earrings" loading="lazy" decoding="async"><figcaption>Turquoise teardrops · Lydia’s own photo</figcaption></figure>
 </div></div></section>
 
 <section id="wholesale"><div class="wrap">
 <div class="sec-head"><span class="eyebrow">Markets &amp; Wholesale</span><h2>Find Biulu in person — or stock it</h2></div>
 <div class="split">
-<div class="panel whole"><img class="panel-photo" src="https://i.etsystatic.com/9841613/r/il/d03e32/5653550320/il_570xN.5653550320_jvby.jpg" alt="Biulu own long turquoise brown and orange geometric fringe beaded earrings on wood" loading="lazy"><h3>Wholesale orders</h3><p>Boutiques and shops: Biulu has supplied wholesale orders alongside individual customers for years. Message Lydia with your shop name and what you are looking for.</p><div class="cta-row"><a class="btn primary" href="#order" data-piece="Wholesale enquiry">Wholesale enquiry</a></div></div>
-<div class="panel market"><img class="panel-photo" src="https://i.etsystatic.com/9841613/r/il/df2348/3697007636/il_570xN.3697007636_iqi2.jpg" alt="Biulu own orange flower beaded earrings with multicolour fringe on a ceramic plate" loading="lazy"><h3>Farmers markets</h3><p>Biulu also sells at local markets around Stonewall and Manitoba. Follow <a href="https://www.instagram.com/biuluartisanboutique/" target="_blank" rel="noopener"><b>@biuluartisanboutique</b></a> for where Lydia will be next.</p><div class="cta-row"><a class="btn ghost" href="https://www.instagram.com/biuluartisanboutique/" target="_blank" rel="noopener">Follow on Instagram</a></div></div>
+<div class="panel whole"><img class="panel-photo" src="https://i.etsystatic.com/9841613/r/il/d03e32/5653550320/il_570xN.5653550320_jvby.jpg" alt="Biulu own long turquoise brown and orange geometric fringe beaded earrings on wood" loading="lazy" decoding="async"><h3>Wholesale orders</h3><p>Boutiques and shops: Biulu has supplied wholesale orders alongside individual customers for years. Message Lydia with your shop name and what you are looking for.</p><div class="cta-row"><a class="btn primary" href="#order" data-piece="Wholesale enquiry">Wholesale enquiry</a></div></div>
+<div class="panel market"><img class="panel-photo" src="https://i.etsystatic.com/9841613/r/il/df2348/3697007636/il_570xN.3697007636_iqi2.jpg" alt="Biulu own orange flower beaded earrings with multicolour fringe on a ceramic plate" loading="lazy" decoding="async"><h3>Farmers markets</h3><p>Biulu also sells at local markets around Stonewall and Manitoba. Follow <a href="https://www.instagram.com/biuluartisanboutique/" target="_blank" rel="noopener"><b>@biuluartisanboutique</b></a> for where Lydia will be next.</p><div class="cta-row"><a class="btn ghost" href="https://www.instagram.com/biuluartisanboutique/" target="_blank" rel="noopener">Follow on Instagram</a></div></div>
 </div></div></section>
 
 <section id="order" style="padding-top:10px"><div class="wrap">
@@ -315,6 +385,72 @@ footer a:hover{color:var(--mari)}
  document.querySelectorAll('[data-piece]').forEach(function(a){a.addEventListener('click',function(){col.value=a.getAttribute('data-piece');build();});});
  document.getElementById('copyBtn').addEventListener('click',function(){msg.select();if(navigator.clipboard)navigator.clipboard.writeText(msg.value);this.textContent='Copied!';var b=this;setTimeout(function(){b.textContent='Copy message';},1800);});
  build();
+})();
+</script>
+
+<script>
+(function(){
+ var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ document.documentElement.classList.add('js');
+ /* reveal-on-scroll with safety net: nothing may stay hidden */
+ var targets=document.querySelectorAll('.sec-head,.piece,.tile,.panel,.gallery figure,.stat,.builder,.trust-row span');
+ if(reduce||!('IntersectionObserver' in window)){
+   targets.forEach(function(el){el.classList.add('in');});
+ }else{
+   var io=new IntersectionObserver(function(es){
+     es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+   },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+   targets.forEach(function(el,i){
+     if(el.getBoundingClientRect().top<window.innerHeight){return;} /* above fold: stay visible */
+     el.classList.add('reveal','d'+(i%4===3?3:i%4));
+     io.observe(el);
+   });
+   setTimeout(function(){document.querySelectorAll('.reveal:not(.in)').forEach(function(el){
+     if(el.getBoundingClientRect().top<window.innerHeight*1.2)el.classList.add('in');
+   });},2500);
+   setTimeout(function(){document.querySelectorAll('.reveal:not(.in)').forEach(function(el){el.classList.add('in');});},6000);
+ }
+ if(reduce)return;
+ /* scrolling hero + parallax, rAF-throttled, transform-only */
+ var root=document.documentElement;
+ root.classList.add('scroll-hero');
+ var track=document.querySelector('.hero-track'),
+     archImg=document.querySelector('.hero .arch img'),
+     photo=document.querySelector('.hero-photo'),
+     badge=document.querySelector('.badge'),
+     copy=document.querySelector('.hero-copy'),
+     cue=document.querySelector('.hero-scroll-cue'),
+     bar=document.createElement('div');
+ bar.className='bead-progress';bar.setAttribute('aria-hidden','true');
+ document.body.appendChild(bar);
+ var pxEls=[].slice.call(document.querySelectorAll('[data-parallax]'));
+ var ticking=false;
+ function clamp(v){return v<0?0:v>1?1:v;}
+ function update(){
+   ticking=false;
+   var vh=window.innerHeight,doc=document.documentElement;
+   var max=doc.scrollHeight-vh;
+   bar.style.width=(max>0?(window.scrollY/max*100):0)+'%';
+   if(track){
+     var r=track.getBoundingClientRect();
+     var p=clamp(-r.top/Math.max(1,r.height-vh)); /* 0 at top -> 1 hero fully scrolled */
+     if(archImg)archImg.style.transform='scale('+(1+p*0.22)+') translateY('+(p*26)+'px)';
+     if(photo)photo.style.transform='rotate('+(3-p*5)+'deg) translateY('+(-p*64)+'px)';
+     if(badge)badge.style.transform='rotate('+(-5+p*4)+'deg) translateY('+(p*44)+'px)';
+     if(copy){copy.style.transform='translateY('+(-p*54)+'px)';copy.style.opacity=String(1-p*0.55);}
+     if(cue)cue.style.opacity=String(1-p*2.2);
+   }
+   pxEls.forEach(function(el){
+     var r=el.getBoundingClientRect();
+     if(r.bottom<0||r.top>vh)return;
+     var off=(r.top+r.height/2-vh/2)*parseFloat(el.getAttribute('data-parallax'));
+     el.style.transform='translateY('+off.toFixed(1)+'px)';
+   });
+ }
+ function onScroll(){if(!ticking){ticking=true;requestAnimationFrame(update);setTimeout(function(){if(ticking)update();},140);}}
+ window.addEventListener('scroll',onScroll,{passive:true});
+ window.addEventListener('resize',onScroll);
+ update();
 })();
 </script>
 </body>
