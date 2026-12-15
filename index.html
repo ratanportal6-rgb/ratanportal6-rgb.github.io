@@ -917,5 +917,53 @@ document.querySelectorAll('.copy-link').forEach(function(btn){
   });
 })();
 </script>
+
+<style>
+.scroll-toggle{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:95;width:52px;height:52px;border-radius:50%;border:1px solid rgba(40,233,140,.65);background:var(--accent,#28e98c);color:#000;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.45);transition:transform .25s ease,background .25s ease;-webkit-tap-highlight-color:transparent}
+.scroll-toggle:hover{transform:translateY(-2px)}
+.scroll-toggle:active{transform:scale(.94)}
+.scroll-toggle:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.scroll-toggle svg{width:24px;height:24px;transition:transform .45s cubic-bezier(.4,0,.2,1)}
+.scroll-toggle.is-up svg{transform:rotate(180deg)}
+@media(max-width:640px){.scroll-toggle{width:48px;height:48px;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce){.scroll-toggle,.scroll-toggle svg{transition:none}}
+</style>
+<button type="button" class="scroll-toggle" id="scrollToggle" aria-label="Scroll to bottom" title="Scroll to bottom">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v15"/><path d="m5 13 7 7 7-7"/></svg>
+</button>
+<script>
+(function(){
+  var btn=document.getElementById('scrollToggle');
+  if(!btn)return;
+  var goUp=false;
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function maxScroll(){return Math.max(0,document.documentElement.scrollHeight-window.innerHeight);}
+  function render(){
+    btn.classList.toggle('is-up',goUp);
+    var label=goUp?'Scroll to top':'Scroll to bottom';
+    btn.setAttribute('aria-label',label);
+    btn.title=label;
+  }
+  function sync(){
+    var y=window.scrollY||document.documentElement.scrollTop;
+    if(y<=8)goUp=false;
+    else if(y>=maxScroll()-8)goUp=true;
+    render();
+  }
+  btn.addEventListener('click',function(){
+    var target=goUp?0:maxScroll();
+    window.scrollTo({top:target,behavior:reduced?'auto':'smooth'});
+    goUp=!goUp;
+    render();
+  });
+  var ticking=false;
+  window.addEventListener('scroll',function(){
+    if(ticking)return;ticking=true;
+    window.requestAnimationFrame(function(){sync();ticking=false;});
+  },{passive:true});
+  window.addEventListener('resize',sync);
+  sync();
+})();
+</script>
 </body>
 </html>
