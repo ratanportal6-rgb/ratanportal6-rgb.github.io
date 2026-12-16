@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vivid Impressions Studio Inc — Wedding Photo &amp; Film, Toronto &amp; Vancouver</title>
+<meta name="description" content="Demo website concept for Vivid Impressions Studio Inc by Gurpreet. Wedding photography and videography, family, maternity, graduation, brand and events in Toronto and Vancouver, Canada.">
+<meta name="theme-color" content="#4a0e18">
+<!-- DEPLOY STEP: og:image absolute URL is set for the planned GitHub Pages address -->
+<meta property="og:title" content="Vivid Impressions Studio Inc — Your Day. In Vivid.">
+<meta property="og:description" content="Wedding photo &amp; film by Gurpreet and team. Toronto &amp; Vancouver. 66 hires, 34 reviews, rated 5/5 on Bark.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ratanportal6-rgb.github.io/vivid-impressions-studio/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%234a0e18'/%3E%3Ctext x='50' y='72' font-size='64' font-family='Arial Black,Arial' font-weight='900' fill='%23e8c476' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#4a0e18; --wine2:#6d1425; --rose:#a4133c; --blush:#f7e3d3;
+  --ivory:#fdf6ec; --gold:#e8c476; --ink:#2b0a10; --teal:#0d3b3a;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--wine);color:var(--ivory);overflow-x:clip;line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--ink);padding:.7rem 1.2rem;z-index:99;font-weight:700}
+.skip:focus{left:0}
+h1,h2,.display{font-family:'Anton',Impact,sans-serif;text-transform:uppercase;line-height:.92;letter-spacing:.01em;font-weight:400}
+.serif-i{font-family:'Fraunces',Georgia,serif;font-style:italic;text-transform:none;letter-spacing:0}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.32em;text-transform:uppercase}
+.demo-tag{display:inline-block;background:var(--gold);color:var(--ink);font-size:.68rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;padding:.3rem .7rem;border-radius:999px}
+.style-note{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.85}
+
+/* ---------- header ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:1rem clamp(1rem,4vw,3rem);mix-blend-mode:difference;color:#fff}
+.logo{font-family:'Anton',sans-serif;text-transform:uppercase;font-size:1.05rem;letter-spacing:.08em;text-decoration:none;line-height:1}
+.logo small{display:block;font-family:'Inter',sans-serif;font-size:.58rem;letter-spacing:.34em;font-weight:600;margin-top:.25rem}
+nav{display:flex;gap:1.6rem;font-size:.78rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+nav a{text-decoration:none;opacity:.9} nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:760px){nav a:not(.nav-cta){display:none}.logo{font-size:.88rem}.logo small{letter-spacing:.2em}.nav-cta{white-space:nowrap;font-size:.72rem}}
+.hero-img,.chapter img.bg{color:transparent}
+
+/* ---------- hero launch block ---------- */
+.hero{min-height:100svh;position:relative;display:flex;flex-direction:column;justify-content:flex-end;background:var(--wine);overflow:hidden}
+.hero-img{position:absolute;inset:0;width:100%;height:112%;object-fit:cover;opacity:.82;will-change:transform}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(74,14,24,.55) 0%,rgba(74,14,24,.05) 38%,rgba(43,10,16,.88) 82%,var(--wine) 100%)}
+.hero-in{position:relative;z-index:2;padding:7rem clamp(1rem,4vw,3rem) 2.2rem}
+.hero .eyebrow{color:var(--gold)}
+.hero h1{font-size:clamp(3.4rem,13.5vw,12rem);margin:.4rem 0 .2rem;text-shadow:0 6px 40px rgba(0,0,0,.45)}
+.hero h1 .serif-i{display:block;font-size:.42em;color:var(--gold);margin-top:.15em}
+.hero-row{display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;margin-top:1.4rem}
+.hero-sub{max-width:34rem;font-size:clamp(1rem,2vw,1.15rem)}
+.btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--gold);color:var(--ink);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;text-decoration:none;padding:1.05rem 1.9rem;border-radius:999px;border:2px solid var(--gold);cursor:pointer;transition:transform .35s var(--ease),background .35s,color .35s;min-height:48px}
+.btn:hover{transform:translateY(-3px);background:transparent;color:var(--gold)}
+.btn.ghost{background:transparent;color:var(--ivory);border-color:rgba(253,246,236,.6)}
+.btn.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.btn.dark{background:var(--wine);color:var(--ivory);border-color:var(--wine)}
+.btn.dark:hover{background:transparent;color:var(--wine)}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--gold);color:var(--ink);overflow:hidden;padding:.85rem 0;border-block:3px solid var(--ink)}
+.marquee-track{display:flex;gap:0;width:max-content;animation:slide 26s linear infinite;font-family:'Anton',sans-serif;text-transform:uppercase;font-size:1.25rem;letter-spacing:.06em;white-space:nowrap}
+.marquee-track span{padding:0 1.4rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- stat launch block ---------- */
+.stats{background:var(--rose);padding:clamp(3.5rem,9vw,7rem) clamp(1rem,4vw,3rem)}
+.stats .eyebrow{color:var(--blush)}
+.stats h2{font-size:clamp(2.6rem,8vw,6.5rem);margin:.5rem 0 2.5rem;max-width:12ch}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,4vw,3rem)}
+.stat{border-top:3px solid rgba(253,246,236,.85);padding-top:1rem}
+.stat b{font-family:'Anton',sans-serif;font-weight:400;font-size:clamp(3.6rem,11vw,9rem);line-height:.9;display:block}
+.stat p{font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.8rem;margin-top:.6rem}
+.stat p small{display:block;text-transform:none;letter-spacing:0;font-weight:400;opacity:.9;margin-top:.3rem;font-size:.88rem}
+@media(max-width:760px){.stat-grid{grid-template-columns:1fr}.stat b{font-size:5.2rem}}
+
+/* ---------- scroll story chapters ---------- */
+.chapter{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden}
+.chapter img.bg{position:absolute;inset:0;width:100%;height:118%;object-fit:cover;will-change:transform}
+.chapter .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,10,16,.18),rgba(43,10,16,.82) 88%)}
+.chapter-in{position:relative;z-index:2;padding:clamp(1.5rem,5vw,4rem);width:100%}
+.chapter .num{font-family:'Anton',sans-serif;font-size:clamp(4rem,12vw,9rem);line-height:.85;color:transparent;-webkit-text-stroke:2px var(--gold)}
+.chapter h2{font-size:clamp(2.8rem,9vw,7.5rem);margin:.3rem 0 .8rem;max-width:11ch}
+.chapter p{max-width:36rem;font-size:1.05rem}
+.chapter .style-note{margin-top:1rem;color:var(--gold)}
+
+/* ---------- services ---------- */
+.services{background:var(--ivory);color:var(--ink);padding:clamp(3.5rem,9vw,7rem) clamp(1rem,4vw,3rem)}
+.services .eyebrow{color:var(--rose)}
+.services h2{font-size:clamp(2.6rem,8vw,6.5rem);margin:.5rem 0 1rem}
+.services .lede{max-width:42rem;margin-bottom:2.6rem;font-size:1.05rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{background:#fff;border:2px solid var(--ink);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.card:hover{transform:translateY(-8px) rotate(-.4deg);box-shadow:10px 14px 0 var(--gold)}
+.card .ph{position:relative;aspect-ratio:4/3;overflow:hidden}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.card:hover .ph img{transform:scale(1.08)}
+.card .ph .style-note{position:absolute;left:.8rem;bottom:.8rem;background:rgba(43,10,16,.78);color:var(--ivory);padding:.25rem .6rem;border-radius:999px}
+.card .body{padding:1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card h3{font-family:'Anton',sans-serif;text-transform:uppercase;font-weight:400;font-size:1.55rem;line-height:1}
+.card p{font-size:.95rem;color:#5b3540;flex:1}
+.price{font-family:'Anton',sans-serif;font-size:1.7rem;color:var(--rose);line-height:1}
+.price small{display:block;font-family:'Inter',sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#8a5a66;margin-top:.35rem}
+.card .pick{align-self:flex-start;background:var(--wine);color:var(--ivory);border:2px solid var(--wine);border-radius:999px;padding:.7rem 1.3rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.75rem;cursor:pointer;min-height:44px;transition:background .3s,color .3s}
+.card .pick:hover{background:transparent;color:var(--wine)}
+
+/* ---------- gallery ---------- */
+.gallery{background:var(--teal);padding:clamp(3.5rem,9vw,7rem) clamp(1rem,4vw,3rem)}
+.gallery .eyebrow{color:var(--gold)}
+.gallery h2{font-size:clamp(2.6rem,8vw,6.5rem);margin:.5rem 0 1.6rem}
+.filters{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:2rem}
+.filters button{background:transparent;color:var(--ivory);border:2px solid rgba(253,246,236,.55);border-radius:999px;padding:.65rem 1.4rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.75rem;cursor:pointer;min-height:44px;transition:all .3s}
+.filters button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
+.grid figure{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:#0a2c2b}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.grid figure:hover img{transform:scale(1.07)}
+.grid figcaption{position:absolute;left:.7rem;bottom:.7rem;background:rgba(13,59,58,.85);color:var(--ivory);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;padding:.3rem .65rem;border-radius:999px}
+.grid figure.hide{display:none}
+.gallery .count{margin-top:1.4rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;color:var(--gold)}
+
+/* ---------- quiz ---------- */
+.quiz{background:var(--blush);color:var(--ink);padding:clamp(3.5rem,9vw,7rem) clamp(1rem,4vw,3rem)}
+.quiz .eyebrow{color:var(--rose)}
+.quiz h2{font-size:clamp(2.6rem,8vw,6rem);margin:.5rem 0 2.2rem;max-width:13ch}
+.qblock{margin-bottom:2rem}
+.qblock legend,.qblock .q{font-family:'Anton',sans-serif;text-transform:uppercase;font-size:1.3rem;margin-bottom:.9rem}
+.opts{display:flex;flex-wrap:wrap;gap:.7rem}
+.opts button{background:#fff;color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:.75rem 1.4rem;font-weight:600;cursor:pointer;min-height:48px;transition:all .25s}
+.opts button[aria-pressed="true"]{background:var(--wine);color:var(--ivory);border-color:var(--wine)}
+.quiz-result{background:var(--wine);color:var(--ivory);border-radius:22px;padding:clamp(1.5rem,4vw,2.6rem);display:none}
+.quiz-result.show{display:block;animation:rise .6s var(--ease)}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.quiz-result h3{font-family:'Anton',sans-serif;text-transform:uppercase;font-weight:400;font-size:clamp(1.8rem,5vw,3rem);line-height:1;margin:.6rem 0}
+.quiz-result p{max-width:40rem}
+
+/* ---------- booking ---------- */
+.booking{background:var(--wine2);padding:clamp(3.5rem,9vw,7rem) clamp(1rem,4vw,3rem)}
+.booking .eyebrow{color:var(--gold)}
+.booking h2{font-size:clamp(2.6rem,8vw,6.5rem);margin:.5rem 0 2.2rem;max-width:12ch}
+.book-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
+@media(max-width:900px){.book-grid{grid-template-columns:1fr}}
+.field{margin-bottom:1.5rem}
+.field label,.field .q{display:block;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;margin-bottom:.7rem}
+.field input,.field select,.field textarea{width:100%;padding:1rem 1.1rem;border-radius:14px;border:2px solid rgba(253,246,236,.4);background:rgba(43,10,16,.45);color:var(--ivory);font:inherit;min-height:52px}
+.field input::placeholder,.field textarea::placeholder{color:rgba(253,246,236,.55)}
+.field select option{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chips button{background:transparent;color:var(--ivory);border:2px solid rgba(253,246,236,.5);border-radius:999px;padding:.65rem 1.2rem;font-weight:600;cursor:pointer;min-height:44px;transition:all .25s}
+.chips button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+input[type=range]{accent-color:var(--gold);padding:0;border:none;background:transparent}
+.summary{background:var(--ivory);color:var(--ink);border-radius:22px;padding:clamp(1.5rem,4vw,2.4rem);position:sticky;top:6rem}
+.summary h3{font-family:'Anton',sans-serif;text-transform:uppercase;font-weight:400;font-size:1.8rem;margin-bottom:1.1rem}
+.summary dl{display:grid;grid-template-columns:auto 1fr;gap:.55rem 1.2rem;font-size:.96rem;margin-bottom:1.4rem}
+.summary dt{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;padding-top:.2rem;color:#8a5a66}
+.summary dd{font-weight:600}
+.summary .note{font-size:.86rem;color:#5b3540;margin-bottom:1.3rem}
+.summary .btn{width:100%;justify-content:center}
+
+/* ---------- founder ---------- */
+.founder{background:var(--ivory);color:var(--ink);display:grid;grid-template-columns:1fr 1fr}
+.founder .ph{position:relative;min-height:70svh}
+.founder .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.founder .ph .style-note{position:absolute;left:1rem;bottom:1rem;background:rgba(43,10,16,.78);color:var(--ivory);padding:.3rem .7rem;border-radius:999px;z-index:2}
+.founder .txt{padding:clamp(3rem,7vw,6rem) clamp(1.2rem,5vw,4.5rem);display:flex;flex-direction:column;justify-content:center;gap:1.1rem}
+.founder .eyebrow{color:var(--rose)}
+.founder h2{font-size:clamp(2.6rem,6.5vw,5rem)}
+.founder p{font-size:1.05rem;max-width:34rem}
+.founder .sig{font-family:'Fraunces',serif;font-style:italic;font-size:1.6rem;color:var(--rose)}
+@media(max-width:860px){.founder{grid-template-columns:1fr}.founder .ph{min-height:52svh}}
+
+/* ---------- faq + contact ---------- */
+.faq{background:var(--ink);padding:clamp(3.5rem,9vw,7rem) clamp(1rem,4vw,3rem)}
+.faq .eyebrow{color:var(--gold)}
+.faq h2{font-size:clamp(2.6rem,8vw,6rem);margin:.5rem 0 2.2rem}
+.acc{border-top:2px solid rgba(253,246,236,.25)}
+.acc:last-of-type{border-bottom:2px solid rgba(253,246,236,.25)}
+.acc button{width:100%;background:none;border:none;color:var(--ivory);text-align:left;font-family:'Anton',sans-serif;text-transform:uppercase;font-size:clamp(1.15rem,3vw,1.7rem);padding:1.3rem .2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;min-height:56px}
+.acc button .plus{color:var(--gold);font-size:1.6rem;transition:transform .4s var(--ease)}
+.acc.open button .plus{transform:rotate(45deg)}
+.acc .panel{max-height:0;overflow:hidden;transition:max-height .5s var(--ease)}
+.acc .panel p{padding:0 .2rem 1.5rem;max-width:44rem;color:var(--blush)}
+.contact{background:var(--gold);color:var(--ink);padding:clamp(3.5rem,9vw,7rem) clamp(1rem,4vw,3rem)}
+.contact h2{font-size:clamp(3rem,10vw,8.5rem);margin:.5rem 0 1.2rem}
+.contact .lede{max-width:38rem;font-size:1.08rem;margin-bottom:2.4rem}
+.contact form{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;max-width:56rem}
+.contact .field label{color:var(--wine)}
+.contact .field input,.contact .field textarea{background:#fff8ec;border-color:var(--ink);color:var(--ink)}
+.contact .field input::placeholder,.contact .field textarea::placeholder{color:#9a7a5c}
+.contact .wide{grid-column:1/-1}
+@media(max-width:700px){.contact form{grid-template-columns:1fr}}
+.form-ok{display:none;background:var(--wine);color:var(--ivory);border-radius:18px;padding:1.6rem;max-width:56rem;margin-top:1.4rem}
+.form-ok.show{display:block;animation:rise .5s var(--ease)}
+footer{background:var(--ink);padding:2.6rem clamp(1rem,4vw,3rem);display:flex;flex-wrap:wrap;gap:1.2rem;justify-content:space-between;font-size:.88rem;color:var(--blush)}
+footer .display{font-size:1.4rem;color:var(--ivory)}
+footer a{color:var(--gold)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(36px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .marquee-track{animation:none}
+  .rv{opacity:1;transform:none;transition:none}
+  *{transition-duration:.01ms!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#services">Skip to services</a>
+
+<header>
+  <a class="logo" href="#top">Vivid Impressions<small>Studio Inc · Photo &amp; Film</small></a>
+  <nav aria-label="Main">
+    <a href="#story">Story</a><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#finder">Finder</a>
+    <a class="nav-cta" href="#book">Check your date</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- LAUNCH HERO -->
+<section class="hero" aria-label="Introduction">
+  <img class="hero-img" data-parallax src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1800&q=80&auto=format&fit=crop" alt="Wedding couple embracing at golden hour (style example photo)">
+  <div class="hero-shade"></div>
+  <div class="hero-in">
+    <p class="eyebrow">Toronto · Vancouver · Canada &nbsp;—&nbsp; <span class="demo-tag">Website demo</span></p>
+    <h1>Your day.<span class="serif-i">in vivid.</span></h1>
+    <div class="hero-row">
+      <p class="hero-sub">Wedding photography &amp; film by <strong>Gurpreet</strong> and the Vivid Impressions Studio team — plus family, maternity, graduation, brand and event coverage. Real moments, kept loud and alive.</p>
+      <div>
+        <a class="btn" href="#book">Check your date</a>
+        <a class="btn ghost" href="#gallery">See the work</a>
+      </div>
+    </div>
+    <p class="style-note" style="margin-top:1.2rem;color:var(--blush)">Photos on this demo are labelled style examples — ready to swap for Gurpreet's real portfolio.</p>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="mq"></div></div>
+
+<!-- STAT LAUNCH BLOCK -->
+<section class="stats" aria-label="Track record">
+  <p class="eyebrow rv">The numbers couples check first</p>
+  <h2 class="rv">Booked. Reviewed. <span class="serif-i">Loved.</span></h2>
+  <div class="stat-grid">
+    <div class="stat rv"><b data-count="66">0</b><p>Hires on Bark<small>66 confirmed hires through Gurpreet's Bark profile.</small></p></div>
+    <div class="stat rv"><b><span data-count="5" data-dec="1">0.0</span>/5</b><p>Average rating<small>Across 34 customer reviews on Bark, plus 12 more on Wezoree.</small></p></div>
+    <div class="stat rv"><b>$<span data-count="5000" data-comma="1">0</span></b><p>Average wedding<small>Average wedding photography price listed on Wezoree. Your quote is tailored on enquiry.</small></p></div>
+  </div>
+</section>
+
+<!-- SCROLL STORY -->
+<div id="story">
+<section class="chapter" aria-label="Chapter one, the morning">
+  <img class="bg" data-parallax loading="lazy" src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?w=1800&q=80&auto=format&fit=crop" alt="Bride in her dress before the ceremony (style example photo)">
+  <div class="shade"></div>
+  <div class="chapter-in rv">
+    <div class="num">01</div>
+    <h2>The morning <span class="serif-i">trembles.</span></h2>
+    <p>Getting ready, first looks, happy tears before noon. We arrive early and stay quiet, so the nerves, the laughter and the last deep breath all make it into your gallery.</p>
+    <p class="style-note">Style example photo</p>
+  </div>
+</section>
+
+<section class="chapter" aria-label="Chapter two, the vows">
+  <img class="bg" data-parallax loading="lazy" src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1800&q=80&auto=format&fit=crop" alt="Couple holding hands during their wedding ceremony (style example photo)">
+  <div class="shade"></div>
+  <div class="chapter-in rv">
+    <div class="num">02</div>
+    <h2>The vows <span class="serif-i">land.</span></h2>
+    <p>Photo and film, one team, one story. Two angles on every promise, so the close-up of your hands and the look on their face exist in the same second, forever.</p>
+    <p class="style-note">Style example photo</p>
+  </div>
+</section>
+
+<section class="chapter" aria-label="Chapter three, the party">
+  <img class="bg" data-parallax loading="lazy" src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?w=1800&q=80&auto=format&fit=crop" alt="Wedding celebration with sparklers at night (style example photo)">
+  <div class="shade"></div>
+  <div class="chapter-in rv">
+    <div class="num">03</div>
+    <h2>The night <span class="serif-i">erupts.</span></h2>
+    <p>Speeches, first dance, the floor at full tilt. We stay in the middle of it — because the photos your family frames are rarely the posed ones.</p>
+    <p class="style-note">Style example photo</p>
+  </div>
+</section>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services" aria-label="Services">
+  <p class="eyebrow rv">What we shoot</p>
+  <h2 class="rv">Pick your <span class="serif-i">occasion.</span></h2>
+  <p class="lede rv">Weddings are the headline act. The same team also covers the chapters around them — tap a service and it loads straight into the booking enquiry below.</p>
+  <div class="cards">
+    <article class="card rv">
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=900&q=80&auto=format&fit=crop" alt="Couple in wedding attire (style example photo)"><span class="style-note">Style example</span></div>
+      <div class="body"><h3>Wedding Photo + Film</h3>
+      <p>Full-day photography and videography from one team — morning prep to last dance, in Toronto, Vancouver and beyond.</p>
+      <div class="price">Avg $5,000<small>Average wedding price on Wezoree · exact quote on enquiry</small></div>
+      <button class="pick" data-service="Wedding Photo + Film">Enquire for this</button></div>
+    </article>
+    <article class="card rv">
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=900&q=80&auto=format&fit=crop" alt="Hands with wedding rings and bouquet (style example photo)"><span class="style-note">Style example</span></div>
+      <div class="body"><h3>Engagement &amp; Pre-Wedding</h3>
+      <p>A relaxed session before the big day — get comfortable in front of the camera and build your save-the-date gallery.</p>
+      <div class="price">Price on enquiry<small>Tailored to location &amp; hours</small></div>
+      <button class="pick" data-service="Engagement & Pre-Wedding">Enquire for this</button></div>
+    </article>
+    <article class="card rv">
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=900&q=80&auto=format&fit=crop" alt="Family walking together outdoors (style example photo)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1609220136736-443140cffec6?w=900&q=80&auto=format&fit=crop'"><span class="style-note">Style example</span></div>
+      <div class="body"><h3>Family &amp; Maternity</h3>
+      <p>Gentle, unhurried sessions for growing families — maternity glow, newborn days and the beautiful chaos after.</p>
+      <div class="price">Price on enquiry<small>Tailored to session length</small></div>
+      <button class="pick" data-service="Family & Maternity">Enquire for this</button></div>
+    </article>
+    <article class="card rv">
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=900&q=80&auto=format&fit=crop" alt="Portrait of a young woman (style example photo)"><span class="style-note">Style example</span></div>
+      <div class="body"><h3>Graduation &amp; Headshots</h3>
+      <p>Cap-and-gown portraits and clean professional headshots that still look like you on your best day.</p>
+      <div class="price">Price on enquiry<small>Individual &amp; group sessions</small></div>
+      <button class="pick" data-service="Graduation & Headshots">Enquire for this</button></div>
+    </article>
+    <article class="card rv">
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1493863641943-9b68992a8d07?w=900&q=80&auto=format&fit=crop" alt="Photographer holding a camera (style example photo)"><span class="style-note">Style example</span></div>
+      <div class="body"><h3>Brand &amp; Content</h3>
+      <p>Photo and video content for businesses that need to look as good online as they do in person.</p>
+      <div class="price">Price on enquiry<small>Half-day &amp; full-day coverage</small></div>
+      <button class="pick" data-service="Brand & Content">Enquire for this</button></div>
+    </article>
+    <article class="card rv">
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1469371670807-013ccf25f16a?w=900&q=80&auto=format&fit=crop" alt="Celebration event with string lights (style example photo)"><span class="style-note">Style example</span></div>
+      <div class="body"><h3>Events &amp; Celebrations</h3>
+      <p>Birthdays, anniversaries, cultural celebrations and corporate events — covered start to finish, photo and film.</p>
+      <div class="price">Price on enquiry<small>Tailored to guest count &amp; hours</small></div>
+      <button class="pick" data-service="Events & Celebrations">Enquire for this</button></div>
+    </article>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery" aria-label="Gallery">
+  <p class="eyebrow rv">The gallery</p>
+  <h2 class="rv">Proof, <span class="serif-i">not promises.</span></h2>
+  <div class="filters" role="group" aria-label="Filter gallery">
+    <button data-filter="all" aria-pressed="true">All</button>
+    <button data-filter="wedding" aria-pressed="false">Weddings</button>
+    <button data-filter="celebration" aria-pressed="false">Celebrations</button>
+    <button data-filter="portrait" aria-pressed="false">Portraits</button>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="count" id="galCount" aria-live="polite"></p>
+  <p class="style-note" style="margin-top:.6rem;color:var(--blush)">All gallery photos are labelled style examples for this demo — Gurpreet's real portfolio drops straight into this grid on the live site.</p>
+</section>
+
+<!-- FINDER QUIZ -->
+<section class="quiz" id="finder" aria-label="Package finder">
+  <p class="eyebrow rv">60-second package finder</p>
+  <h2 class="rv">Not sure what <span class="serif-i">you need?</span></h2>
+  <div class="qblock"><p class="q">1 · What's the occasion?</p>
+    <div class="opts" data-q="occasion">
+      <button aria-pressed="false" data-v="Wedding">Wedding</button>
+      <button aria-pressed="false" data-v="Family / maternity">Family / maternity</button>
+      <button aria-pressed="false" data-v="Graduation / headshots">Graduation / headshots</button>
+      <button aria-pressed="false" data-v="Brand / event">Brand / event</button>
+    </div></div>
+  <div class="qblock"><p class="q">2 · Photo, film, or both?</p>
+    <div class="opts" data-q="medium">
+      <button aria-pressed="false" data-v="Photo only">Photo only</button>
+      <button aria-pressed="false" data-v="Film only">Film only</button>
+      <button aria-pressed="false" data-v="Photo + film">Photo + film</button>
+    </div></div>
+  <div class="qblock"><p class="q">3 · How big is the day?</p>
+    <div class="opts" data-q="size">
+      <button aria-pressed="false" data-v="Intimate (under 50 guests)">Intimate · under 50</button>
+      <button aria-pressed="false" data-v="Classic (50–200 guests)">Classic · 50–200</button>
+      <button aria-pressed="false" data-v="Grand (200+ guests)">Grand · 200+</button>
+    </div></div>
+  <div class="quiz-result" id="quizResult" aria-live="polite"></div>
+</section>
+
+<!-- BOOKING ENQUIRY -->
+<section class="booking" id="book" aria-label="Booking enquiry">
+  <p class="eyebrow rv">Booking enquiry <span class="demo-tag">Demo</span></p>
+  <h2 class="rv">Check your <span class="serif-i">date.</span></h2>
+  <div class="book-grid">
+    <div>
+      <div class="field"><span class="q" id="svcLabel">Service</span>
+        <div class="chips" id="svcChips" role="group" aria-labelledby="svcLabel"></div></div>
+      <div class="field"><label for="dateIn">Event date</label>
+        <input type="date" id="dateIn"></div>
+      <div class="field"><label for="cityIn">City</label>
+        <select id="cityIn">
+          <option>Toronto / GTA</option><option>Vancouver</option><option>Elsewhere in Canada</option><option>Destination / travel</option>
+        </select></div>
+      <div class="field"><label for="guestIn">Guests — <span id="guestOut">120</span></label>
+        <input type="range" id="guestIn" min="10" max="600" step="10" value="120"></div>
+      <div class="field"><span class="q" id="hrsLabel">Coverage</span>
+        <div class="chips" id="hrsChips" role="group" aria-labelledby="hrsLabel">
+          <button aria-pressed="false" data-v="4 hours">4 hours</button>
+          <button aria-pressed="true" data-v="8 hours">8 hours</button>
+          <button aria-pressed="false" data-v="Full day (10+ hours)">Full day · 10+</button>
+          <button aria-pressed="false" data-v="Multi-day">Multi-day</button>
+        </div></div>
+      <div class="field"><label for="nameIn">Your name</label>
+        <input type="text" id="nameIn" placeholder="e.g. Simran &amp; Arjun" autocomplete="name"></div>
+    </div>
+    <aside class="summary" aria-live="polite">
+      <h3>Your enquiry</h3>
+      <dl>
+        <dt>Service</dt><dd id="sService">Wedding Photo + Film</dd>
+        <dt>Date</dt><dd id="sDate">Pick a date</dd>
+        <dt>City</dt><dd id="sCity">Toronto / GTA</dd>
+        <dt>Guests</dt><dd id="sGuests">120</dd>
+        <dt>Coverage</dt><dd id="sHours">8 hours</dd>
+        <dt>Guide</dt><dd id="sGuide">Avg $5,000 (Wezoree average)</dd>
+      </dl>
+      <p class="note">Demo enquiry builder — on the live site this sends straight to Gurpreet. Here it opens your email app with everything pre-filled, addressed to the studio.</p>
+      <a class="btn dark" id="sendEnquiry" href="#">Send enquiry by email</a>
+    </aside>
+  </div>
+</section>
+
+<!-- FOUNDER -->
+<section class="founder" aria-label="Meet the founder">
+  <div class="ph">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?w=1400&q=80&auto=format&fit=crop" alt="Photographer at work with a camera (style example photo)">
+    <span class="style-note">Style example photo</span>
+  </div>
+  <div class="txt">
+    <p class="eyebrow rv">Meet the founder</p>
+    <h2 class="rv">Hi, I'm <span class="serif-i">Gurpreet.</span></h2>
+    <p class="rv">"My name is Gurpreet, and I am the founder of Vivid Impressions Studio Inc." With her team, she shoots weddings and celebrations across Toronto and Vancouver — 66 hires and a perfect 5/5 across 34 reviews on Bark so far.</p>
+    <p class="rv">Her Bark profile is honest about demand: the team is often caught up with shoots and may miss messages there. That's exactly why this site exists — one place where your date, your city and your story reach the studio in a single tap.</p>
+    <p class="sig rv">— Gurpreet, founder</p>
+    <div class="rv"><a class="btn dark" href="#book">Start your enquiry</a></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" aria-label="Frequently asked questions">
+  <p class="eyebrow rv">Before you ask</p>
+  <h2 class="rv">Straight <span class="serif-i">answers.</span></h2>
+  <div class="acc"><button aria-expanded="false">Where do you shoot?<span class="plus">+</span></button>
+    <div class="panel"><p>Vivid Impressions Studio Inc covers Toronto and Vancouver, Canada. Shooting elsewhere? Put your city in the enquiry form and Gurpreet will confirm travel in her reply.</p></div></div>
+  <div class="acc"><button aria-expanded="false">What does a wedding cost?<span class="plus">+</span></button>
+    <div class="panel"><p>Wezoree lists the studio's average wedding photography price at $5,000. Your exact quote depends on date, city, hours and whether you want photo, film or both — the enquiry builder above sends all of that in one go.</p></div></div>
+  <div class="acc"><button aria-expanded="false">Do you only shoot weddings?<span class="plus">+</span></button>
+    <div class="panel"><p>No — family, maternity, graduation and headshots, brand content and events are all on the menu. Pick your occasion in the services section and the enquiry form fills itself in.</p></div></div>
+  <div class="acc"><button aria-expanded="false">How do I book my date?<span class="plus">+</span></button>
+    <div class="panel"><p>Send the enquiry with your date and city. Gurpreet replies with availability and a tailored quote for your day. Popular dates go first, so earlier is better.</p></div></div>
+  <div class="acc"><button aria-expanded="false">Why is this page labelled a demo?<span class="plus">+</span></button>
+    <div class="panel"><p>This is a design concept built for Vivid Impressions Studio Inc to show what its own website could look like. Photos are labelled style examples; on the live site they'd be Gurpreet's real portfolio, and enquiries would land directly in her inbox.</p></div></div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact" aria-label="Contact">
+  <p class="eyebrow rv">Say hello</p>
+  <h2 class="rv">Let's make it <span class="serif-i">vivid.</span></h2>
+  <p class="lede rv">Tell the studio about your day. This demo form shows the experience — on the live site, messages go straight to Gurpreet at <strong>gurpreet6565kaur@gmail.com</strong>.</p>
+  <form id="contactForm" novalidate>
+    <div class="field"><label for="cName">Your name</label><input id="cName" type="text" placeholder="Your name" required></div>
+    <div class="field"><label for="cEmail">Your email</label><input id="cEmail" type="email" placeholder="you@example.com" required></div>
+    <div class="field wide"><label for="cMsg">Your day, in a few lines</label><textarea id="cMsg" rows="4" placeholder="Date, city, and what you're dreaming up…" required></textarea></div>
+    <div class="wide"><button class="btn dark" type="submit">Send message (demo)</button></div>
+  </form>
+  <div class="form-ok" id="formOk" role="status"></div>
+</section>
+
+</main>
+
+<footer>
+  <div>
+    <p class="display">Vivid Impressions Studio Inc</p>
+    <p>Wedding photo &amp; film · Toronto &amp; Vancouver, Canada</p>
+    <p>Enquiries: <a href="mailto:gurpreet6565kaur@gmail.com">gurpreet6565kaur@gmail.com</a></p>
+  </div>
+  <div>
+    <p><span class="demo-tag">Demo concept</span></p>
+    <p style="margin-top:.6rem;max-width:26rem">Design demo prepared for Gurpreet. Photos are labelled style examples from Unsplash, not the studio's own work. Ratings: 66 hires, 34 reviews, 5/5 on Bark; average wedding $5,000 on Wezoree.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* marquee */
+var words = ["Weddings","Photo + Film","Toronto","Vancouver","Family","Maternity","Graduation","Brand","Events","5.0 ★ Rated"];
+var seq = words.map(function(w){return "<span>"+w+" ✦</span>"}).join("");
+document.getElementById("mq").innerHTML = seq + seq;
+
+/* reveal */
+var io = new IntersectionObserver(function(es){
+  es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} });
+},{threshold:.15});
+document.querySelectorAll(".rv").forEach(function(el){ io.observe(el); });
+setTimeout(function(){ document.querySelectorAll(".rv").forEach(function(el){el.classList.add("in")}); }, 3500);
+
+/* parallax (whisper, transform only) */
+if(!reduced){
+  var layers = Array.prototype.slice.call(document.querySelectorAll("[data-parallax]"));
+  var ticking = false;
+  function par(){
+    ticking = false;
+    layers.forEach(function(img){
+      var r = img.parentElement.getBoundingClientRect();
+      if(r.bottom < 0 || r.top > innerHeight) return;
+      var p = (r.top + r.height/2 - innerHeight/2) / innerHeight;
+      img.style.transform = "translateY(" + (p * -46) + "px)";
+    });
+  }
+  addEventListener("scroll", function(){ if(!ticking){ ticking = true; requestAnimationFrame(par);} }, {passive:true});
+  par();
+}
+
+/* stat counters */
+function animateCount(el){
+  var end = parseFloat(el.getAttribute("data-count")), dec = el.hasAttribute("data-dec"), comma = el.hasAttribute("data-comma");
+  if(reduced){ el.textContent = dec ? end.toFixed(1) : (comma ? end.toLocaleString("en-CA") : end); return; }
+  var t0 = null;
+  function step(t){
+    if(!t0) t0 = t;
+    var k = Math.min(1, (t - t0) / 1500), e = 1 - Math.pow(1 - k, 3), v = end * e;
+    el.textContent = dec ? v.toFixed(1) : (comma ? Math.round(v).toLocaleString("en-CA") : Math.round(v));
+    if(k < 1) requestAnimationFrame(step);
+  }
+  requestAnimationFrame(step);
+}
+var cio = new IntersectionObserver(function(es){
+  es.forEach(function(e){ if(e.isIntersecting){ animateCount(e.target); cio.unobserve(e.target);} });
+},{threshold:.4});
+document.querySelectorAll("[data-count]").forEach(function(el){ cio.observe(el); });
+
+/* gallery */
+var PHOTOS = [
+  ["photo-1519741497674-611481863552","wedding","Golden-hour vows"],
+  ["photo-1591604466107-ec97de577aff","wedding","The ceremony"],
+  ["photo-1606800052052-a08af7148866","wedding","Just married"],
+  ["photo-1529634806980-85c3dd6d34ac","wedding","First look"],
+  ["photo-1465495976277-4387d4b0b4c6","wedding","Rings & bouquet"],
+  ["photo-1515934751635-c81c6bc9a2d8","wedding","Down the aisle"],
+  ["photo-1519225421980-715cb0215aed","celebration","The reception"],
+  ["photo-1492684223066-81342ee5ff30","celebration","Sparkler send-off"],
+  ["photo-1478146896981-b80fe463b330","celebration","Table details"],
+  ["photo-1469371670807-013ccf25f16a","celebration","Under the lights"],
+  ["photo-1531746020798-e6953c6e8e04","portrait","Portrait session"],
+  ["photo-1508214751196-bcfd4ca60f91","portrait","Headshot session"],
+  ["photo-1544005313-94ddf0286df2","portrait","Studio portrait"],
+  ["photo-1554080353-a576cf803bda","portrait","Behind the camera"]
+];
+var grid = document.getElementById("grid"), galCount = document.getElementById("galCount");
+grid.innerHTML = PHOTOS.map(function(p){
+  return '<figure data-cat="'+p[1]+'"><img loading="lazy" src="https://images.unsplash.com/'+p[0]+'?w=800&q=80&auto=format&fit=crop" alt="'+p[2]+' (style example photo)"><figcaption>'+p[2]+' · Style example</figcaption></figure>';
+}).join("");
+function setFilter(f){
+  var shown = 0;
+  grid.querySelectorAll("figure").forEach(function(fig){
+    var on = f === "all" || fig.getAttribute("data-cat") === f;
+    fig.classList.toggle("hide", !on); if(on) shown++;
+  });
+  galCount.textContent = shown + " photos shown";
+}
+document.querySelectorAll(".filters button").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    document.querySelectorAll(".filters button").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+    btn.setAttribute("aria-pressed","true");
+    setFilter(btn.getAttribute("data-filter"));
+  });
+});
+setFilter("all");
+
+/* booking enquiry state */
+var SERVICES = ["Wedding Photo + Film","Engagement & Pre-Wedding","Family & Maternity","Graduation & Headshots","Brand & Content","Events & Celebrations"];
+var state = { service:"Wedding Photo + Film", hours:"8 hours" };
+var svcChips = document.getElementById("svcChips");
+svcChips.innerHTML = SERVICES.map(function(s){
+  return '<button aria-pressed="'+(s===state.service)+'" data-v="'+s+'">'+s+'</button>';
+}).join("");
+
+var dateIn = document.getElementById("dateIn"), cityIn = document.getElementById("cityIn"),
+    guestIn = document.getElementById("guestIn"), guestOut = document.getElementById("guestOut"),
+    nameIn = document.getElementById("nameIn"), sendBtn = document.getElementById("sendEnquiry");
+dateIn.min = new Date().toISOString().split("T")[0];
+
+function refresh(){
+  document.getElementById("sService").textContent = state.service;
+  document.getElementById("sDate").textContent = dateIn.value
+    ? new Date(dateIn.value + "T12:00:00").toLocaleDateString("en-CA",{weekday:"long",year:"numeric",month:"long",day:"numeric"})
+    : "Pick a date";
+  document.getElementById("sCity").textContent = cityIn.value;
+  document.getElementById("sGuests").textContent = guestIn.value;
+  guestOut.textContent = guestIn.value;
+  document.getElementById("sHours").textContent = state.hours;
+  document.getElementById("sGuide").textContent = state.service.indexOf("Wedding Photo") === 0
+    ? "Avg $5,000 (Wezoree average)" : "Price on enquiry";
+  var lines = [
+    "Hello Gurpreet,",
+    "",
+    "I'd like to enquire about " + state.service + " with Vivid Impressions Studio Inc.",
+    "Date: " + (dateIn.value || "(to confirm)"),
+    "City: " + cityIn.value,
+    "Guests: " + guestIn.value,
+    "Coverage: " + state.hours,
+    nameIn.value ? "Name: " + nameIn.value : "",
+    "",
+    "Please let me know if our date is available and what a tailored quote would look like. Thank you!"
+  ].filter(Boolean).join("\n");
+  sendBtn.href = "mailto:gurpreet6565kaur@gmail.com"
+    + "?subject=" + encodeURIComponent("Booking enquiry — " + state.service + (dateIn.value ? " on " + dateIn.value : ""))
+    + "&body=" + encodeURIComponent(lines);
+}
+function chipGroup(container, key){
+  container.querySelectorAll("button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      container.querySelectorAll("button").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      state[key] = btn.getAttribute("data-v");
+      refresh();
+    });
+  });
+}
+chipGroup(svcChips, "service");
+chipGroup(document.getElementById("hrsChips"), "hours");
+[dateIn, cityIn, guestIn, nameIn].forEach(function(el){ el.addEventListener("input", refresh); el.addEventListener("change", refresh); });
+refresh();
+
+/* service cards load into enquiry */
+document.querySelectorAll(".card .pick").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    var s = btn.getAttribute("data-service");
+    svcChips.querySelectorAll("button").forEach(function(b){
+      b.setAttribute("aria-pressed", String(b.getAttribute("data-v") === s));
+    });
+    state.service = s; refresh();
+    document.getElementById("book").scrollIntoView({behavior: reduced ? "auto" : "smooth"});
+  });
+});
+
+/* finder quiz */
+var quiz = {}, quizResult = document.getElementById("quizResult");
+document.querySelectorAll(".opts").forEach(function(group){
+  var q = group.getAttribute("data-q");
+  group.querySelectorAll("button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      group.querySelectorAll("button").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      quiz[q] = btn.getAttribute("data-v");
+      if(quiz.occasion && quiz.medium && quiz.size){
+        var map = {"Wedding":"Wedding Photo + Film","Family / maternity":"Family & Maternity",
+                   "Graduation / headshots":"Graduation & Headshots","Brand / event":"Events & Celebrations"};
+        var svc = map[quiz.occasion];
+        var guide = quiz.occasion === "Wedding"
+          ? "Guide: the studio's average wedding on Wezoree is $5,000 — your tailored quote follows your enquiry."
+          : "Pricing is tailored on enquiry for this session type.";
+        quizResult.innerHTML = '<span class="demo-tag">Your match</span>'
+          + '<h3>' + svc + '</h3>'
+          + '<p>' + quiz.medium + ' coverage for a ' + quiz.size.toLowerCase() + ' day. ' + guide + '</p>'
+          + '<p style="margin-top:1.2rem"><button class="btn" id="quizGo" type="button">Load this into my enquiry</button></p>';
+        quizResult.classList.add("show");
+        document.getElementById("quizGo").addEventListener("click", function(){
+          svcChips.querySelectorAll("button").forEach(function(b){
+            b.setAttribute("aria-pressed", String(b.getAttribute("data-v") === svc));
+          });
+          state.service = svc; refresh();
+          document.getElementById("book").scrollIntoView({behavior: reduced ? "auto" : "smooth"});
+        });
+      }
+    });
+  });
+});
+
+/* FAQ accordion */
+document.querySelectorAll(".acc").forEach(function(acc){
+  var btn = acc.querySelector("button"), panel = acc.querySelector(".panel");
+  btn.addEventListener("click", function(){
+    var open = acc.classList.toggle("open");
+    btn.setAttribute("aria-expanded", String(open));
+    panel.style.maxHeight = open ? panel.scrollHeight + "px" : "0px";
+  });
+});
+
+/* contact form (honest demo state) */
+document.getElementById("contactForm").addEventListener("submit", function(ev){
+  ev.preventDefault();
+  var name = document.getElementById("cName").value.trim(),
+      email = document.getElementById("cEmail").value.trim(),
+      msg = document.getElementById("cMsg").value.trim(),
+      ok = document.getElementById("formOk");
+  if(!name || !email || !msg || email.indexOf("@") < 1){
+    ok.innerHTML = "<strong>Almost there.</strong> Please add your name, a valid email and a few lines about your day.";
+    ok.classList.add("show"); return;
+  }
+  ok.innerHTML = "<strong>Demo message received, " + name.replace(/</g,"&lt;") + ".</strong> "
+    + "On the live site this would land directly in Gurpreet's inbox at gurpreet6565kaur@gmail.com — "
+    + "nothing was sent from this demo. Prefer email now? "
+    + '<a style="color:var(--gold)" href="mailto:gurpreet6565kaur@gmail.com?subject='
+    + encodeURIComponent("Enquiry from " + name) + "&body=" + encodeURIComponent(msg) + '">Open it in your email app</a>.';
+  ok.classList.add("show");
+  ok.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"center"});
+});
+})();
+</script>
+<script data-goatcounter="https://ratanportal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

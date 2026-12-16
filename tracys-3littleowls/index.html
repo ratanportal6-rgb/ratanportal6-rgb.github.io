@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tracy's 3LittleOwls Photography | Newborn, Maternity &amp; Family, Gainesville Georgia</title>
+<meta name="description" content="Demo website for Tracy's 3LittleOwls Photography by Tracy Truslow in Gainesville, Georgia. Newborn, maternity, Fresh 48, milestone and family photography since 2015/16.">
+<meta name="theme-color" content="#3e2f2a">
+<!-- DEPLOY STEP: og:url set for planned GitHub Pages address -->
+<meta property="og:title" content="Tracy's 3LittleOwls Photography">
+<meta property="og:description" content="Newborn, maternity, Fresh 48, milestone and family photography in Gainesville, Georgia.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ratanportal6-rgb.github.io/tracys-3littleowls/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1544126592-807ade215a0b?w=1200&q=80&auto=format&fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%233e2f2a'/%3E%3Ccircle cx='23' cy='28' r='7' fill='%23fbf6ef'/%3E%3Ccircle cx='41' cy='28' r='7' fill='%23fbf6ef'/%3E%3Ccircle cx='23' cy='28' r='3' fill='%233e2f2a'/%3E%3Ccircle cx='41' cy='28' r='3' fill='%233e2f2a'/%3E%3Cpath d='M28 40h8l-4 6z' fill='%23c19a5b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400;1,9..144,500&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script data-goatcounter="https://ratanportal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+:root{
+--canvas:#fbf6ef;--panel:#fffaf3;--blush:#ead9ce;--rose:#b76e5d;--rose-d:#96543f;
+--sage:#7a8471;--sage-l:#e3e7dc;--cocoa:#3e2f2a;--cocoa2:#5d4a42;--gold:#c19a5b;
+--line:rgba(62,47,42,.16);--shadow:0 24px 60px rgba(62,47,42,.14);
+--serif:"Fraunces",Georgia,serif;--sans:"Karla",system-ui,sans-serif;
+--ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:var(--sans);background:var(--canvas);color:var(--cocoa);line-height:1.65;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.5;
+background:radial-gradient(600px 400px at 8% 0%,rgba(234,217,206,.55),transparent 60%),radial-gradient(700px 500px at 100% 30%,rgba(227,231,220,.5),transparent 60%)}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--cocoa);color:#fff;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+.wrap{width:min(1220px,92%);margin-inline:auto;position:relative;z-index:2}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:var(--rose-d)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08}
+h2{font-size:clamp(2.1rem,4.6vw,3.6rem);letter-spacing:-.01em}
+h2 em,h1 em{font-style:italic;color:var(--rose-d)}
+.lede{font-size:1.08rem;color:var(--cocoa2);max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--cocoa);color:var(--canvas);text-decoration:none;
+padding:.95rem 1.7rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid var(--cocoa);
+transition:transform .35s var(--ease),background .35s;cursor:pointer;font-family:var(--sans)}
+.btn:hover{background:var(--rose-d);border-color:var(--rose-d);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--cocoa)}
+.btn.ghost:hover{background:var(--blush);border-color:var(--blush)}
+.btn.light{background:var(--canvas);color:var(--cocoa);border-color:var(--canvas)}
+.chip{display:inline-block;background:rgba(251,246,239,.92);color:var(--cocoa2);font-size:.68rem;font-weight:700;
+letter-spacing:.14em;text-transform:uppercase;padding:.32rem .7rem;border-radius:999px}
+figure{position:relative}
+figure .chip{position:absolute;left:.8rem;bottom:.8rem;z-index:3}
+/* announcement + header */
+.announce{background:var(--cocoa);color:#f3e7da;text-align:center;padding:.55rem 1rem;font-size:.85rem;position:relative;z-index:5}
+.announce b{color:var(--gold)}
+.announce a{color:#fff;font-weight:700}
+header{position:sticky;top:0;z-index:50;background:rgba(251,246,239,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.logo svg{width:42px;height:42px;flex:none}
+.logo .name{font-family:var(--serif);font-size:1.18rem;line-height:1.1}
+.logo .name small{display:block;font-family:var(--sans);font-size:.62rem;letter-spacing:.3em;text-transform:uppercase;color:var(--rose-d);font-weight:800}
+.navlinks{display:flex;gap:1.7rem;align-items:center}
+.navlinks a{text-decoration:none;font-weight:600;font-size:.95rem}
+.navlinks a:hover{color:var(--rose-d)}
+.nav .btn{padding:.65rem 1.25rem}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:.6rem}
+.burger span{display:block;width:26px;height:2px;background:var(--cocoa);margin:6px 0}
+/* hero : offset editorial triptych */
+.hero{padding:4.2rem 0 5rem;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:3.5rem;align-items:center}
+.hero h1{font-size:clamp(2.9rem,6.2vw,5.2rem);letter-spacing:-.015em;margin:1.1rem 0 1.3rem}
+.hero .cta-row{display:flex;gap:.9rem;flex-wrap:wrap;margin-top:2rem}
+.hero-facts{display:flex;gap:2.2rem;flex-wrap:wrap;margin-top:2.6rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.hero-facts div b{font-family:var(--serif);font-size:1.7rem;font-weight:500;display:block;line-height:1}
+.hero-facts div span{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cocoa2);font-weight:700}
+.triptych{position:relative;min-height:560px}
+.triptych figure{position:absolute;overflow:hidden;box-shadow:var(--shadow)}
+.triptych img{width:100%;height:100%;object-fit:cover}
+.t-main{width:62%;height:520px;left:8%;top:0;border-radius:999px 999px 22px 22px;z-index:2}
+.t-left{width:42%;height:300px;left:0;bottom:0;border-radius:20px;z-index:3;border:6px solid var(--canvas)}
+.t-right{width:40%;height:340px;right:0;top:120px;border-radius:999px 999px 20px 20px;z-index:1}
+.owl-badge{position:absolute;right:6%;bottom:26px;z-index:4;background:var(--cocoa);color:var(--canvas);
+border-radius:50%;width:128px;height:128px;display:grid;place-items:center;text-align:center;padding:1rem;
+font-family:var(--serif);font-style:italic;font-size:.95rem;line-height:1.25;animation:floaty 6s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+.side-label{position:absolute;left:-42px;top:50%;transform:rotate(180deg) translateY(50%);writing-mode:vertical-rl;
+letter-spacing:.4em;text-transform:uppercase;font-size:.68rem;font-weight:800;color:var(--sage)}
+/* marquee */
+.marquee{background:var(--sage);color:#f4f6ef;overflow:hidden;padding:.8rem 0;transform:rotate(-.6deg) scale(1.02)}
+.marquee-track{display:flex;gap:2.6rem;white-space:nowrap;width:max-content;animation:scrollx 30s linear infinite;
+font-family:var(--serif);font-style:italic;font-size:1.15rem}
+@keyframes scrollx{to{transform:translateX(-50%)}}
+/* chapters */
+section{padding:5.5rem 0;position:relative}
+.chapter{display:flex;align-items:baseline;gap:1.2rem;margin-bottom:1rem}
+.chapter .no{font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--gold)}
+.chapter .rule{flex:1;height:1px;background:var(--line)}
+/* about */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3.5rem;align-items:center}
+.about-photo{border-radius:999px 999px 24px 24px;overflow:hidden;height:540px;box-shadow:var(--shadow)}
+.about-photo img{width:100%;height:100%;object-fit:cover}
+.about-copy p{color:var(--cocoa2);margin-top:1.1rem;max-width:58ch}
+.sign{font-family:var(--serif);font-style:italic;font-size:1.9rem;margin-top:1.6rem;color:var(--rose-d)}
+.spec-list{display:grid;grid-template-columns:1fr 1fr;gap:.7rem 1.6rem;margin-top:1.8rem;list-style:none}
+.spec-list li{display:flex;gap:.6rem;align-items:center;font-weight:600}
+.spec-list li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none}
+/* sessions */
+#sessions{background:linear-gradient(180deg,var(--blush) 0%,#f3e4d8 100%);border-radius:48px;margin:0 1.2rem}
+.price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.6rem}
+.price-card{background:var(--panel);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;
+box-shadow:0 14px 34px rgba(62,47,42,.1);transition:transform .4s var(--ease)}
+.price-card:hover{transform:translateY(-6px)}
+.price-card figure{height:190px;overflow:hidden}
+.price-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.price-card:hover figure img{transform:scale(1.06)}
+.price-body{padding:1.4rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.price-body h3{font-size:1.45rem}
+.price-body p{color:var(--cocoa2);font-size:.94rem;flex:1}
+.price-row{display:flex;align-items:baseline;gap:.5rem;border-top:1px dashed var(--line);padding-top:.9rem}
+.price-row .amount{font-family:var(--serif);font-size:2rem;color:var(--rose-d)}
+.price-row .per{font-size:.8rem;color:var(--cocoa2);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.price-card .pick{margin-top:.6rem;text-align:center}
+.tag{align-self:flex-start;background:var(--sage-l);color:#4c5744;font-size:.68rem;font-weight:800;letter-spacing:.14em;
+text-transform:uppercase;padding:.3rem .65rem;border-radius:999px}
+.tag.hot{background:var(--rose);color:#fff}
+.retainer-note{margin-top:1.6rem;background:rgba(255,250,243,.75);border:1px dashed var(--rose);border-radius:18px;
+padding:1.1rem 1.4rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
+.retainer-note b{font-family:var(--serif);font-size:1.25rem}
+.more-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1.2rem}
+.mini-card{border:1px solid var(--line);border-radius:20px;padding:1.3rem;background:rgba(255,250,243,.6)}
+.mini-card h3{font-size:1.25rem;margin-bottom:.35rem}
+.mini-card p{font-size:.92rem;color:var(--cocoa2)}
+.mini-card .enq{margin-top:.7rem;font-weight:800;color:var(--rose-d);font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+/* gallery */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin:2rem 0 1.6rem}
+.filter-btn{border:1px solid var(--line);background:var(--panel);padding:.6rem 1.25rem;border-radius:999px;
+font-family:var(--sans);font-weight:700;cursor:pointer;transition:all .3s}
+.filter-btn:hover{border-color:var(--rose)}
+.filter-btn.active{background:var(--cocoa);color:var(--canvas);border-color:var(--cocoa)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.g-item{border-radius:20px;overflow:hidden;height:300px;cursor:pointer;border:0;padding:0;background:none;text-align:left}
+.g-item:nth-child(3n){border-radius:999px 999px 20px 20px}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.g-item:hover img{transform:scale(1.07)}
+.g-item.hide{display:none}
+.g-cap{position:absolute;left:.8rem;right:.8rem;bottom:.8rem;display:flex;justify-content:space-between;gap:.5rem;z-index:3}
+.g-cap .chip{position:static}
+.gallery-note{margin-top:1.2rem;color:var(--cocoa2);font-size:.92rem}
+.lightbox{position:fixed;inset:0;background:rgba(43,32,28,.92);z-index:100;display:none;place-items:center;padding:1.5rem}
+.lightbox.open{display:grid}
+.lightbox img{max-height:82vh;border-radius:18px}
+.lightbox figcaption{color:#f3e7da;text-align:center;margin-top:1rem;font-family:var(--serif);font-style:italic;font-size:1.15rem}
+.lb-close{position:absolute;top:1.2rem;right:1.2rem;background:var(--canvas);border:0;width:46px;height:46px;border-radius:50%;font-size:1.2rem;cursor:pointer}
+/* booking */
+#booking{background:var(--cocoa);color:#f6ecdf;border-radius:48px;margin:0 1.2rem}
+#booking h2 em{color:var(--gold)}
+#booking .lede{color:#d8c6b6}
+#booking .chapter .rule{background:rgba(246,236,223,.2)}
+.book-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:2.5rem;margin-top:2.6rem;align-items:start}
+.book-step{background:rgba(251,246,239,.06);border:1px solid rgba(246,236,223,.16);border-radius:24px;padding:1.7rem;margin-bottom:1.3rem}
+.book-step h3{font-size:1.5rem;margin-bottom:.4rem}
+.book-step h3 .n{color:var(--gold);font-style:italic;margin-right:.5rem}
+.book-step>p{color:#d8c6b6;font-size:.95rem;margin-bottom:1.2rem}
+.session-options{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.opt{border:1px solid rgba(246,236,223,.25);border-radius:16px;padding:1rem 1.1rem;cursor:pointer;display:flex;
+justify-content:space-between;gap:1rem;align-items:center;transition:all .3s;background:transparent;color:inherit;text-align:left;font-family:var(--sans);width:100%}
+.opt:hover{border-color:var(--gold)}
+.opt.selected{background:var(--canvas);color:var(--cocoa);border-color:var(--canvas)}
+.opt b{font-family:var(--serif);font-weight:500;font-size:1.12rem;display:block;line-height:1.25}
+.opt small{opacity:.75}
+.opt .amt{font-family:var(--serif);font-size:1.4rem;white-space:nowrap}
+.addons{display:grid;gap:.7rem}
+.addon{display:flex;gap:.9rem;align-items:flex-start;border:1px dashed rgba(246,236,223,.3);border-radius:16px;padding:1rem 1.1rem;cursor:pointer}
+.addon input{width:20px;height:20px;accent-color:var(--gold);margin-top:.2rem;flex:none}
+.addon b{display:block}
+.addon small{color:#d8c6b6}
+.addon .enq{margin-left:auto;font-size:.72rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);white-space:nowrap;padding-top:.3rem}
+.month-tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.month-tab{border:1px solid rgba(246,236,223,.3);background:transparent;color:inherit;padding:.55rem 1.15rem;border-radius:999px;cursor:pointer;font-family:var(--sans);font-weight:700}
+.month-tab.active{background:var(--gold);color:var(--cocoa);border-color:var(--gold)}
+.month-tab.soldout{opacity:.55;text-decoration:line-through}
+.cal-head,.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:.45rem}
+.cal-head span{text-align:center;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:#cbb49f;font-weight:800;padding-bottom:.3rem}
+.day{aspect-ratio:1;border-radius:50%;border:1px solid rgba(246,236,223,.22);background:transparent;color:inherit;
+cursor:pointer;font-family:var(--sans);font-weight:700;font-size:.95rem;transition:all .25s;display:grid;place-items:center}
+.day:hover:not(:disabled){border-color:var(--gold);transform:scale(1.08)}
+.day:disabled{opacity:.28;cursor:not-allowed;text-decoration:line-through}
+.day.empty{border:0;cursor:default}
+.day.selected{background:var(--rose);border-color:var(--rose);color:#fff;transform:scale(1.08)}
+.slots{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.slot{border:1px solid rgba(246,236,223,.3);background:transparent;color:inherit;padding:.6rem 1.2rem;border-radius:999px;cursor:pointer;font-family:var(--sans);font-weight:700}
+.slot:hover:not(:disabled){border-color:var(--gold)}
+.slot:disabled{opacity:.3;cursor:not-allowed;text-decoration:line-through}
+.slot.selected{background:var(--canvas);color:var(--cocoa)}
+.demo-label{display:inline-block;background:rgba(193,154,91,.2);color:var(--gold);border:1px dashed var(--gold);
+font-size:.68rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;padding:.3rem .7rem;border-radius:999px;margin-bottom:1rem}
+.summary{position:sticky;top:110px;background:var(--canvas);color:var(--cocoa);border-radius:26px;padding:1.9rem;box-shadow:var(--shadow)}
+.summary h3{font-size:1.6rem;margin-bottom:1.1rem}
+.sum-row{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px dashed var(--line);font-size:.96rem}
+.sum-row span:first-child{color:var(--cocoa2)}
+.sum-row b{text-align:right}
+.sum-total{display:flex;justify-content:space-between;align-items:baseline;padding:1rem 0 .2rem}
+.sum-total .amt{font-family:var(--serif);font-size:2.3rem;color:var(--rose-d)}
+.summary .btn{width:100%;justify-content:center;margin-top:1.1rem}
+.summary .fine{font-size:.82rem;color:var(--cocoa2);margin-top:.9rem;text-align:center}
+#addonSummary{font-size:.9rem;color:var(--cocoa2)}
+/* steps + faq */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.6rem}
+.step{border-top:2px solid var(--gold);padding-top:1.3rem}
+.step .no{font-family:var(--serif);font-style:italic;font-size:2.4rem;color:var(--rose)}
+.step h3{font-size:1.4rem;margin:.4rem 0}
+.step p{color:var(--cocoa2)}
+.faq-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:3.5rem;align-items:start}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{width:100%;background:none;border:0;text-align:left;padding:1.25rem 2.2rem 1.25rem 0;cursor:pointer;
+font-family:var(--serif);font-size:1.22rem;color:var(--cocoa);position:relative}
+.faq-q::after{content:"+";position:absolute;right:.3rem;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--rose);transition:transform .35s}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+.faq-a p{padding:0 0 1.3rem;color:var(--cocoa2);max-width:60ch}
+/* enquiry */
+#enquire{background:linear-gradient(180deg,var(--sage-l),#eef1e7);border-radius:48px;margin:0 1.2rem}
+.enq-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:3.5rem;align-items:start}
+.enq-photo{border-radius:24px 999px 24px 24px;overflow:hidden;height:520px;box-shadow:var(--shadow)}
+.enq-photo img{width:100%;height:100%;object-fit:cover}
+.contact-line{margin-top:1.4rem;font-size:1.05rem}
+.contact-line a{font-weight:800;color:var(--rose-d);word-break:break-all}
+form.enquiry{background:var(--panel);border-radius:26px;padding:2rem;box-shadow:var(--shadow)}
+.field{margin-bottom:1.1rem}
+.field label{display:block;font-weight:800;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.45rem}
+.field input,.field select,.field textarea{width:100%;padding:.9rem 1rem;border:1px solid var(--line);border-radius:14px;
+font-family:var(--sans);font-size:1rem;background:#fff;color:var(--cocoa)}
+.field textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-msg{display:none;border-radius:16px;padding:1.1rem 1.3rem;margin-top:1.1rem}
+.form-msg.ok{display:block;background:var(--sage-l);border:1px solid var(--sage)}
+.form-msg.err{display:block;background:#f7e3dc;border:1px solid var(--rose)}
+.form-msg a{font-weight:800;color:var(--rose-d)}
+/* footer */
+footer{background:var(--cocoa);color:#e9dccb;padding:4rem 0 2.2rem;margin-top:5.5rem}
+.foot-grid{display:flex;justify-content:space-between;gap:2.5rem;flex-wrap:wrap}
+footer .logo .name{color:var(--canvas)}
+footer a{color:#fff}
+.foot-links{display:flex;gap:1.6rem;flex-wrap:wrap}
+.foot-links a{text-decoration:none;font-weight:600}
+.disclaimer{border-top:1px solid rgba(246,236,223,.18);margin-top:2.4rem;padding-top:1.4rem;font-size:.85rem;color:#c9b4a1;max-width:90ch}
+/* reveal */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}
+.reveal{opacity:1;transform:none}
+}
+@media(max-width:1020px){
+.price-grid,.more-grid,.gallery{grid-template-columns:repeat(2,1fr)}
+.hero-grid,.about-grid,.book-grid,.faq-grid,.enq-grid{grid-template-columns:1fr}
+.triptych{min-height:500px;max-width:560px}
+.summary{position:static}
+.steps{grid-template-columns:1fr}
+.navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:var(--canvas);flex-direction:column;
+padding:1.2rem 4%;border-bottom:1px solid var(--line);align-items:flex-start}
+.navlinks.open{display:flex}
+.burger{display:block}
+.side-label{display:none}
+}
+@media(max-width:600px){
+section{padding:3.8rem 0}
+.price-grid,.more-grid,.session-options,.two,.spec-list{grid-template-columns:1fr}
+.gallery{grid-template-columns:1fr 1fr;gap:.7rem}
+.g-item{height:210px}
+.triptych{min-height:430px}
+.t-main{height:400px}.t-left{height:220px}.t-right{height:250px;top:90px}
+.owl-badge{width:104px;height:104px;font-size:.82rem}
+#sessions,#booking,#enquire{margin:0 .5rem;border-radius:32px}
+.about-photo,.enq-photo{height:400px}
+.hero{padding-top:2.6rem}
+.day{font-size:.85rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#sessions">Skip to sessions and prices</a>
+<div class="announce">November 2026 newborn sessions are <b>sold out</b>. Planning a due date after that? <a href="#booking">Check the booking diary</a></div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Tracy's 3LittleOwls Photography home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#3e2f2a"/><circle cx="23" cy="28" r="7" fill="#fbf6ef"/><circle cx="41" cy="28" r="7" fill="#fbf6ef"/><circle cx="23" cy="28" r="3" fill="#3e2f2a"/><circle cx="41" cy="28" r="3" fill="#3e2f2a"/><path d="M28 40h8l-4 6z" fill="#c19a5b"/></svg>
+      <span class="name">Tracy's 3LittleOwls<small>Photography · Gainesville, GA</small></span>
+    </a>
+    <nav class="navlinks" id="navLinks" aria-label="Main">
+      <a href="#about">Meet Tracy</a><a href="#sessions">Sessions &amp; Prices</a><a href="#gallery">Gallery</a>
+      <a href="#faq">Questions</a><a class="btn" href="#booking">Book a Session</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="hero wrap">
+  <span class="side-label">Newborn · Maternity · Fresh 48 · Milestones · Family</span>
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow">Gainesville, Georgia · Since 2015/16</p>
+      <h1>The first days, kept <em>soft</em> forever.</h1>
+      <p class="lede">Tracy Truslow photographs the chapters that pass in a blink: the bump, the first 48 hours, the sleepy newborn curl, the milestones and the family you are becoming. Calm, unhurried sessions in Gainesville, Georgia.</p>
+      <div class="cta-row">
+        <a class="btn" href="#booking">Reserve your due date</a>
+        <a class="btn ghost" href="#sessions">See sessions &amp; prices</a>
+      </div>
+      <div class="hero-facts">
+        <div><b>2015/16</b><span>Photographing since</span></div>
+        <div><b>$275</b><span>Newborn Mini from</span></div>
+        <div><b>$50</b><span>Retainer to reserve</span></div>
+        <div><b>Sold out</b><span>November 2026 newborn</span></div>
+      </div>
+    </div>
+    <div class="triptych" aria-label="Style example photographs">
+      <figure class="t-right"><img src="https://images.unsplash.com/photo-1493894473891-10fc1e5dbd22?w=800&q=80&auto=format&fit=crop" alt="Style example of a maternity portrait with hands forming a heart" fetchpriority="high"><span class="chip">Style example</span></figure>
+      <figure class="t-main"><img src="https://images.unsplash.com/photo-1544126592-807ade215a0b?w=1000&q=80&auto=format&fit=crop" alt="Style example of a sleeping newborn portrait" fetchpriority="high"><span class="chip">Style example</span></figure>
+      <figure class="t-left"><img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=800&q=80&auto=format&fit=crop" alt="Style example of tiny newborn feet in a soft wrap" loading="lazy"><span class="chip">Style example</span></figure>
+      <div class="owl-badge">three little owls, one growing family</div>
+    </div>
+  </div>
+</div>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack">
+<span>newborn</span><span>·</span><span>maternity</span><span>·</span><span>fresh 48</span><span>·</span><span>milestones</span><span>·</span><span>family minis</span><span>·</span><span>gainesville, georgia</span><span>·</span>
+</div></div>
+
+<!-- ABOUT -->
+<section id="about"><div class="wrap">
+  <div class="chapter reveal"><span class="no">01</span><span class="eyebrow">Meet your photographer</span><span class="rule"></span></div>
+  <div class="about-grid">
+    <figure class="about-photo reveal"><img src="https://images.unsplash.com/photo-1543342384-1f1350e27861?w=1000&q=80&auto=format&fit=crop" alt="Style example of new parents holding their newborn by a window" loading="lazy"><span class="chip">Style example</span></figure>
+    <div class="about-copy reveal">
+      <h2>Hello, I am <em>Tracy</em>.</h2>
+      <p>I am Tracy Truslow, the photographer behind Tracy's 3LittleOwls Photography here in Gainesville, Georgia. Since 2015/16 I have been photographing mothers, newborns and growing families through their earliest chapters.</p>
+      <p>Newborn months fill quickly. November 2026 newborn sessions have already sold out, along with popular combinations like Bump-to-Baby and the Christmas minis, so the kindest time to write is while you are still expecting, with your due date in hand.</p>
+      <ul class="spec-list">
+        <li>Newborn sessions</li><li>Maternity portraits</li><li>Fresh 48 hospital visits</li>
+        <li>Milestone sessions</li><li>Family minis</li><li>Bump-to-Baby combinations</li>
+      </ul>
+      <p class="sign">Tracy Truslow</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- SESSIONS -->
+<section id="sessions"><div class="wrap">
+  <div class="chapter reveal"><span class="no">02</span><span class="eyebrow">Sessions &amp; prices</span><span class="rule"></span></div>
+  <h2 class="reveal">Choose the chapter <em>you are in</em>.</h2>
+  <p class="lede reveal" style="margin-top:1rem">Four newborn collections with clear, published prices. A $50 retainer reserves your place in the diary, and the balance is simply the session price minus that retainer.</p>
+
+  <div class="price-grid">
+    <article class="price-card reveal">
+      <figure><img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=800&q=80&auto=format&fit=crop" alt="Style example of newborn feet for the Newborn Mini session" loading="lazy"><span class="chip">Style example</span></figure>
+      <div class="price-body"><span class="tag">Just baby</span><h3>Newborn Mini</h3>
+      <p>A gentle mini session focused on your newborn alone, all the sleepy details before they change.</p>
+      <div class="price-row"><span class="amount">$275</span><span class="per">session</span></div>
+      <a class="btn ghost pick" href="#booking" data-pick="mini">Pick Newborn Mini</a></div>
+    </article>
+    <article class="price-card reveal">
+      <figure><img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=800&q=80&auto=format&fit=crop" alt="Style example of a mother with her baby and toddler for Baby and Me" loading="lazy"><span class="chip">Style example</span></figure>
+      <div class="price-body"><span class="tag">Mother &amp; baby</span><h3>Baby + Me Mini</h3>
+      <p>You and your baby together, the way your little one will one day love to see you: close, calm and in the frame.</p>
+      <div class="price-row"><span class="amount">$350</span><span class="per">session</span></div>
+      <a class="btn ghost pick" href="#booking" data-pick="babyme">Pick Baby + Me</a></div>
+    </article>
+    <article class="price-card reveal">
+      <figure><img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=800&q=80&auto=format&fit=crop" alt="Style example of a family portrait for the Family Newborn Mini" loading="lazy"><span class="chip">Style example</span></figure>
+      <div class="price-body"><span class="tag hot">Family favourite</span><h3>Family Newborn Mini</h3>
+      <p>Your newborn with the whole family in a mini session, siblings and proud parents included.</p>
+      <div class="price-row"><span class="amount">$450</span><span class="per">session</span></div>
+      <a class="btn ghost pick" href="#booking" data-pick="familymini">Pick Family Mini</a></div>
+    </article>
+    <article class="price-card reveal">
+      <figure><img src="https://images.unsplash.com/photo-1543342384-1f1350e27861?w=800&q=80&auto=format&fit=crop" alt="Style example of parents with newborn for the Family Newborn Full session" loading="lazy"><span class="chip">Style example</span></figure>
+      <div class="price-body"><span class="tag">The full story</span><h3>Family Newborn Full</h3>
+      <p>The complete family newborn session with room to slow down, settle baby and tell the whole first chapter.</p>
+      <div class="price-row"><span class="amount">$650</span><span class="per">session</span></div>
+      <a class="btn ghost pick" href="#booking" data-pick="familyfull">Pick Family Full</a></div>
+    </article>
+  </div>
+
+  <div class="retainer-note reveal"><b>$50 retainer</b><span>reserves your newborn place in Tracy's diary. November 2026 is sold out, so early due-date enquiries matter.</span><a class="btn" href="#booking" style="margin-left:auto">Start a booking</a></div>
+
+  <div class="more-grid">
+    <article class="mini-card reveal"><h3>Maternity</h3><p>The quiet before, photographed while you are still carrying your little one.</p><p class="enq">Price on enquiry</p></article>
+    <article class="mini-card reveal"><h3>Fresh 48</h3><p>The first 48 hours, tiny fingers, hospital bracelets and all, before you head home.</p><p class="enq">Price on enquiry</p></article>
+    <article class="mini-card reveal"><h3>Milestones</h3><p>Sitting, smiling, first birthday and every proud little stage between.</p><p class="enq">Price on enquiry</p></article>
+    <article class="mini-card reveal"><h3>Family Minis</h3><p>Seasonal family minis, including the Christmas minis that sell out each year.</p><p class="enq">Price on enquiry</p></article>
+  </div>
+</div></section>
+
+<!-- GALLERY -->
+<section id="gallery"><div class="wrap">
+  <div class="chapter reveal"><span class="no">03</span><span class="eyebrow">Gallery</span><span class="rule"></span></div>
+  <h2 class="reveal">Little owls, <em>every stage</em>.</h2>
+  <div class="filters reveal" role="group" aria-label="Filter gallery">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="newborn">Newborn</button>
+    <button class="filter-btn" data-filter="maternity">Maternity</button>
+    <button class="filter-btn" data-filter="family">Family</button>
+    <button class="filter-btn" data-filter="milestones">Milestones</button>
+  </div>
+  <div class="gallery" id="galleryGrid">
+    <button class="g-item" data-cat="newborn" data-title="Sleepy newborn portrait"><img src="https://images.unsplash.com/photo-1544126592-807ade215a0b?w=800&q=80&auto=format&fit=crop" alt="Style example, sleepy newborn portrait" loading="lazy"><span class="g-cap"><span class="chip">Newborn</span><span class="chip">Style example</span></span></button>
+    <button class="g-item" data-cat="maternity" data-title="Maternity heart hands"><img src="https://images.unsplash.com/photo-1493894473891-10fc1e5dbd22?w=800&q=80&auto=format&fit=crop" alt="Style example, maternity portrait with heart hands" loading="lazy"><span class="g-cap"><span class="chip">Maternity</span><span class="chip">Style example</span></span></button>
+    <button class="g-item" data-cat="family" data-title="Family in the field"><img src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?w=800&q=80&auto=format&fit=crop" alt="Style example, family walking in a field" loading="lazy"><span class="g-cap"><span class="chip">Family</span><span class="chip">Style example</span></span></button>
+    <button class="g-item" data-cat="milestones" data-title="Baby tummy time"><img src="https://images.unsplash.com/photo-1566004100631-35d015d6a491?w=800&q=80&auto=format&fit=crop" alt="Style example, baby milestone portrait" loading="lazy"><span class="g-cap"><span class="chip">Milestones</span><span class="chip">Style example</span></span></button>
+    <button class="g-item" data-cat="newborn" data-title="Tiny feet, soft wrap"><img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?w=800&q=80&auto=format&fit=crop" alt="Style example, newborn feet in a wrap" loading="lazy"><span class="g-cap"><span class="chip">Newborn</span><span class="chip">Style example</span></span></button>
+    <button class="g-item" data-cat="family" data-title="Mother and child by the sea"><img src="https://images.unsplash.com/photo-1531983412531-1f49a365ffed?w=800&q=80&auto=format&fit=crop" alt="Style example, mother holding her child by the sea" loading="lazy"><span class="g-cap"><span class="chip">Family</span><span class="chip">Style example</span></span></button>
+    <button class="g-item" data-cat="milestones" data-title="First tastes"><img src="https://images.unsplash.com/photo-1491013516836-7db643ee125a?w=800&q=80&auto=format&fit=crop" alt="Style example, baby milestone close up" loading="lazy"><span class="g-cap"><span class="chip">Milestones</span><span class="chip">Style example</span></span></button>
+    <button class="g-item" data-cat="newborn" data-title="Fresh 48, first hold"><img src="https://images.unsplash.com/photo-1543342384-1f1350e27861?w=800&q=80&auto=format&fit=crop" alt="Style example, parents holding newborn" loading="lazy"><span class="g-cap"><span class="chip">Fresh 48</span><span class="chip">Style example</span></span></button>
+    <button class="g-item" data-cat="milestones" data-title="Little bear milestone"><img src="https://images.unsplash.com/photo-1522771930-78848d9293e8?w=800&q=80&auto=format&fit=crop" alt="Style example, baby in a bear suit milestone" loading="lazy"><span class="g-cap"><span class="chip">Milestones</span><span class="chip">Style example</span></span></button>
+    <button class="g-item" data-cat="family" data-title="Dad and his little owls"><img src="https://images.unsplash.com/photo-1609220136736-443140cffec6?w=800&q=80&auto=format&fit=crop" alt="Style example, father with two children" loading="lazy"><span class="g-cap"><span class="chip">Family</span><span class="chip">Style example</span></span></button>
+    <button class="g-item" data-cat="milestones" data-title="Toddler giggles"><img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?w=800&q=80&auto=format&fit=crop" alt="Style example, laughing toddler milestone" loading="lazy"><span class="g-cap"><span class="chip">Milestones</span><span class="chip">Style example</span></span></button>
+    <button class="g-item" data-cat="family" data-title="Mama and her two"><img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?w=800&q=80&auto=format&fit=crop" alt="Style example, mother with baby and toddler at home" loading="lazy"><span class="g-cap"><span class="chip">Family</span><span class="chip">Style example</span></span></button>
+  </div>
+  <p class="gallery-note">Photographs on this demo are labelled style examples showing the kind of session Tracy offers. On the live website they are replaced with Tracy's own portfolio.</p>
+</div></section>
+
+<!-- BOOKING -->
+<section id="booking"><div class="wrap">
+  <div class="chapter reveal"><span class="no">04</span><span class="eyebrow" style="color:var(--gold)">Booking diary</span><span class="rule"></span></div>
+  <h2 class="reveal">Reserve around <em>your due date</em>.</h2>
+  <p class="lede reveal" style="margin-top:1rem">Try the booking flow: pick a session, add the chapters you love, choose a demo date and time, and see exactly what the $50 retainer covers.</p>
+
+  <div class="book-grid">
+    <div>
+      <div class="book-step reveal">
+        <h3><span class="n">1.</span>Pick your session</h3>
+        <p>Published newborn prices. Your total updates as you choose.</p>
+        <div class="session-options" id="sessionOptions">
+          <button type="button" class="opt selected" data-id="mini" data-name="Newborn Mini" data-price="275"><span><b>Newborn Mini</b><small>Just baby</small></span><span class="amt">$275</span></button>
+          <button type="button" class="opt" data-id="babyme" data-name="Baby + Me Mini" data-price="350"><span><b>Baby + Me Mini</b><small>Mother and baby</small></span><span class="amt">$350</span></button>
+          <button type="button" class="opt" data-id="familymini" data-name="Family Newborn Mini" data-price="450"><span><b>Family Newborn Mini</b><small>Whole family, mini</small></span><span class="amt">$450</span></button>
+          <button type="button" class="opt" data-id="familyfull" data-name="Family Newborn Full" data-price="650"><span><b>Family Newborn Full</b><small>The full story</small></span><span class="amt">$650</span></button>
+        </div>
+      </div>
+
+      <div class="book-step reveal">
+        <h3><span class="n">2.</span>Add a chapter</h3>
+        <p>These are priced on enquiry, so they join your enquiry list and never sneak into the total.</p>
+        <div class="addons" id="addons">
+          <label class="addon"><input type="checkbox" value="Maternity session"><span><b>Maternity session</b><small>Before baby arrives, the Bump-to-Baby beginning.</small></span><span class="enq">Price on enquiry</span></label>
+          <label class="addon"><input type="checkbox" value="Fresh 48 session"><span><b>Fresh 48 session</b><small>The first 48 hours, in hospital or at home.</small></span><span class="enq">Price on enquiry</span></label>
+          <label class="addon"><input type="checkbox" value="Milestone session"><span><b>Milestone session</b><small>A later stage to look forward to.</small></span><span class="enq">Price on enquiry</span></label>
+          <label class="addon"><input type="checkbox" value="Family mini"><span><b>Family mini</b><small>A seasonal mini for the whole family.</small></span><span class="enq">Price on enquiry</span></label>
+        </div>
+      </div>
+
+      <div class="book-step reveal">
+        <h3><span class="n">3.</span>Choose a date &amp; time</h3>
+        <span class="demo-label">Demo diary, Tracy confirms real availability</span>
+        <p>November 2026 newborn sessions are sold out. Pick a demo date in the months after, then a time.</p>
+        <div class="month-tabs" id="monthTabs">
+          <button type="button" class="month-tab soldout" disabled title="Sold out">Nov 2026 · Sold out</button>
+          <button type="button" class="month-tab active" data-month="2026-12">Dec 2026</button>
+          <button type="button" class="month-tab" data-month="2027-1">Jan 2027</button>
+          <button type="button" class="month-tab" data-month="2027-2">Feb 2027</button>
+        </div>
+        <div class="cal-head"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+        <div class="cal" id="calendar" aria-label="Demo booking calendar"></div>
+        <div class="slots" id="slots" aria-label="Demo time slots"></div>
+      </div>
+    </div>
+
+    <aside class="summary reveal" aria-live="polite">
+      <span class="demo-label" style="background:var(--blush);color:var(--rose-d);border-color:var(--rose)">Demo summary</span>
+      <h3>Your booking</h3>
+      <div class="sum-row"><span>Session</span><b id="sumSession">Newborn Mini</b></div>
+      <div class="sum-row"><span>Demo date</span><b id="sumDate">Pick a date</b></div>
+      <div class="sum-row"><span>Demo time</span><b id="sumTime">Pick a time</b></div>
+      <div class="sum-row"><span>Added chapters</span><b id="addonSummary">None yet</b></div>
+      <div class="sum-total"><span>Session total</span><span class="amt" id="sumTotal">$275</span></div>
+      <div class="sum-row"><span>Retainer to reserve</span><b>$50</b></div>
+      <div class="sum-row"><span>Balance after retainer</span><b id="sumBalance">$225</b></div>
+      <a class="btn" href="#enquire" id="toEnquiry">Continue to enquiry</a>
+      <p class="fine">Demo only, no payment is taken here. On the live site the $50 retainer step connects to Tracy's booking, and she confirms your real date herself.</p>
+    </aside>
+  </div>
+</div></section>
+
+<!-- HOW IT WORKS + FAQ -->
+<section id="faq"><div class="wrap">
+  <div class="chapter reveal"><span class="no">05</span><span class="eyebrow">How booking works</span><span class="rule"></span></div>
+  <h2 class="reveal">Three gentle <em>steps</em>.</h2>
+  <div class="steps">
+    <div class="step reveal"><span class="no">one</span><h3>Send your due date</h3><p>Use the enquiry form below with your due date or the session you have in mind. Early is kind, newborn months sell out.</p></div>
+    <div class="step reveal"><span class="no">two</span><h3>Reserve with $50</h3><p>A $50 retainer reserves your place in Tracy's diary. Your balance is the session price minus that retainer, shown clearly above.</p></div>
+    <div class="step reveal"><span class="no">three</span><h3>Meet your little owl</h3><p>Tracy confirms the real date with you as baby arrives, then photographs the chapter while it is still brand new.</p></div>
+  </div>
+
+  <div class="faq-grid" style="margin-top:5rem">
+    <div class="reveal">
+      <p class="eyebrow">Questions</p>
+      <h2 style="margin-top:.8rem">Before you <em>write</em>.</h2>
+      <p class="lede" style="margin-top:1rem">Anything else on your mind, ask Tracy directly at <a href="mailto:Tracys3LittleOwls@gmail.com" style="font-weight:800;color:var(--rose-d)">Tracys3LittleOwls@gmail.com</a>.</p>
+      <figure style="border-radius:24px;overflow:hidden;height:300px;margin-top:2rem;box-shadow:var(--shadow)">
+        <img src="https://images.unsplash.com/photo-1604467794349-0b74285de7e7?w=900&q=80&auto=format&fit=crop" alt="Style example of soft baby clothes ready for a session" loading="lazy" style="width:100%;height:100%;object-fit:cover">
+        <span class="chip">Style example</span>
+      </figure>
+    </div>
+    <div class="reveal" id="faqList">
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">When should I book my newborn session?</button><div class="faq-a"><p>As early as you comfortably can. Tracy's newborn months are limited and November 2026 has already sold out, so sending your due date during pregnancy gives you the best chance of a place. Tracy confirms the exact session date with you once baby is here.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">How does the $50 retainer work?</button><div class="faq-a"><p>The $50 retainer reserves your newborn place in the diary. It comes off your session price, so a $275 Newborn Mini leaves a $225 balance, a $450 Family Newborn Mini leaves $400, and so on. The booking summary above does the maths for you.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">What if my due-date month is sold out?</button><div class="faq-a"><p>Write anyway. November 2026 newborn sessions are sold out, but Tracy can tell you honestly what is possible, whether that is a later session type, a milestone booking, or first word when a new month opens.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Do you photograph more than newborns?</button><div class="faq-a"><p>Yes. Alongside newborn sessions Tracy photographs maternity, Fresh 48 in the first two days, milestones as your baby grows, and family minis, including seasonal minis that tend to sell out.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Where are sessions held?</button><div class="faq-a"><p>Tracy's 3LittleOwls Photography is based in Gainesville, Georgia. Tell her where you are and what session you are dreaming of in your enquiry, and she will confirm the details with you directly.</p></div></div>
+      <div class="faq-item"><button class="faq-q" aria-expanded="false">Are the photos on this page Tracy's?</button><div class="faq-a"><p>Not yet. This is a demo website, so every photograph is a labelled style example showing the kind of session on offer. On Tracy's live website, her own portfolio takes their place.</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- ENQUIRY -->
+<section id="enquire"><div class="wrap">
+  <div class="chapter reveal"><span class="no">06</span><span class="eyebrow">Enquire</span><span class="rule"></span></div>
+  <div class="enq-grid">
+    <div class="reveal">
+      <h2>Tell Tracy about <em>your little owl</em>.</h2>
+      <p class="lede" style="margin-top:1rem">Due date, session dreams, questions, all of it. Your booking choices from above travel with your message.</p>
+      <p class="contact-line">Prefer email? Write to<br><a href="mailto:Tracys3LittleOwls@gmail.com">Tracys3LittleOwls@gmail.com</a></p>
+      <figure class="enq-photo" style="margin-top:2rem"><img src="https://images.unsplash.com/photo-1492725764893-90b379c2b6e7?w=1000&q=80&auto=format&fit=crop" alt="Style example of a mother lifting her baby in soft light" loading="lazy"><span class="chip">Style example</span></figure>
+    </div>
+    <form class="enquiry reveal" id="enquiryForm" novalidate>
+      <span class="demo-label" style="background:var(--sage-l);color:#4c5744;border-color:var(--sage)">Demo form</span>
+      <div class="two">
+        <div class="field"><label for="fName">Your name</label><input id="fName" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>
+        <div class="field"><label for="fEmail">Your email</label><input id="fEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+      </div>
+      <div class="two">
+        <div class="field"><label for="fSession">Session</label>
+          <select id="fSession" name="session">
+            <option>Newborn Mini, $275</option><option>Baby + Me Mini, $350</option>
+            <option>Family Newborn Mini, $450</option><option>Family Newborn Full, $650</option>
+            <option>Maternity, price on enquiry</option><option>Fresh 48, price on enquiry</option>
+            <option>Milestones, price on enquiry</option><option>Family mini, price on enquiry</option>
+          </select></div>
+        <div class="field"><label for="fDue">Due date or preferred date</label><input id="fDue" name="due" type="date"></div>
+      </div>
+      <div class="field"><label for="fMsg">Your message</label><textarea id="fMsg" name="message" placeholder="Tell Tracy about your family, your due date, and the session you are dreaming of."></textarea></div>
+      <button class="btn" type="submit" style="width:100%;justify-content:center">Prepare my enquiry</button>
+      <div class="form-msg" id="formMsg" role="status"></div>
+      <p style="font-size:.85rem;color:var(--cocoa2);margin-top:1rem;text-align:center">Demo form: nothing is sent from this page. It prepares an email you can open in your own mail app, addressed to Tracy.</p>
+    </form>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#fbf6ef"/><circle cx="23" cy="28" r="7" fill="#3e2f2a"/><circle cx="41" cy="28" r="7" fill="#3e2f2a"/><circle cx="23" cy="28" r="3" fill="#fbf6ef"/><circle cx="41" cy="28" r="3" fill="#fbf6ef"/><path d="M28 40h8l-4 6z" fill="#b76e5d"/></svg>
+      <span class="name">Tracy's 3LittleOwls<small>Photography · Gainesville, GA</small></span>
+    </a>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#about">Meet Tracy</a><a href="#sessions">Sessions &amp; Prices</a><a href="#gallery">Gallery</a>
+      <a href="#booking">Booking Diary</a><a href="#enquire">Enquire</a>
+      <a href="mailto:Tracys3LittleOwls@gmail.com">Tracys3LittleOwls@gmail.com</a>
+    </nav>
+  </div>
+  <p class="disclaimer">Demo website prepared for Tracy's 3LittleOwls Photography, Gainesville, Georgia. This is not Tracy's official website. Session prices shown are her published newborn prices (Newborn Mini $275, Baby + Me Mini $350, Family Newborn Mini $450, Family Newborn Full $650, $50 retainer). All photographs are labelled style examples, the booking diary shows demo availability, and no payment or message is taken on this page.</p>
+</div></footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery photo">
+  <button class="lb-close" id="lbClose" aria-label="Close photo">×</button>
+  <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
+</div>
+
+<script>
+(function(){
+"use strict";
+var $=function(s,c){return (c||document).querySelector(s)};
+var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+/* mobile nav */
+var burger=$("#burger"),nav=$("#navLinks");
+burger.addEventListener("click",function(){
+  var open=nav.classList.toggle("open");
+  burger.setAttribute("aria-expanded",open?"true":"false");
+});
+$$("a",nav).forEach(function(a){a.addEventListener("click",function(){nav.classList.remove("open")})});
+
+/* marquee duplicate for loop */
+var track=$("#marqueeTrack");track.innerHTML+=track.innerHTML;
+
+/* reveal on scroll, with safety fallback */
+var reveals=$$(".reveal");
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}
+  })},{threshold:.12});
+  reveals.forEach(function(el){io.observe(el)});
+  setTimeout(function(){reveals.forEach(function(el){el.classList.add("in")})},3500);
+}else{reveals.forEach(function(el){el.classList.add("in")})}
+
+/* gallery filter + lightbox */
+$$(".filter-btn").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    $$(".filter-btn").forEach(function(b){b.classList.remove("active")});
+    btn.classList.add("active");
+    var f=btn.getAttribute("data-filter");
+    $$(".g-item").forEach(function(item){
+      item.classList.toggle("hide",f!=="all"&&item.getAttribute("data-cat")!==f);
+    });
+  });
+});
+var lb=$("#lightbox"),lbImg=$("#lbImg"),lbCap=$("#lbCap");
+$$(".g-item").forEach(function(item){
+  item.addEventListener("click",function(){
+    var img=$("img",item);
+    lbImg.src=img.src.replace("w=800","w=1400");
+    lbImg.alt=img.alt;
+    lbCap.textContent=item.getAttribute("data-title")+" · Style example";
+    lb.classList.add("open");
+  });
+});
+function closeLb(){lb.classList.remove("open");lbImg.src=""}
+$("#lbClose").addEventListener("click",closeLb);
+lb.addEventListener("click",function(e){if(e.target===lb)closeLb()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeLb()});
+
+/* booking state */
+var state={session:"Newborn Mini",price:275,date:null,time:null,addons:[]};
+var monthNames=["January","February","March","April","May","June","July","August","September","October","November","December"];
+var slotTimes=["9:30 AM","11:00 AM","1:00 PM","3:00 PM","5:00 PM"];
+
+function money(n){return "$"+n.toLocaleString("en-US")}
+function renderSummary(){
+  $("#sumSession").textContent=state.session;
+  $("#sumDate").textContent=state.date||"Pick a date";
+  $("#sumTime").textContent=state.time||"Pick a time";
+  $("#addonSummary").textContent=state.addons.length?state.addons.join(", ")+" (price on enquiry)":"None yet";
+  $("#sumTotal").textContent=money(state.price);
+  $("#sumBalance").textContent=money(state.price-50);
+  var sel=$("#fSession");
+  for(var i=0;i<sel.options.length;i++){
+    if(sel.options[i].text.indexOf(state.session)===0){sel.selectedIndex=i;break}
+  }
+}
+function pickSession(id){
+  $$("#sessionOptions .opt").forEach(function(o){
+    var on=o.getAttribute("data-id")===id;
+    o.classList.toggle("selected",on);
+    if(on){state.session=o.getAttribute("data-name");state.price=parseInt(o.getAttribute("data-price"),10)}
+  });
+  renderSummary();
+}
+$$("#sessionOptions .opt").forEach(function(o){
+  o.addEventListener("click",function(){pickSession(o.getAttribute("data-id"))});
+});
+$$("[data-pick]").forEach(function(a){
+  a.addEventListener("click",function(){pickSession(a.getAttribute("data-pick"))});
+});
+$$("#addons input").forEach(function(cb){
+  cb.addEventListener("change",function(){
+    state.addons=$$("#addons input:checked").map(function(c){return c.value});
+    renderSummary();
+  });
+});
+
+/* demo calendar: deterministic sold-out pattern, labelled demo */
+function isSoldOut(y,m,d){
+  var seed=(y*372+m*31+d)%7;
+  return seed===0||seed===3;
+}
+function renderSlots(y,m,d){
+  var box=$("#slots");box.innerHTML="";state.time=null;
+  slotTimes.forEach(function(t,i){
+    var b=document.createElement("button");
+    b.type="button";b.className="slot";b.textContent=t;
+    if((d+i)%4===0){b.disabled=true;b.title="Demo slot taken"}
+    b.addEventListener("click",function(){
+      $$(".slot",box).forEach(function(s){s.classList.remove("selected")});
+      b.classList.add("selected");state.time=t;renderSummary();
+    });
+    box.appendChild(b);
+  });
+  renderSummary();
+}
+function renderCalendar(y,m){
+  var cal=$("#calendar");cal.innerHTML="";
+  var first=new Date(y,m-1,1).getDay();
+  var days=new Date(y,m,0).getDate();
+  var today=new Date(2026,11,16);
+  for(var i=0;i<first;i++){var e=document.createElement("span");e.className="day empty";cal.appendChild(e)}
+  for(var d=1;d<=days;d++){
+    (function(d){
+      var b=document.createElement("button");
+      b.type="button";b.className="day";b.textContent=d;
+      var date=new Date(y,m-1,d);
+      if(date<=today||isSoldOut(y,m,d)){b.disabled=true;b.title="Demo date unavailable"}
+      b.addEventListener("click",function(){
+        $$(".day",cal).forEach(function(x){x.classList.remove("selected")});
+        b.classList.add("selected");
+        state.date=monthNames[m-1]+" "+d+", "+y+" (demo)";
+        renderSlots(y,m,d);
+      });
+      cal.appendChild(b);
+    })(d);
+  }
+  $("#slots").innerHTML='<span style="color:#d8c6b6">Pick a date to see demo times.</span>';
+}
+$$("#monthTabs .month-tab[data-month]").forEach(function(tab){
+  tab.addEventListener("click",function(){
+    $$("#monthTabs .month-tab").forEach(function(t){t.classList.remove("active")});
+    tab.classList.add("active");
+    var p=tab.getAttribute("data-month").split("-");
+    state.date=null;state.time=null;
+    renderCalendar(parseInt(p[0],10),parseInt(p[1],10));
+    renderSummary();
+  });
+});
+renderCalendar(2026,12);
+renderSummary();
+
+/* FAQ accordion */
+$$(".faq-item").forEach(function(item){
+  var q=$(".faq-q",item),a=$(".faq-a",item);
+  q.addEventListener("click",function(){
+    var open=item.classList.contains("open");
+    $$(".faq-item").forEach(function(i){
+      i.classList.remove("open");$(".faq-a",i).style.maxHeight="0";
+      $(".faq-q",i).setAttribute("aria-expanded","false");
+    });
+    if(!open){
+      item.classList.add("open");
+      a.style.maxHeight=a.scrollHeight+"px";
+      q.setAttribute("aria-expanded","true");
+    }
+  });
+});
+
+/* enquiry form: honest demo, prepares a real mailto */
+$("#enquiryForm").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var name=$("#fName").value.trim(),email=$("#fEmail").value.trim();
+  var session=$("#fSession").value,due=$("#fDue").value,msg=$("#fMsg").value.trim();
+  var box=$("#formMsg");
+  if(!name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){
+    box.className="form-msg err";
+    box.textContent="Please add your name and a valid email so Tracy can reply to you.";
+    return;
+  }
+  var lines=[
+    "Hello Tracy,","",
+    "I would love to enquire about a session with Tracy's 3LittleOwls Photography.","",
+    "Name: "+name,
+    "Email: "+email,
+    "Session: "+session,
+    due?("Due date / preferred date: "+due):"",
+    state.date?("Demo diary date I picked: "+state.date+(state.time?", "+state.time:"")):"",
+    state.addons.length?("Also interested in: "+state.addons.join(", ")+" (price on enquiry)"):"",
+    "","My message:",msg||"(no message added)","","Thank you!"
+  ].filter(function(l){return l!==""||true}).join("\n");
+  var href="mailto:Tracys3LittleOwls@gmail.com?subject="+
+    encodeURIComponent("Session enquiry: "+session.split(",")[0]+" for "+name)+
+    "&body="+encodeURIComponent(lines);
+  box.className="form-msg ok";
+  box.innerHTML="Your enquiry is ready, "+name.replace(/</g,"&lt;")+". This demo does not send it for you. "+
+    '<a href="'+href+'">Open it in your email app</a> addressed to Tracys3LittleOwls@gmail.com, check it over, and press send there.';
+});
+})();
+</script>
+</body>
+</html>
