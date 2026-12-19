@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heels by Angel | Women's Dance and Flexibility Studio, San Francisco and San Jose</title>
+<meta name="description" content="Heels by Angel is a women's dance and flexibility studio in San Francisco and San Jose. Heels classes, Flexy Pilates, kids dance and a $30 trial Open Class.">
+<meta name="theme-color" content="#160812">
+<!-- DEPLOY STEP: og:url is set for the intended GitHub Pages address -->
+<meta property="og:title" content="Heels by Angel">
+<meta property="og:description" content="Women's heels dance and Flexy Pilates in San Francisco and San Jose.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ratanportal6-rgb.github.io/heels-by-angel/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23160812'/%3E%3Ctext x='32' y='44' font-family='Arial Black' font-size='34' fill='%23ff2e7e' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script data-goatcounter="https://ratanportal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<style>
+:root{
+  --ink:#160812; --plum:#2a0f22; --magenta:#ff2e7e; --magenta-dark:#d91663;
+  --peach:#ffb59e; --cream:#fff4ec; --violet:#5b2a86; --line:rgba(255,244,236,.18);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:Manrope,system-ui,sans-serif;overflow-x:clip;line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--peach);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:var(--cream);color:var(--ink);padding:12px 18px;z-index:99;font-weight:800}
+.skip:focus{left:12px;top:12px}
+.mono{font-family:"Space Mono",monospace;text-transform:uppercase;letter-spacing:.14em;font-size:.72rem}
+.wrap{width:min(1240px,calc(100% - 40px));margin:0 auto}
+/* top strip + nav */
+.strip{background:var(--magenta);color:#fff;overflow:hidden;padding:9px 0;font-family:"Space Mono",monospace;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;white-space:nowrap}
+.strip-track{display:inline-flex;gap:0;animation:marquee 26s linear infinite}
+.strip-track span{padding-right:44px}
+@keyframes marquee{to{transform:translateX(-50%)}}
+header{position:sticky;top:0;z-index:50;background:rgba(22,8,18,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 0}
+.logo{font-family:Anton,sans-serif;font-size:1.35rem;letter-spacing:.04em;text-decoration:none;text-transform:uppercase;line-height:1}
+.logo em{color:var(--magenta);font-style:normal}
+.nav nav{display:flex;gap:26px;font-weight:700;font-size:.92rem}
+.nav nav a{text-decoration:none;opacity:.88}
+.nav nav a:hover{opacity:1;color:var(--peach)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:13px 24px;border-radius:999px;border:2px solid var(--magenta);background:var(--magenta);color:#fff;font-weight:800;text-decoration:none;cursor:pointer;font:inherit;transition:transform .35s var(--ease),background .3s,color .3s}
+.btn:hover{transform:translateY(-3px);background:var(--magenta-dark)}
+.btn.ghost{background:transparent;color:var(--cream);border-color:rgba(255,244,236,.55)}
+.btn.ghost:hover{border-color:var(--peach);color:var(--peach);background:transparent}
+.btn.small{min-height:44px;padding:9px 18px;font-size:.9rem}
+/* hero: CLD full-bleed block, giant stacked type over dancer photo */
+.hero{position:relative;min-height:calc(100svh - 110px);display:flex;align-items:flex-end;overflow:hidden;background:var(--plum)}
+.hero-img{position:absolute;inset:0;width:100%;height:112%;object-fit:cover;object-position:72% 22%;transform:scale(1.04);will-change:transform}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,8,18,.94) 0%,rgba(22,8,18,.72) 44%,rgba(22,8,18,.08) 78%),linear-gradient(0deg,rgba(22,8,18,.92),transparent 46%)}
+.hero-inner{position:relative;z-index:2;padding:72px 0 54px;width:min(1240px,calc(100% - 40px));margin:0 auto}
+.hero .kicker{color:var(--peach)}
+h1{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;line-height:.88;margin:14px 0 20px;font-size:clamp(4.2rem,14.5vw,12.5rem);letter-spacing:.005em}
+h1 .line{display:block;overflow:hidden}
+h1 .line>span{display:block;animation:rise 1s var(--ease) both}
+h1 .line:nth-child(2)>span{animation-delay:.12s;color:var(--magenta)}
+h1 .line:nth-child(3)>span{animation-delay:.24s;-webkit-text-stroke:2px var(--cream);color:transparent}
+@keyframes rise{from{transform:translateY(108%)}to{transform:none}}
+.hero p.lead{max-width:560px;font-size:clamp(1.05rem,2vw,1.3rem);margin:0 0 28px;color:#ffe9dd}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero-stats{display:flex;flex-wrap:wrap;gap:0;margin-top:46px;border-top:1px solid var(--line)}
+.hstat{padding:18px 34px 4px 0;margin-right:34px}
+.hstat b{font-family:Anton,sans-serif;font-weight:400;font-size:2.6rem;line-height:1;color:var(--peach);display:block}
+.hstat span{font-size:.82rem;text-transform:uppercase;letter-spacing:.12em;opacity:.85}
+.side-label{position:absolute;right:18px;top:50%;transform:rotate(90deg) translateX(-50%);transform-origin:right center;z-index:2;color:rgba(255,244,236,.75)}
+.style-tag{position:absolute;left:14px;bottom:14px;z-index:3;background:rgba(22,8,18,.72);padding:5px 11px;border-radius:999px;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
+/* colour blocks */
+.block{padding:96px 0}
+.block.magenta{background:var(--magenta);color:#fff}
+.block.cream{background:var(--cream);color:var(--ink)}
+.block.violet{background:var(--violet);color:#fff}
+h2{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;line-height:.92;margin:10px 0 18px;font-size:clamp(2.7rem,7.5vw,6rem)}
+h2 .outline{-webkit-text-stroke:2px currentColor;color:transparent}
+.sub{max-width:640px;font-size:1.08rem;margin:0 0 40px}
+/* timetable day rows */
+.days{border-top:2px solid rgba(255,255,255,.45)}
+.day{display:grid;grid-template-columns:190px 1fr auto;gap:22px;align-items:center;padding:26px 8px;border-bottom:2px solid rgba(255,255,255,.45);transition:background .3s,padding-left .35s var(--ease)}
+.day:hover{background:rgba(255,255,255,.12);padding-left:22px}
+.day .dname{font-family:Anton,sans-serif;font-size:clamp(1.9rem,4.5vw,3.2rem);text-transform:uppercase;line-height:1}
+.day ul{margin:0;padding:0;list-style:none;font-weight:700;font-size:1.05rem}
+.day li{margin:3px 0}
+.day li small{font-weight:600;opacity:.85}
+.day .pick{background:#fff;color:var(--magenta-dark);border:0;border-radius:999px;min-height:48px;padding:11px 22px;font:inherit;font-weight:800;cursor:pointer;transition:transform .3s var(--ease)}
+.day .pick:hover{transform:translateY(-3px) scale(1.03)}
+.note{margin-top:22px;font-weight:600;max-width:720px}
+/* class price cards: horizontal snap rail */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(360px,86vw);gap:22px;overflow-x:auto;padding:6px 4px 26px;scroll-snap-type:x mandatory;scrollbar-width:thin}
+.card{scroll-snap-align:start;background:#fff;border:2px solid var(--ink);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;box-shadow:8px 8px 0 var(--ink);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.card:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:12px 16px 0 var(--ink)}
+.card .ph{position:relative}
+.card .ph img{width:100%;height:220px;object-fit:cover}
+.card .ph .style-tag{left:12px;bottom:12px;color:#fff}
+.card .body{padding:24px 24px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:1.65rem;line-height:1.05;margin:0}
+.card p{margin:0;color:#4a3342}
+.price{margin-top:auto;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.price b{font-family:Anton,sans-serif;font-weight:400;font-size:2.5rem;color:var(--magenta-dark);line-height:1}
+.price span{font-weight:700;color:#6b4a5e;font-size:.9rem}
+.card .btn{margin-top:14px;align-self:flex-start}
+/* two cities split */
+.cities{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.city{position:relative;border-radius:30px;overflow:hidden;min-height:460px;display:flex;align-items:flex-end;color:#fff}
+.city img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.city:hover img{transform:scale(1.06)}
+.city .shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(22,8,18,.92),rgba(22,8,18,.05) 62%)}
+.city .in{position:relative;padding:34px}
+.city h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(2.4rem,5vw,4rem);line-height:.95;margin:6px 0 10px}
+.city p{margin:0 0 20px;max-width:420px}
+/* gallery */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.chip{min-height:46px;padding:10px 20px;border-radius:999px;border:2px solid rgba(255,255,255,.5);background:transparent;color:#fff;font:inherit;font-weight:800;cursor:pointer;transition:.3s}
+.chip:hover{border-color:var(--peach);color:var(--peach)}
+.chip.active{background:var(--peach);border-color:var(--peach);color:var(--ink)}
+.gallery{columns:3;column-gap:18px}
+.gitem{break-inside:avoid;margin:0 0 18px;position:relative;border-radius:22px;overflow:hidden}
+.gitem img{width:100%;transition:transform .7s var(--ease)}
+.gitem:hover img{transform:scale(1.05)}
+.gitem figcaption{position:absolute;left:12px;bottom:12px;background:rgba(22,8,18,.74);color:#fff;padding:5px 12px;border-radius:999px;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase}
+.gitem.hide{display:none}
+/* booking builder */
+.builder{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:start}
+form .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+label{font-weight:800;font-size:.92rem}
+select,input,textarea{font:inherit;min-height:54px;padding:13px 16px;border:2px solid var(--ink);border-radius:16px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:96px;resize:vertical}
+select:focus,input:focus,textarea:focus{outline:3px solid var(--magenta);outline-offset:1px}
+.summary{position:sticky;top:96px;background:var(--ink);color:var(--cream);border-radius:28px;padding:32px;box-shadow:10px 10px 0 var(--magenta)}
+.summary h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:1.9rem;margin:0 0 18px}
+.summary dl{margin:0 0 22px;display:grid;gap:12px}
+.summary .row{display:flex;justify-content:space-between;gap:18px;border-bottom:1px dashed var(--line);padding-bottom:10px}
+.summary dt{opacity:.75;font-weight:700}
+.summary dd{margin:0;font-weight:800;text-align:right}
+.summary .btn{width:100%;margin-bottom:12px}
+.summary .btn.ghost{width:100%}
+.demo-note{font-size:.88rem;opacity:.82;margin:14px 0 0}
+.err{color:#b00020;font-weight:800;min-height:1.4em;margin:12px 0 0}
+/* faq */
+.faq{max-width:860px}
+details{border-bottom:2px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font-weight:800;font-size:1.12rem;padding:18px 4px;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:Anton,sans-serif;font-size:1.6rem;color:var(--magenta);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:0 4px 20px;max-width:700px;color:#f3d9e6}
+footer{padding:64px 0 44px;border-top:1px solid var(--line)}
+.foot{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;align-items:flex-start}
+.foot .logo{font-size:2rem}
+.foot p{max-width:460px;color:#e8c8da}
+.foot-links{display:grid;gap:10px;font-weight:700}
+.foot-links a{text-decoration:none}
+.foot-links a:hover{color:var(--peach)}
+.disclosure{margin-top:44px;padding-top:22px;border-top:1px solid var(--line);font-size:.86rem;color:#cfa9bf;max-width:860px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+  .nav nav{display:none}
+  .cities,.builder{grid-template-columns:1fr}
+  .summary{position:static}
+  .gallery{columns:2}
+  .day{grid-template-columns:1fr auto}
+  .day ul{grid-column:1/-1;order:3}
+  .side-label{display:none}
+  .block{padding:70px 0}
+}
+@media(max-width:560px){
+  .wrap,.hero-inner{width:calc(100% - 32px)}
+  form .grid{grid-template-columns:1fr}
+  .gallery{columns:1}
+  .hstat{padding-right:20px;margin-right:20px}
+  .hstat b{font-size:2.1rem}
+  .hero{min-height:92svh}
+  .hero-img{object-position:64% 18%}
+  .city{min-height:400px}
+  .btn{width:100%}
+  .hero-cta .btn{width:auto;flex:1 1 160px}
+  .card .btn,.day .pick{width:auto}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+  .strip-track{animation:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#classes">Skip to classes</a>
+<div class="strip" aria-hidden="true"><div class="strip-track" id="stripTrack"></div></div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Heels <em>by</em> Angel</a>
+    <nav aria-label="Main">
+      <a href="#timetable">Timetable</a>
+      <a href="#classes">Classes &amp; prices</a>
+      <a href="#cities">Two cities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn small" href="#book">Book a class</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-label="Heels by Angel introduction">
+    <img class="hero-img" id="heroImg" src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=1800&q=80" alt="Style example photo of a dancer mid movement in dramatic studio light" fetchpriority="high">
+    <div class="hero-shade"></div>
+    <span class="side-label mono">San Francisco · San Jose · Women only</span>
+    <div class="hero-inner">
+      <p class="mono kicker">Women's dance &amp; flexibility studio</p>
+      <h1><span class="line"><span>Heels</span></span><span class="line"><span>by</span></span><span class="line"><span>Angel</span></span></h1>
+      <p class="lead">High heels dance and Flexy Pilates for women in San Francisco and San Jose. A community of ambitious, supportive and inspiring women, now with one home for classes, prices and booking.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#book">Start with a $30 trial</a>
+        <a class="btn ghost" href="#timetable">See the timetable</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><b>2</b><span>Cities<br>SF + San Jose</span></div>
+        <div class="hstat"><b>5</b><span>Listed weekly<br>SF sessions</span></div>
+        <div class="hstat"><b>$30</b><span>Single trial<br>Open Class</span></div>
+      </div>
+    </div>
+    <span class="style-tag">Style example photo</span>
+  </section>
+
+  <!-- TIMETABLE -->
+  <section class="block magenta" id="timetable">
+    <div class="wrap reveal">
+      <p class="mono">San Francisco weekly timetable</p>
+      <h2>Pick your <span class="outline">day.</span><br>Own the floor.</h2>
+      <p class="sub">The listed San Francisco week, in one place. Tap a day and the booking builder below fills itself in for you.</p>
+      <div class="days">
+        <div class="day">
+          <div class="dname">Tuesday</div>
+          <ul>
+            <li>Heels <small>· evening</small></li>
+            <li>Kids Dance <small>· San Francisco</small></li>
+          </ul>
+          <button class="pick" type="button" data-day="Tuesday" data-class="Heels">Book Tuesday</button>
+        </div>
+        <div class="day">
+          <div class="dname">Friday</div>
+          <ul>
+            <li>Heels <small>· evening</small></li>
+          </ul>
+          <button class="pick" type="button" data-day="Friday" data-class="Heels">Book Friday</button>
+        </div>
+        <div class="day">
+          <div class="dname">Sunday</div>
+          <ul>
+            <li>Heels <small>· evening</small></li>
+            <li>Flexy Pilates <small>· Sunday</small></li>
+          </ul>
+          <button class="pick" type="button" data-day="Sunday" data-class="Flexy Pilates">Book Sunday</button>
+        </div>
+      </div>
+      <p class="note">San Jose classes run too. The San Jose timetable is confirmed by message, so choose San Jose in the builder and ask for the current days.</p>
+    </div>
+  </section>
+
+  <!-- CLASSES + PRICES -->
+  <section class="block cream" id="classes">
+    <div class="wrap reveal">
+      <p class="mono">Classes &amp; prices</p>
+      <h2>Classes with<br><span class="outline">real prices.</span></h2>
+      <p class="sub">Prices shown are the ones publicly listed for Heels by Angel. Where a price is not tied to a named class in the listing, the card says so plainly instead of guessing.</p>
+      <div class="rail" aria-label="Class and price cards, scroll sideways">
+        <article class="card">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=900&q=80" alt="Style example photo of women in a dance class studio" loading="lazy"><span class="style-tag">Style example</span></div>
+          <div class="body">
+            <h3>Trial Open Class</h3>
+            <p>New here? Start with a single trial Open Class and feel the room before you commit to a course.</p>
+            <div class="price"><b>$30</b><span>single trial class</span></div>
+            <button class="btn small" type="button" data-book-class="Trial Open Class ($30)">Book the trial</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=900&q=80" alt="Style example photo of a dancer moving at night under city lights" loading="lazy"><span class="style-tag">Style example</span></div>
+          <div class="body">
+            <h3>Heels</h3>
+            <p>The signature class. San Francisco evenings on Tuesday, Friday and Sunday.</p>
+            <div class="price"><b>Ask</b><span>price on enquiry</span></div>
+            <button class="btn small" type="button" data-book-class="Heels">Enquire for Heels</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=900&q=80" alt="Style example photo of a woman in a deep flexibility stretch" loading="lazy"><span class="style-tag">Style example</span></div>
+          <div class="body">
+            <h3>Flexy Pilates</h3>
+            <p>Flexibility and Pilates work to support your dancing. Sundays in San Francisco.</p>
+            <div class="price"><b>Ask</b><span>price on enquiry</span></div>
+            <button class="btn small" type="button" data-book-class="Flexy Pilates">Enquire for Flexy Pilates</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=900&q=80" alt="Style example photo of a floral high heel shoe" loading="lazy"><span class="style-tag">Style example</span></div>
+          <div class="body">
+            <h3>Kids Dance Classes SF</h3>
+            <p>A San Francisco kids dance course, listed as a course of 4 classes. Tuesdays in the weekly timetable.</p>
+            <div class="price"><b>$250</b><span>course of 4 classes</span></div>
+            <button class="btn small" type="button" data-book-class="Kids Dance Classes SF (course of 4, $250)">Enquire for kids course</button>
+          </div>
+        </article>
+        <article class="card">
+          <div class="ph"><img src="https://images.unsplash.com/photo-1591291621164-2c6367723315?auto=format&fit=crop&w=900&q=80" alt="Style example photo of a pink exercise mat with small weights" loading="lazy"><span class="style-tag">Style example</span></div>
+          <div class="body">
+            <h3>Other listed services</h3>
+            <p>Further services are publicly listed at $60 and $120. The listing does not name which service each price belongs to, so ask and Angel can match you to the right one.</p>
+            <div class="price"><b>$60 / $120</b><span>as listed, service to confirm</span></div>
+            <button class="btn small" type="button" data-book-class="Other listed service ($60 / $120, to confirm)">Ask which service</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TWO CITIES -->
+  <section class="block" id="cities" style="background:var(--plum)">
+    <div class="wrap reveal">
+      <p class="mono" style="color:var(--peach)">One studio, two cities</p>
+      <h2>SF <span class="outline">+</span> San Jose</h2>
+      <p class="sub">Heels by Angel runs in both San Francisco and San Jose, California. Choose your city in the booking builder and your enquiry lands ready to answer.</p>
+      <div class="cities">
+        <article class="city">
+          <img src="https://images.unsplash.com/photo-1519925610903-381054cc2a1c?auto=format&fit=crop&w=1200&q=80" alt="Style example photo of a dancer silhouette against a sunset sky" loading="lazy">
+          <div class="shade"></div><span class="style-tag">Style example</span>
+          <div class="in">
+            <p class="mono" style="color:var(--peach)">Weekly timetable listed</p>
+            <h3>San Francisco</h3>
+            <p>Heels on Tuesday, Friday and Sunday evenings, Flexy Pilates on Sunday, and Kids Dance on Tuesday.</p>
+            <button class="btn" type="button" data-book-city="San Francisco">Book in San Francisco</button>
+          </div>
+        </article>
+        <article class="city">
+          <img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=1200&q=80" alt="Style example black and white photo of a dancer with flowing fabric" loading="lazy">
+          <div class="shade"></div><span class="style-tag">Style example</span>
+          <div class="in">
+            <p class="mono" style="color:var(--peach)">Timetable by message</p>
+            <h3>San Jose</h3>
+            <p>The second home of the studio. Send an enquiry with your preferred class and ask for the current San Jose days.</p>
+            <button class="btn" type="button" data-book-city="San Jose">Book in San Jose</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="block violet" id="gallery">
+    <div class="wrap reveal">
+      <p class="mono">The feeling of the room</p>
+      <h2>Strong. Soft.<br><span class="outline">In heels.</span></h2>
+      <p class="sub">Style example photos for this demo, labelled on every image. On the live site these become Angel's own class photography.</p>
+      <div class="filters" role="group" aria-label="Filter gallery photos">
+        <button class="chip active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="chip" type="button" data-filter="dance" aria-pressed="false">Dance</button>
+        <button class="chip" type="button" data-filter="flex" aria-pressed="false">Flexibility</button>
+        <button class="chip" type="button" data-filter="studio" aria-pressed="false">Studio</button>
+      </div>
+      <div class="gallery" id="galleryGrid">
+        <figure class="gitem" data-cat="dance"><img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=900&q=80" alt="Style example photo of a dancer in yellow and blue studio light" loading="lazy"><figcaption>Style example</figcaption></figure>
+        <figure class="gitem" data-cat="flex"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=900&q=80" alt="Style example photo of a woman stretching in silhouette at sunset" loading="lazy"><figcaption>Style example</figcaption></figure>
+        <figure class="gitem" data-cat="studio"><img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=900&q=80" alt="Style example photo of women training together in a bright studio" loading="lazy"><figcaption>Style example</figcaption></figure>
+        <figure class="gitem" data-cat="flex"><img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="Style example photo of women on pink mats in a Pilates class" loading="lazy"><figcaption>Style example</figcaption></figure>
+        <figure class="gitem" data-cat="dance"><img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=900&q=80" alt="Style example photo of a dancer under night city lights" loading="lazy"><figcaption>Style example</figcaption></figure>
+        <figure class="gitem" data-cat="flex"><img src="https://images.unsplash.com/photo-1575052814086-f385e2e2ad1b?auto=format&fit=crop&w=900&q=80" alt="Style example photo of a deep seated flexibility stretch" loading="lazy"><figcaption>Style example</figcaption></figure>
+        <figure class="gitem" data-cat="studio"><img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=900&q=80" alt="Style example photo of a group dance class in a mirrored studio" loading="lazy"><figcaption>Style example</figcaption></figure>
+        <figure class="gitem" data-cat="flex"><img src="https://images.unsplash.com/photo-1552196563-55cd4e45efb3?auto=format&fit=crop&w=900&q=80" alt="Style example photo of a woman seated on a mat in a calm stretch" loading="lazy"><figcaption>Style example</figcaption></figure>
+        <figure class="gitem" data-cat="dance"><img src="https://images.unsplash.com/photo-1518834107812-67b0b7c58434?auto=format&fit=crop&w=900&q=80" alt="Style example black and white photo of a dancer with flowing fabric" loading="lazy"><figcaption>Style example</figcaption></figure>
+        <figure class="gitem" data-cat="flex"><img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?auto=format&fit=crop&w=900&q=80" alt="Style example black and white photo of a woman in a downward stretch" loading="lazy"><figcaption>Style example</figcaption></figure>
+        <figure class="gitem" data-cat="studio"><img src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?auto=format&fit=crop&w=900&q=80" alt="Style example photo of two women in a Pilates plank exercise" loading="lazy"><figcaption>Style example</figcaption></figure>
+        <figure class="gitem" data-cat="dance"><img src="https://images.unsplash.com/photo-1519925610903-381054cc2a1c?auto=format&fit=crop&w=900&q=80" alt="Style example photo of a dancer silhouette at sunset" loading="lazy"><figcaption>Style example</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING BUILDER -->
+  <section class="block cream" id="book">
+    <div class="wrap reveal">
+      <p class="mono">Booking enquiry builder</p>
+      <h2>Build your<br><span class="outline">enquiry.</span></h2>
+      <p class="sub">Pick a class, a city and a day. The summary writes itself, then one tap opens it as an email to Heels by Angel, ready to send.</p>
+      <div class="builder">
+        <form id="bookForm" novalidate>
+          <div class="grid">
+            <div class="field">
+              <label for="fClass">Class</label>
+              <select id="fClass">
+                <option>Trial Open Class ($30)</option>
+                <option>Heels</option>
+                <option>Flexy Pilates</option>
+                <option>Kids Dance Classes SF (course of 4, $250)</option>
+                <option>Other listed service ($60 / $120, to confirm)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fCity">City</label>
+              <select id="fCity">
+                <option>San Francisco</option>
+                <option>San Jose</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fDay">Preferred day</label>
+              <select id="fDay">
+                <option>Tuesday</option>
+                <option>Friday</option>
+                <option>Sunday</option>
+                <option>Ask me what is available</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="fDate">Preferred date (optional)</label>
+              <input id="fDate" type="date">
+            </div>
+            <div class="field">
+              <label for="fName">Your name</label>
+              <input id="fName" type="text" autocomplete="name" placeholder="e.g. Maya">
+            </div>
+            <div class="field">
+              <label for="fLevel">Experience</label>
+              <select id="fLevel">
+                <option>First time</option>
+                <option>Some dance experience</option>
+                <option>Experienced dancer</option>
+                <option>Enquiring for my child</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="fNote">Anything Angel should know? (optional)</label>
+              <textarea id="fNote" placeholder="Questions about the class, the San Jose timetable, which $60 / $120 service fits you..."></textarea>
+            </div>
+          </div>
+          <p class="err" id="formErr" role="alert"></p>
+        </form>
+        <aside class="summary" aria-live="polite">
+          <h3>Your enquiry</h3>
+          <dl>
+            <div class="row"><dt>Class</dt><dd id="sClass">Trial Open Class ($30)</dd></div>
+            <div class="row"><dt>City</dt><dd id="sCity">San Francisco</dd></div>
+            <div class="row"><dt>Day</dt><dd id="sDay">Tuesday</dd></div>
+            <div class="row"><dt>Date</dt><dd id="sDate">To confirm</dd></div>
+            <div class="row"><dt>Name</dt><dd id="sName">Your name</dd></div>
+            <div class="row"><dt>Experience</dt><dd id="sLevel">First time</dd></div>
+          </dl>
+          <a class="btn" id="mailBtn" href="mailto:heels.byangels@gmail.com">Email this enquiry</a>
+          <button class="btn ghost" id="copyBtn" type="button">Copy enquiry text</button>
+          <p class="demo-note" id="copyState">Demo builder: it opens your own email app addressed to heels.byangels@gmail.com. Nothing is booked or charged on this page.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" style="background:var(--ink)">
+    <div class="wrap reveal">
+      <p class="mono" style="color:var(--peach)">Good questions</p>
+      <h2>Before your<br><span class="outline">first class</span></h2>
+      <div class="faq">
+        <details>
+          <summary>Where does Heels by Angel teach?</summary>
+          <p>In San Francisco and San Jose, California. The San Francisco weekly timetable is Heels on Tuesday, Friday and Sunday evenings, Flexy Pilates on Sunday and Kids Dance on Tuesday. San Jose days are confirmed by message.</p>
+        </details>
+        <details>
+          <summary>How do I start?</summary>
+          <p>With a single trial Open Class at $30. Use the booking builder above, or message on Instagram at @heels.byangel.</p>
+        </details>
+        <details>
+          <summary>What does the kids course cost?</summary>
+          <p>Kids Dance Classes SF is listed as a course of 4 classes for $250.</p>
+        </details>
+        <details>
+          <summary>What are the $60 and $120 services?</summary>
+          <p>Further services are publicly listed at $60 and $120, but the listing does not name which service each price belongs to. Send an enquiry and Angel can confirm the right option for you.</p>
+        </details>
+        <details>
+          <summary>Are these photos of the studio?</summary>
+          <p>No. Every photo on this demo page is a labelled style example. On the live website they would be replaced with Angel's own class photography.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#top">Heels <em>by</em> Angel</a>
+        <p>Women's dance and flexibility studio in San Francisco and San Jose. Heels, Flexy Pilates and kids dance, in a community of ambitious, supportive and inspiring women.</p>
+      </div>
+      <div class="foot-links">
+        <a href="#book">Book a class</a>
+        <a href="#timetable">San Francisco timetable</a>
+        <a href="#classes">Classes &amp; prices</a>
+        <a href="mailto:heels.byangels@gmail.com">heels.byangels@gmail.com</a>
+        <a href="https://www.instagram.com/heels.byangel" target="_blank" rel="noopener">Instagram @heels.byangel</a>
+      </div>
+    </div>
+    <p class="disclosure">Demo website prepared for Heels by Angel. Class days, cities and prices are taken from the studio's public listings; photos are labelled style examples, not the studio's own photography. The booking builder opens your email app and does not take payment or confirm a booking.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  /* marquee strip */
+  var strip = document.getElementById("stripTrack");
+  var words = "San Francisco ✦ San Jose ✦ Heels ✦ Flexy Pilates ✦ Kids Dance ✦ $30 Trial Open Class ✦ ";
+  var chunk = "";
+  for (var i = 0; i < 4; i++) chunk += "<span>" + words + "</span>";
+  strip.innerHTML = chunk + chunk;
+
+  /* hero gentle parallax, off for reduced motion */
+  var heroImg = document.getElementById("heroImg");
+  var ticking = false;
+  function onScroll(){
+    if (reduced.matches) { heroImg.style.transform = "scale(1.04)"; return; }
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function(){
+      var y = Math.min(window.scrollY, window.innerHeight);
+      heroImg.style.transform = "scale(1.04) translateY(" + (y * 0.12) + "px)";
+      ticking = false;
+    });
+  }
+  window.addEventListener("scroll", onScroll, {passive:true});
+  reduced.addEventListener && reduced.addEventListener("change", onScroll);
+
+  /* reveal on scroll, with safety fallback */
+  var reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduced.matches) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, {threshold:.12});
+    reveals.forEach(function(el){ io.observe(el); });
+    setTimeout(function(){ reveals.forEach(function(el){ el.classList.add("in"); }); }, 3500);
+  } else {
+    reveals.forEach(function(el){ el.classList.add("in"); });
+  }
+
+  /* gallery filter */
+  var chips = document.querySelectorAll(".chip");
+  var items = document.querySelectorAll(".gitem");
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.classList.remove("active"); c.setAttribute("aria-pressed","false"); });
+      chip.classList.add("active"); chip.setAttribute("aria-pressed","true");
+      var f = chip.getAttribute("data-filter");
+      items.forEach(function(item){
+        item.classList.toggle("hide", f !== "all" && item.getAttribute("data-cat") !== f);
+      });
+    });
+  });
+
+  /* booking enquiry builder */
+  var fClass = document.getElementById("fClass"),
+      fCity  = document.getElementById("fCity"),
+      fDay   = document.getElementById("fDay"),
+      fDate  = document.getElementById("fDate"),
+      fName  = document.getElementById("fName"),
+      fLevel = document.getElementById("fLevel"),
+      fNote  = document.getElementById("fNote"),
+      err    = document.getElementById("formErr"),
+      mailBtn= document.getElementById("mailBtn"),
+      copyBtn= document.getElementById("copyBtn"),
+      copyState = document.getElementById("copyState");
+
+  function prettyDate(v){
+    if (!v) return "To confirm";
+    var d = new Date(v + "T12:00:00");
+    if (isNaN(d)) return "To confirm";
+    return d.toLocaleDateString("en-US", {weekday:"long", month:"long", day:"numeric", year:"numeric"});
+  }
+  function enquiryText(){
+    var lines = [
+      "Hello Angel,",
+      "",
+      "I would like to enquire about a class at Heels by Angel.",
+      "",
+      "Class: " + fClass.value,
+      "City: " + fCity.value,
+      "Preferred day: " + fDay.value,
+      "Preferred date: " + prettyDate(fDate.value),
+      "Experience: " + fLevel.value
+    ];
+    if (fNote.value.trim()) lines.push("Note: " + fNote.value.trim());
+    lines.push("", "Thank you,", fName.value.trim() || "(your name)");
+    return lines.join("\n");
+  }
+  function update(){
+    document.getElementById("sClass").textContent = fClass.value;
+    document.getElementById("sCity").textContent = fCity.value;
+    document.getElementById("sDay").textContent = fDay.value;
+    document.getElementById("sDate").textContent = prettyDate(fDate.value);
+    document.getElementById("sName").textContent = fName.value.trim() || "Your name";
+    document.getElementById("sLevel").textContent = fLevel.value;
+    var subject = "Class enquiry: " + fClass.value + " in " + fCity.value;
+    mailBtn.href = "mailto:heels.byangels@gmail.com?subject=" +
+      encodeURIComponent(subject) + "&body=" + encodeURIComponent(enquiryText());
+    /* gentle timetable guidance, never a hard block */
+    var msg = "";
+    if (fCity.value === "San Francisco") {
+      if (fClass.value === "Flexy Pilates" && fDay.value !== "Sunday" && fDay.value !== "Ask me what is available")
+        msg = "Heads up: Flexy Pilates is listed on Sundays in San Francisco.";
+      if (fClass.value.indexOf("Kids") === 0 && fDay.value !== "Tuesday" && fDay.value !== "Ask me what is available")
+        msg = "Heads up: Kids Dance is listed on Tuesdays in San Francisco.";
+    } else {
+      msg = "San Jose days are confirmed by message, so your enquiry will ask for the current timetable.";
+    }
+    if (fDate.value) {
+      var today = new Date(); today.setHours(0,0,0,0);
+      if (new Date(fDate.value + "T12:00:00") < today) msg = "That date is in the past. Pick a future date, or leave it blank.";
+    }
+    err.textContent = msg;
+    err.style.color = msg.indexOf("past") > -1 ? "#b00020" : "#8a4b00";
+  }
+  [fClass,fCity,fDay,fDate,fName,fLevel,fNote].forEach(function(el){
+    el.addEventListener("input", update);
+    el.addEventListener("change", update);
+  });
+  update();
+
+  mailBtn.addEventListener("click", function(e){
+    if (fDate.value) {
+      var today = new Date(); today.setHours(0,0,0,0);
+      if (new Date(fDate.value + "T12:00:00") < today) {
+        e.preventDefault();
+        err.textContent = "That date is in the past. Pick a future date, or leave it blank.";
+        err.style.color = "#b00020";
+        fDate.focus();
+      }
+    }
+  });
+
+  copyBtn.addEventListener("click", function(){
+    var text = enquiryText();
+    function done(){ copyState.textContent = "Copied. Paste it into an email to heels.byangels@gmail.com or an Instagram DM to @heels.byangel."; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+    } else fallback();
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch (e) { copyState.textContent = "Copy did not work here. Use the email button instead."; }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* shortcuts from timetable, cards and city panels */
+  function goBook(){
+    var el = document.getElementById("book");
+    if (el.scrollIntoView) el.scrollIntoView({behavior: reduced.matches ? "auto" : "smooth"});
+    else window.location.hash = "book";
+  }
+  document.querySelectorAll("[data-day]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      fDay.value = btn.getAttribute("data-day");
+      fClass.value = btn.getAttribute("data-class");
+      fCity.value = "San Francisco";
+      update(); goBook();
+    });
+  });
+  document.querySelectorAll("[data-book-class]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      fClass.value = btn.getAttribute("data-book-class");
+      update(); goBook();
+    });
+  });
+  document.querySelectorAll("[data-book-city]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      fCity.value = btn.getAttribute("data-book-city");
+      update(); goBook();
+    });
+  });
+})();
+</script>
+</body>
+</html>
